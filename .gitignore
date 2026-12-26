@@ -1,0 +1,23 @@
+# Track the bilingual project pages and the reviewed reader export only.
+/*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/SUPPORT.md
+!/assets/
+/assets/*
+!/assets/gallery-*.svg
+!/assets/example-*.svg
+!/assets/rights-*.svg
+!/assets/support-*.svg
+!/docs/
+/docs/*
+!/docs/index.html
+!/docs/catalog.js
+!/docs/assets/
+!/docs/thumbs/
+/docs/assets/*
+/docs/thumbs/*
+!/docs/assets/*.webp
+!/docs/thumbs/*.webp
+.DS_Store

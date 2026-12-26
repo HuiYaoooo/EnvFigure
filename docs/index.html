@@ -1,0 +1,2215 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>EnvFigure · 环境科学论文图库</title>
+    <style>
+      :root {
+        --ink: #162f30;
+        --accent: #104f45;
+        --muted: #536c68;
+        --line: #d7e1dc;
+        --tint: #e6f0eb;
+        --bg: #f7f9f7;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        font:
+          15px/1.55 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          'PingFang SC',
+          'Microsoft YaHei',
+          sans-serif;
+        color: var(--ink);
+      }
+      main,
+      header,
+      footer {
+        width: min(1520px, 92%);
+        margin: auto;
+      }
+      header,
+      .bar,
+      .nav,
+      .actions,
+      .tools,
+      .switch,
+      #columns,
+      #topics {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      header,
+      .bar,
+      .nav {
+        justify-content: space-between;
+      }
+      header {
+        padding: 19px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .brand {
+        font:
+          bold 29px/1.2 Georgia,
+          serif;
+        letter-spacing: -0.8px;
+      }
+      .tools {
+        gap: 24px;
+        font-size: 14px;
+      }
+      .tools a {
+        text-decoration: none;
+      }
+      .tools a:hover {
+        text-decoration: underline;
+      }
+      button,
+      select,
+      input {
+        font: inherit;
+        color: inherit;
+        background: white;
+        border: 1px solid #cddbd4;
+        border-radius: 8px;
+        min-width: 0;
+        padding: 10px 14px;
+        line-height: 1.4;
+      }
+      button,
+      select {
+        cursor: pointer;
+      }
+      button:hover,
+      select:hover {
+        background: var(--tint);
+        border-color: var(--accent);
+      }
+      button[aria-pressed='true'] {
+        color: white;
+        background: var(--accent);
+        border-color: var(--accent);
+      }
+      .switch {
+        background: #ebf0ed;
+        border-radius: 9px;
+        padding: 3px;
+        gap: 2px;
+      }
+      .switch button {
+        padding: 6px 12px;
+        font-size: 14px;
+        font-weight: 550;
+        line-height: 1.35;
+        border: none;
+        border-radius: 6px;
+        background: transparent;
+        color: var(--muted);
+      }
+      .switch button:hover {
+        color: var(--accent);
+        background: #fafcfb;
+      }
+      .switch button[aria-pressed='true'] {
+        background: white;
+        color: var(--accent);
+        box-shadow: 0 1px 4px #173b3024;
+      }
+      :focus-visible {
+        outline: 3px solid #379c85;
+        outline-offset: 3px;
+      }
+      a,
+      .plain {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+      a:hover {
+        text-decoration-thickness: 2px;
+      }
+      .plain {
+        padding: 6px 0;
+        border: 0;
+        background: none;
+        font-weight: 600;
+      }
+      .plain:hover {
+        background: none;
+        text-decoration: underline;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+        overflow-wrap: anywhere;
+      }
+      h1 {
+        font-size: clamp(28px, 3.15vw, 44px);
+        line-height: 1.25;
+        letter-spacing: -0.025em;
+      }
+      .headline {
+        margin: 33px 0 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+      #mode {
+        flex: none;
+      }
+      #mode button {
+        padding: 8px 16px;
+      }
+      #mode button[aria-pressed='true'] {
+        background: var(--accent);
+        color: white;
+      }
+      #reviewBanner,
+      #reviewFlag {
+        color: #76531d;
+        background: #fff6e2;
+        border-radius: 7px;
+        padding: 8px 12px;
+        font-size: 13px;
+      }
+      #reviewBanner {
+        margin: 16px 0 -10px;
+        width: fit-content;
+      }
+      #reviewFlag {
+        margin-bottom: 14px;
+      }
+      h2 {
+        font-size: 18px;
+        line-height: 1.45;
+      }
+      p,
+      footer {
+        color: var(--muted);
+      }
+      .filters {
+        display: grid;
+        grid-template-columns: minmax(200px, 1fr) minmax(175px, 0.56fr) minmax(115px, 0.25fr) minmax(
+            142px,
+            0.34fr
+          ) auto;
+        gap: 12px;
+      }
+      .filters.no-images {
+        grid-template-columns: minmax(200px, 1fr) minmax(175px, 0.6fr) minmax(120px, 0.3fr);
+      }
+      .filters label {
+        display: flex;
+        align-items: center;
+        position: relative;
+      }
+      .filters label svg {
+        position: absolute;
+        left: 15px;
+        width: 18px;
+        pointer-events: none;
+        color: var(--muted);
+      }
+      input {
+        width: 100%;
+        padding-left: 43px;
+      }
+      input::placeholder {
+        color: #667c76;
+      }
+      #topics {
+        margin: 18px 0;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      #topics button {
+        border: none;
+        border-radius: 999px;
+        padding: 8px clamp(12px, 1.25vw, 21px);
+        font-size: clamp(15px, 1.15vw, 17px);
+        white-space: nowrap;
+        font-weight: 500;
+      }
+      #topics button:not([aria-pressed='true']) {
+        background: none;
+      }
+      #topics button:not([aria-pressed='true']):hover {
+        background: var(--tint);
+      }
+      html:lang(en) #topics button {
+        font-size: clamp(14px, 1vw, 16px);
+        padding-inline: clamp(7px, 0.68vw, 15px);
+      }
+      #topics #moreTopics {
+        color: var(--accent);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      #moreTopics::after {
+        content: '';
+        display: inline-block;
+        width: 6px;
+        height: 6px;
+        margin: 0 2px 3px 9px;
+        border: solid currentColor;
+        border-width: 0 1.5px 1.5px 0;
+        transform: rotate(45deg);
+      }
+      #moreTopics[aria-expanded='true']::after {
+        margin-bottom: 0;
+        transform: rotate(225deg);
+      }
+      .bar {
+        flex-wrap: wrap;
+        font-size: 14px;
+        color: var(--muted);
+        padding: 14px 0;
+        border-top: 1px solid var(--line);
+      }
+      #notice:empty {
+        display: none;
+      }
+      #notice {
+        margin: 0;
+      }
+      #localPapers {
+        border-radius: 24px;
+        padding: 6px 14px;
+        font-size: 14px;
+        white-space: nowrap;
+      }
+      #localPapers[aria-pressed='true'] {
+        background: var(--accent);
+        color: white;
+      }
+      #columns {
+        margin-left: auto;
+        gap: 9px;
+      }
+      #cols button {
+        min-width: 33px;
+        padding: 5px 8px;
+        font-variant-numeric: tabular-nums;
+      }
+      #cols button[aria-pressed='true'] {
+        background: var(--accent);
+        color: white;
+      }
+      #grid {
+        display: grid;
+        grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
+        gap: clamp(12px, 1.3vw, 20px);
+      }
+      article {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        overflow: hidden;
+        container-type: inline-size;
+      }
+      article:hover {
+        border-color: #99bcb1;
+      }
+      .byline {
+        grid-column: 1 / -1;
+        min-width: 0;
+        display: flex;
+        gap: 0.32em;
+        align-items: center;
+        color: var(--accent);
+        font-size: clamp(12px, 4.2cqw, 14px);
+        line-height: 1.38;
+        font-weight: 600;
+      }
+      .byline:empty {
+        display: none;
+      }
+      .journal-name {
+        min-width: 0;
+        overflow-wrap: anywhere;
+        text-wrap: balance;
+        letter-spacing: -0.02em;
+      }
+      .byline time {
+        flex: none;
+        color: var(--muted);
+        font-weight: 500;
+        font-variant-numeric: tabular-nums;
+      }
+      .journal-name + time::before {
+        content: '·';
+        margin-right: 0.32em;
+      }
+      .journal-short {
+        display: none;
+      }
+      @container (max-width:272px) {
+        .journal-name:has(.journal-short) .journal-full {
+          display: none;
+        }
+        .journal-short {
+          display: inline;
+        }
+      }
+      @container (max-width:144px) {
+        .byline {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 0;
+          font-size: 11px;
+        }
+        .journal-name + time::before {
+          content: none;
+        }
+      }
+      .thumb {
+        display: block;
+        aspect-ratio: 4/3;
+        width: 100%;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
+        cursor: zoom-in;
+        position: relative;
+      }
+      .thumb:hover {
+        background: white;
+      }
+      .thumb:focus-visible {
+        outline-offset: -3px;
+      }
+      .thumb img {
+        position: absolute;
+        inset: 5%;
+        display: block;
+        width: 90%;
+        height: 90%;
+        object-fit: contain;
+        transition: transform 0.2s;
+      }
+      .thumb:hover img {
+        transform: scale(1.025);
+      }
+      .meta {
+        padding: 12px 10px 12px 16px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: start;
+        gap: 4px 6px;
+        border-top: 1px solid #e7eee9;
+      }
+      .meta h2 {
+        font-size: clamp(15px, 5.5cqw, 18px);
+        font-weight: 600;
+        min-width: 0;
+        line-height: 1.45;
+        text-wrap: balance;
+      }
+      .paperlink {
+        color: var(--ink);
+        text-decoration: none;
+      }
+      .paperlink:hover {
+        color: var(--accent);
+        text-decoration: underline;
+      }
+      .paperlink::after {
+        content: '\2060 ↗';
+        white-space: nowrap;
+        color: var(--muted);
+        font-size: 0.85em;
+        font-family: system-ui;
+      }
+      .meta button {
+        font: 23px/1 system-ui;
+        color: var(--muted);
+        margin-block: -0.16em;
+        background: none;
+        border: 0;
+        padding: 6px;
+      }
+      .meta button:hover {
+        background: var(--tint);
+      }
+      .meta button[aria-pressed='true'] {
+        color: var(--accent);
+        background: var(--tint);
+      }
+      .source {
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 600;
+        overflow-wrap: anywhere;
+      }
+      @container (max-width:288px) {
+        .meta {
+          padding: 12px 8px 12px 12px;
+          gap: 3px;
+        }
+        .meta h2 {
+          font-size: 15px;
+        }
+        .meta button {
+          font-size: 21px;
+          padding: 4px;
+        }
+      }
+      @container (max-width:235px) {
+        .meta {
+          padding: 9px 5px 9px 10px;
+          gap: 2px;
+        }
+        .meta h2 {
+          font-size: 14px;
+        }
+        .meta button {
+          font-size: 20px;
+          padding: 4px;
+        }
+      }
+      @container (max-width:144px) {
+        .meta {
+          padding: 6px;
+        }
+        .meta h2 {
+          font-size: 12px;
+          line-height: 1.4;
+          display: -webkit-box;
+          -webkit-line-clamp: 3;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          text-wrap: wrap;
+        }
+        .meta button {
+          font-size: 17px;
+          padding: 2px;
+          margin-block: -2px;
+        }
+      }
+      @container (max-width:100px) {
+        .journal-name {
+          min-height: 2.76em;
+          display: flex;
+          align-items: flex-end;
+        }
+        .meta {
+          padding: 6px 4px;
+        }
+        .meta button,
+        .paperlink::after {
+          display: none;
+        }
+      }
+      #grid[data-columns='5'] .byline {
+        font-size: clamp(11px, 4.15cqw, 13px);
+      }
+      #grid[data-columns='5'] .meta h2 {
+        font-size: clamp(12px, 5.6cqw, 16px);
+      }
+      #grid[data-columns='5'] .meta button {
+        font-size: clamp(17px, 7.75cqw, 21px);
+      }
+      #index {
+        border: 1px solid var(--line);
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+      }
+      #index table {
+        width: 100%;
+        border-collapse: collapse;
+        table-layout: fixed;
+        text-align: left;
+      }
+      #index th,
+      #index td {
+        padding: 15px 16px;
+        vertical-align: top;
+        overflow-wrap: anywhere;
+      }
+      #index th {
+        background: #eef4ef;
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 600;
+        padding-block: 11px;
+      }
+      #index th:nth-child(1) {
+        width: 5.75rem;
+      }
+      #index th:nth-child(2) {
+        width: 21%;
+      }
+      #index th:nth-child(4) {
+        width: 23%;
+      }
+      #index tbody tr {
+        border-top: 1px solid #e7eee9;
+      }
+      #index tbody tr:hover {
+        background: #fcfdfb;
+      }
+      #index td {
+        font-size: 14px;
+        color: var(--muted);
+      }
+      #index td:nth-child(1) {
+        font-variant-numeric: tabular-nums;
+      }
+      #index td:nth-child(2) {
+        color: var(--accent);
+        font-weight: 600;
+      }
+      #index .paperlink {
+        font-size: 15px;
+        font-weight: 600;
+      }
+      .paper-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2px 16px;
+        align-items: baseline;
+        margin-top: 4px;
+        font-size: 13px;
+      }
+      .paper-actions a {
+        color: var(--muted);
+        text-decoration-color: var(--line);
+      }
+      .paper-actions button {
+        padding-block: 2px;
+      }
+      .paper-topics {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      .paper-topics span {
+        color: var(--accent);
+        background: #eef5f1;
+        border-radius: 5px;
+        padding: 2px 7px;
+        font-size: 13px;
+      }
+      #empty {
+        text-align: center;
+        padding: 65px 0;
+        background: white;
+        border: 1px dashed var(--line);
+        border-radius: 12px;
+      }
+      #loadSentinel {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        padding: 24px 0 6px;
+        color: var(--accent);
+        font-size: 14px;
+      }
+      #loadSentinel::before {
+        content: '';
+        width: 14px;
+        height: 14px;
+        border: 2px solid var(--line);
+        border-top-color: currentColor;
+        border-radius: 50%;
+        animation: spin 0.85s linear infinite;
+      }
+      @keyframes spin {
+        to { transform: rotate(1turn); }
+      }
+      [hidden] {
+        display: none !important;
+      }
+      footer {
+        margin: 42px auto 24px;
+        border-top: 1px solid var(--line);
+        padding-top: 18px;
+        font-size: 14px;
+        overflow-wrap: anywhere;
+      }
+      footer p + p {
+        margin-top: 5px;
+      }
+      #reading {
+        margin-top: 18px;
+        display: grid;
+        gap: 5px;
+      }
+      #disclaimer {
+        margin-top: 20px;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        line-height: 1.7;
+      }
+      #disclaimer strong {
+        color: var(--accent);
+        margin-right: 0.6em;
+      }
+      dialog {
+        color: inherit;
+        border: 0;
+        border-radius: 15px;
+        width: min(1180px, 96vw);
+        padding: 0;
+        max-width: none;
+        max-height: 94dvh;
+      }
+      dialog::backdrop {
+        background: #102d29bf;
+      }
+      body:has(dialog[open]) {
+        overflow: hidden;
+      }
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 1;
+        padding: 12px 18px;
+        border-bottom: 1px solid var(--line);
+        background: white;
+      }
+      .nav span {
+        flex: 1;
+        min-width: 0;
+        font-weight: 600;
+        color: var(--accent);
+      }
+      .nav button {
+        padding: 7px 12px;
+      }
+      #close {
+        font: 24px/1 system-ui;
+        padding: 6px 10px;
+      }
+      #content {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(300px, 31%);
+      }
+      #stage {
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+      }
+      #view {
+        display: grid;
+        align-items: center;
+        min-width: 0;
+        padding: 18px;
+        flex: 1;
+      }
+      #view img {
+        display: block;
+        height: clamp(210px, calc(94dvh - 224px), 75dvh);
+        width: 100%;
+        object-fit: contain;
+      }
+      #view a {
+        cursor: zoom-in;
+      }
+      #strip {
+        display: flex;
+        gap: 9px;
+        overflow-x: auto;
+        overscroll-behavior-inline: contain;
+        padding: 11px 16px 14px;
+        border-top: 1px solid var(--line);
+        scrollbar-width: thin;
+      }
+      #strip button {
+        flex: 0 0 106px;
+        display: grid;
+        place-items: center;
+        gap: 4px;
+        padding: 5px;
+        background: #fff;
+        font-size: 12px;
+        line-height: 1.3;
+        color: var(--muted);
+      }
+      #strip button:hover {
+        border-color: var(--accent);
+      }
+      #strip button[aria-current='true'] {
+        box-shadow: inset 0 0 0 1px var(--accent);
+        border-color: var(--accent);
+        color: var(--accent);
+        font-weight: 650;
+      }
+      #strip img {
+        width: 90px;
+        height: 56px;
+        object-fit: contain;
+      }
+      #strip span {
+        width: 94px;
+        display: block;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        overflow: hidden;
+      }
+      aside {
+        min-width: 0;
+        padding: 24px;
+        background: var(--bg);
+        overflow-wrap: anywhere;
+        font-size: 14px;
+      }
+      aside h2 {
+        font-size: 21px;
+        margin: 8px 0 12px;
+      }
+      aside h3 {
+        margin: 17px 0 5px;
+        padding-top: 14px;
+        border-top: 1px solid var(--line);
+        font-size: 14px;
+      }
+      aside p {
+        margin: 4px 0;
+      }
+      .actions {
+        justify-content: flex-start;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 17px 0 6px;
+      }
+      .actions button {
+        padding: 8px 11px;
+      }
+      #feedback {
+        font-size: 13px;
+        color: var(--accent);
+      }
+      @media (max-width: 760px) {
+        #content {
+          display: block;
+        }
+        #view {
+          padding: 10px;
+        }
+        #view img {
+          height: auto;
+          max-height: 46dvh;
+          min-height: 135px;
+        }
+        #strip {
+          gap: 7px;
+          padding: 9px 10px;
+        }
+        #strip button {
+          flex-basis: 81px;
+          padding: 4px;
+        }
+        #strip img {
+          width: 70px;
+          height: 44px;
+        }
+        #strip span {
+          width: 70px;
+        }
+        aside {
+          padding: 19px;
+        }
+        .nav {
+          gap: 7px;
+          padding: 10px;
+        }
+        .nav button {
+          font-size: 14px;
+          padding: 7px 9px;
+        }
+        dialog {
+          max-height: 96dvh;
+        }
+      }
+      @media (max-width: 960px) {
+        .filters {
+          grid-template-columns: minmax(0, 1fr) 120px minmax(0, 0.8fr) auto;
+          gap: 8px;
+        }
+        .filters.no-images {
+          grid-template-columns: minmax(0, 1fr) minmax(120px, 0.4fr);
+        }
+        .filters label {
+          grid-column: 1/-1;
+        }
+        #topics {
+          gap: 3px;
+        }
+        #topics button {
+          padding: 8px 12px;
+        }
+        #index thead {
+          position: absolute;
+          width: 1px;
+          height: 1px;
+          overflow: hidden;
+          clip-path: inset(50%);
+        }
+        #index table,
+        #index tbody {
+          display: block;
+        }
+        #index tbody tr {
+          display: grid;
+          grid-template-columns: auto minmax(0, 1fr);
+          padding: 14px;
+          gap: 8px 12px;
+        }
+        #index tbody tr:first-child {
+          border-top: none;
+        }
+        #index td {
+          padding: 0;
+        }
+        #index td:nth-child(n + 3) {
+          grid-column: 1/-1;
+        }
+      }
+      @media (max-width: 630px) {
+        header {
+          padding: 15px 0;
+        }
+        .brand {
+          font-size: 24px;
+        }
+        .tools {
+          gap: 8px;
+        }
+        .tools > a {
+          display: none;
+        }
+        .switch button {
+          font-size: 13px;
+          padding: 6px 8px;
+        }
+        .headline {
+          margin: 24px 0 18px;
+        }
+        #mode button {
+          padding: 6px 12px;
+        }
+        .filters {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .filters select {
+          padding: 10px 4px;
+          font-size: 14px;
+        }
+        .filters button {
+          padding: 9px;
+          font-size: 14px;
+        }
+        input {
+          font-size: 16px;
+        }
+        #topics {
+          margin: 13px 0;
+          gap: 2px;
+        }
+        #topics button {
+          padding: 7px 9px;
+          font-size: 14px;
+        }
+        .bar {
+          font-size: 13px;
+          padding: 10px 0;
+        }
+        #columns {
+          gap: 6px;
+        }
+        #cols button {
+          min-width: 29px;
+        }
+        #grid {
+          gap: 8px;
+        }
+        .nav span {
+          font-size: 13px;
+        }
+      }
+      @media (max-width: 480px) {
+        html:lang(zh) #topics {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 4px;
+        }
+        html:lang(zh) #topics button {
+          padding: 7px 1px;
+        }
+        .filters select {
+          font-size: 13px;
+        }
+        #columnLabel {
+          position: absolute;
+          width: 1px;
+          height: 1px;
+          overflow: hidden;
+          clip-path: inset(50%);
+        }
+        #cols button {
+          min-width: 27px;
+        }
+        .bar {
+          gap: 4px;
+        }
+      }
+      @media (max-width: 400px) {
+        .nav button {
+          font-size: 13px;
+          padding: 7px 5px;
+        }
+        .nav {
+          gap: 5px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #loadSentinel::before {
+          animation: none;
+        }
+        .thumb img {
+          transition: none;
+        }
+      }
+      /* Support */
+      .tools #supportLink, .tools #backToGallery {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-weight: 550;
+      }
+      .tools #supportLink svg { color: #ac4f3a; }
+      #supportPage { width: min(980px,92%); margin: clamp(24px,5vw,62px) auto 40px; }
+      .support-intro {
+        display: grid;
+        grid-template-columns: minmax(0,1.22fr) minmax(0,1fr);
+        gap: 24px;
+        align-items: center;
+        padding: clamp(22px,4vw,52px);
+        border-radius: 20px;
+        background: #e3efe6;
+      }
+      #supportTitle { font-size: clamp(30px,4vw,46px); color: var(--accent); outline: none; }
+      #supportPage p { font-size: 15px; line-height: 1.82; }
+      #supportPage .support-copy p { color: #37584f; font-size: 16px; margin: 16px 0 23px; }
+      .support-illustration { display: block; width: 100%; }
+      .support-actions { display: flex; gap: 16px 22px; flex-wrap: wrap; align-items: center; }
+      .support-actions button, #supportChannels a {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        background: var(--accent);
+        color: white;
+        padding: 12px 18px;
+        font-size: 15px;
+        font-weight: 600;
+        border: 0;
+        text-decoration: none;
+        border-radius: 9px;
+      }
+      .support-actions button:hover, #supportChannels a:hover { background: #183d35; }
+      #mailGallery { font-size: 14px; font-weight: 550; text-underline-offset: 4px; }
+      #shareNotice { margin: 9px 0 -29px; min-height: 20px; font-size: 13px; color: var(--accent); }
+      #contribute { padding: 30px 0; border-bottom: 1px solid var(--line); }
+      #contribute p { margin: 8px 0 16px; }
+      #supportPage h2 { font-size: 22px; margin: 0; }
+      .support-work { margin: 36px 0; }
+      .support-steps {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0,1fr));
+        gap: clamp(24px,4.5vw,48px);
+        counter-reset: task;
+        margin-top: 21px;
+      }
+      .support-steps h3 {
+        font-size: 17px;
+        color: var(--accent);
+        margin: 0 0 8px;
+        display: flex;
+        gap: 10px;
+        align-items: baseline;
+      }
+      .support-steps h3::before {
+        counter-increment: task;
+        content: counter(task,decimal-leading-zero);
+        font: italic 20px Georgia,serif;
+        color: #986037;
+      }
+      #supportPage .support-note { border-top: 1px solid var(--line); padding-top: 18px; font-size: 13px; }
+      @media(max-width:720px) {
+        .support-intro { grid-template-columns: 1fr; gap: 4px; padding-bottom: 38px; }
+        .support-illustration { grid-row: 1; width: min(205px,64%); margin: -8px auto 4px; }
+        .support-steps { grid-template-columns: 1fr; gap: 18px; margin-top: 16px; }
+        #supportPage .support-copy p { margin: 12px 0 18px; }
+        .support-steps h3 { margin-bottom: 3px; }
+        .support-work { margin: 26px 0; }
+        .support-actions { gap: 12px 16px; }
+        #supportPage h2 { font-size: 20px; }
+        .tools #supportLink, .tools #backToGallery { margin-right: 4px; font-size: 13px; }
+      }
+      @media(max-width:440px) {
+        .tools #supportLink span, .tools #backToGallery span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+        .tools #supportLink, .tools #backToGallery { padding: 7px; margin-right: 0; }
+        .tools #supportLink svg, .tools #backToGallery svg { width: 20px; height: 20px; }
+      }
+      @media(max-width:355px) { .tools { gap: 3px; } .brand { font-size: 21px; } }
+      /* End support */
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">EnvFigure</div>
+      <div class="tools">
+        <a id="supportLink" href="#support">
+          <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M12 21 3.6 12.6a5.7 5.7 0 0 1 8.1-8l.3.4.3-.4a5.7 5.7 0 0 1 8.1 8Z"/></svg>
+          <span data-en="Support">支持项目</span>
+        </a>
+        <a id="backToGallery" href="#" hidden>
+          <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 12h15M11 5l-7 7 7 7"/></svg>
+          <span data-en="Back to gallery">返回图库</span>
+        </a>
+        <a id="aboutLink" href="#about" data-en="About &amp; licensing">关于与授权</a>
+        <div class="switch" role="group" aria-label="语言 / Language" id="language">
+          <button id="zh" lang="zh-CN" aria-pressed="true">中文</button
+          ><button id="en" lang="en" aria-pressed="false">English</button>
+        </div>
+      </div>
+    </header>
+    <main id="galleryPage">
+      <p
+        id="reviewBanner"
+        hidden
+        data-en="Local review preview · Includes figures pending review. Unpublished."
+      >
+        本地审阅预览 · 含待审核配图，未公开发布
+      </p>
+      <div class="headline">
+        <h1 data-en="Environmental Science Figure Gallery">环境科学论文图库</h1>
+        <div class="switch" role="group" id="mode" hidden>
+          <button id="figuresView" data-en="Gallery" aria-controls="grid" aria-pressed="true">
+            配图库
+          </button>
+          <button id="papersView" data-en="Paper index" aria-controls="index" aria-pressed="false">
+            论文索引
+          </button>
+        </div>
+      </div>
+      <p id="intro">请将 index.html、catalog.js 和图片文件夹一起解压后打开。</p>
+      <div id="filters" class="filters" role="search">
+        <label>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="10" cy="10" r="7" />
+            <path d="M15 15l7 7" />
+          </svg>
+          <input type="search" id="search" aria-label="搜索" placeholder="搜索论文、图名、作者或 DOI" />
+        </label>
+        <select id="journal" aria-label="期刊">
+          <option value="">全部期刊</option>
+        </select>
+        <select id="year" aria-label="年份">
+          <option value="">全部年份</option>
+        </select>
+        <select id="kind" aria-label="图片类型">
+          <option value="">全部图形</option>
+        </select>
+        <button id="saved" aria-pressed="false">☆ 已收藏</button>
+      </div>
+      <div id="topics" role="group"></div>
+      <div class="bar">
+        <button id="localPapers" hidden aria-pressed="false" data-en="Local papers">本地文献</button>
+        <p id="notice" role="status"></p>
+        <div id="columns">
+          <span id="columnLabel" data-en="Columns">显示列数</span>
+          <div id="cols" class="switch" role="group" aria-labelledby="columnLabel">
+            <button value="2">2</button><button value="3">3</button><button value="4">4</button
+            ><button value="5">5</button>
+          </div>
+        </div>
+      </div>
+
+      <section id="grid" aria-label="论文代表图"></section>
+      <section id="index" hidden>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col" data-en="Year">年份</th>
+              <th scope="col" data-en="Journal">来源期刊</th>
+              <th scope="col" data-en="Paper title and DOI">论文原题和 DOI</th>
+              <th scope="col" data-en="Topics">论文主题</th>
+            </tr>
+          </thead>
+          <tbody id="records"></tbody>
+        </table>
+      </section>
+      <div id="empty" hidden>
+        <p id="hint"></p>
+        <button class="plain" id="reset" data-en="Reset filters">清除筛选</button>
+      </div>
+      <div id="loadSentinel" hidden role="status">
+        <span data-en="Loading…">加载中…</span>
+      </div>
+    </main>
+    <main id="supportPage" hidden aria-labelledby="supportTitle">
+      <div class="support-intro">
+        <div class="support-copy">
+          <h1 id="supportTitle" tabindex="-1" data-en="Support EnvFigure">支持 EnvFigure</h1>
+          <p data-en="Found a paper worth reading or an idea for your next figure? Share the gallery with a colleague who might find it useful.">如果你在这里找到了一篇值得读的论文，或想到了下一张图的画法，欢迎把图库分享给身边的同学和同行。</p>
+          <div class="support-actions">
+            <button id="shareGallery" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <path d="M10 14a5 5 0 0 0 7 0l3.4-3.4a5 5 0 0 0-7-7L11.5 5.5M14 10a5 5 0 0 0-7 0l-3.4 3.4a5 5 0 1 0 7 7l1.9-1.9"/>
+              </svg><span data-en="Copy gallery link">复制图库链接</span>
+            </button>
+            <a id="mailGallery" href="mailto:?subject=EnvFigure&amp;body=https%3A%2F%2Fenvfigures.pages.dev%2F" data-en="Share by email ↗">通过邮件分享 ↗</a>
+            <a id="repoLink" hidden target="_blank" rel="noopener noreferrer" data-en="Star on GitHub ↗">在 GitHub 上收藏 ↗</a>
+          </div>
+          <div id="shareNotice" role="status" aria-live="polite"></div>
+        </div>
+        <svg class="support-illustration" viewBox="0 0 390 280" fill="none" aria-hidden="true">
+          <g stroke="#add0be" stroke-width="1" opacity=".68">
+            <path d="M95 5C60 48 36 62 46 116S-3 224 62 253 166 210 233 246 339 255 383 220"/>
+            <path d="M109 5C71 48 52 61 60 115S9 215 68 240 174 194 236 232 333 241 380 205"/>
+            <path d="M125 5C85 43 67 62 74 115S25 208 74 226 177 181 238 218 330 227 374 191"/>
+            <path d="M142 4C100 42 81 62 87 115S41 197 78 211 174 162 238 202 327 213 369 176"/>
+            <path d="M154 9C119 41 97 64 101 115S56 184 84 195 180 147 237 186 323 198 364 160"/>
+          </g>
+          <g transform="rotate(-12 148 142)" stroke-linejoin="round">
+            <rect x="68" y="51" width="164" height="186" rx="6" fill="#aecaba"/>
+            <rect x="60" y="41" width="164" height="189" rx="5" fill="#fffcf3" stroke="#236254" stroke-width="1.6"/>
+            <path d="M81 62h79" stroke="#1a594b" stroke-width="5"/>
+            <path d="M81 73h49M81 84h119M81 90h104M81 178h107M81 185h92M81 192h118M81 199h105M81 206h53" stroke="#bbccc0" stroke-width="2.5"/>
+            <path d="M83 109h117M83 127h117M83 145h117" stroke="#dce6dc"/>
+            <path d="M83 149l18-11 17 6 17-24 13 5 16-13 15 7 20-16v59H83Z" fill="#d2e6d4"/>
+            <path d="M83 149l18-11 17 6 17-24 13 5 16-13 15 7 20-16" stroke="#167965" stroke-width="3.2"/>
+            <path d="M83 141l20 7 16-18 18 15 24-13 15 4 23-9" stroke="#de8a46" stroke-width="2.4"/>
+            <path d="M82 103v59h119" stroke="#286454" stroke-width="1.4"/>
+            <circle cx="164" cy="112" r="3.7" fill="#126655"/>
+            <path d="M190 41v31l8-6 8 6V41Z" fill="#d48947"/>
+          </g>
+          <g stroke="#195a49" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M218 160C238 123 285 94 292 28" stroke-width="2"/>
+            <path d="M284 64Q273 24 302 8Q311 44 284 64ZM260 104Q292 61 331 71Q309 106 260 104Z" fill="#388b68" stroke-width="1.4"/>
+            <path d="M273 87Q248 80 248 31Q276 46 273 87ZM238 131Q250 106 274 120L238 131Z" fill="#83b388" stroke-width="1.4"/>
+            <path d="M285 61l12-37M273 85l-16-36M262 103l49-25" stroke="#d3e6c2" stroke-width="1.3"/>
+          </g>
+          <circle cx="257" cy="180" r="68" fill="#b5ccbc" opacity=".65"/>
+          <circle cx="251" cy="172" r="67" fill="#f6f0df" stroke="#1a554b" stroke-width="1.8"/>
+          <circle cx="251" cy="172" r="57" fill="#ebe4ce" stroke="#cec8b3"/>
+          <path d="M293 177c40-3 36 37 1 29l-12-5" stroke="#205a50" stroke-width="13" stroke-linecap="round"/>
+          <path d="M293 177c40-3 36 37 1 29l-12-5" stroke="#fffdf6" stroke-width="9" stroke-linecap="round"/>
+          <circle cx="251" cy="169" r="47" fill="#fffdf6" stroke="#19564b" stroke-width="1.8"/>
+          <circle cx="251" cy="169" r="39" fill="#9e572d"/>
+          <circle cx="249.5" cy="170" r="36" fill="#683922"/>
+          <path d="M222 167a28 28 0 0 1 30-24" stroke="#dfab73" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M275 178q-4 14-17 17" stroke="#c48552" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="270" cy="157" r="2.4" fill="#e9b87b"/><circle cx="265" cy="152" r="1.6" fill="#e9b87b"/>
+          <g transform="rotate(23 127 228)" stroke="#365849" stroke-width="1.3" stroke-linejoin="round">
+            <path d="M53 222H179l18 5-18 5H53Z" fill="#edb355"/>
+            <path d="M179 222l18 5-18 5Z" fill="#f3d4ae"/>
+            <path d="M190 225l7 2-7 2Z" fill="#365849"/>
+            <path d="M51 222h13v10H51Z" fill="#ca7959"/>
+            <path d="M64 222h6v10h-6Z" fill="#f8f4df"/>
+          </g>
+        </svg>
+      </div>
+      <section id="contribute" hidden>
+        <h2 data-en="Contribute to upkeep">赞助图库维护</h2>
+        <p data-en="Contributions are optional. Choose an amount on the provider’s site and check the recipient and payment frequency before you pay.">赞助完全自愿。请在对应平台核对收款人、金额以及是否为定期付款。</p>
+        <div id="supportChannels" class="support-actions"></div>
+      </section>
+      <section class="support-work">
+        <h2 data-en="Behind each figure">一张图是怎样收录的？</h2>
+        <div class="support-steps">
+          <div>
+            <h3 data-en="Select a figure">挑选配图</h3>
+            <p data-en="Find a figure that conveys a result or explains the method, and check that the labels and legend are legible.">从论文中挑选能说明研究结果或方法的图，检查图例、标注和坐标轴是否清晰完整。</p>
+          </div>
+          <div>
+            <h3 data-en="Check permissions">核对授权</h3>
+            <p data-en="Check the paper’s license, the figure credit and exceptions for third-party material such as maps or photos.">逐张核对原文许可和图注，检查底图、照片等第三方素材是否另有使用条件。</p>
+          </div>
+          <div>
+            <h3 data-en="Make it searchable">整理与维护</h3>
+            <p data-en="Write titles in Chinese and English, tag the topic and chart type, and check the link to the paper.">整理中英文图名、主题和图形类型，核对作者、期刊与原文链接。</p>
+          </div>
+        </div>
+      </section>
+      <p class="support-note" data-en="The gallery is free to browse. Supporting EnvFigure does not grant permission to reuse figures. Check each figure’s license before reuse.">图库免费开放。支持项目不会改变配图的授权范围，使用前请核对每张图的许可和署名要求。</p>
+    </main>
+    <footer id="about">
+      <p
+        data-en="Open a figure for its source, attribution and license. Check the original paper and license before reuse."
+      >
+        图像归各原作者或权利人所有。每张图的详情列有原文、许可和处理说明。使用前请核对原文及相应许可。
+      </p>
+      <p id="storage">收藏只在当前浏览器中保存。清除本站数据、换设备或换网址后，收藏可能无法显示。</p>
+      <div id="reading" hidden></div>
+      <p><a href="#support" data-en="Support EnvFigure">支持 EnvFigure</a></p>
+      <p id="disclaimer">
+        <strong data-en="Disclaimer">免责声明</strong>
+        <span
+          data-en="This site displays figures solely for educational purposes and makes no commercial use of them. Each figure remains subject to its original license and credit requirements."
+          >本站展示的论文配图仅供学习使用，不作商业用途。各图的使用与署名要求以原文及其许可条款为准。</span
+        >
+      </p>
+    </footer>
+    <dialog id="detail" aria-labelledby="name">
+      <div class="nav">
+        <span id="position" aria-live="polite"></span>
+        <button id="prev" data-en="Previous">上一张</button>
+        <button id="next" data-en="Next">下一张</button>
+        <button id="close" aria-label="关闭">×</button>
+      </div>
+      <div id="content">
+        <div id="stage">
+          <div id="view"></div>
+          <div id="strip" role="group" aria-label="本篇全部配图"></div>
+        </div>
+        <aside>
+          <p
+            id="reviewFlag"
+            hidden
+            data-en="Rights review pending. Check the source paper and any third-party credits before use."
+          >
+            图片授权待复核，请核对原文和第三方署名。
+          </p>
+          <div id="detailSource" class="source"></div>
+          <h2 id="name"></h2>
+
+          <div class="actions">
+            <button id="star"></button><button id="copy" data-en="Copy link">复制单图链接</button>
+          </div>
+          <p id="feedback" role="status"></p>
+          <h3 data-en="Source paper">论文出处</h3>
+          <div id="original"></div>
+          <h3 data-en="Attribution and license">署名与许可</h3>
+          <div id="rights"></div>
+        </aside>
+      </div>
+    </dialog>
+    <script src="catalog.js"></script>
+    <script>
+      'use strict'
+      if (typeof GALLERY !== 'undefined') {
+        const $ = (id) => document.getElementById(id)
+        const el = (tag, text, cls) => {
+          const n = document.createElement(tag)
+          if (text != null) n.textContent = String(text)
+          if (cls) n.className = cls
+          return n
+        }
+        function link(text, url) {
+          if (typeof url !== 'string' || !/^https:\/\/[^/]/i.test(url) || /[\s<>"\\]/.test(url))
+            return el('span', text)
+          try {
+            const u = new URL(url)
+            if (u.username || u.password || !u.hostname || u.protocol !== 'https:')
+              return el('span', text)
+            const a = el('a', text)
+            a.href = u.href
+            a.target = '_blank'
+            a.rel = 'noopener noreferrer'
+            return a
+          } catch {
+            return el('span', text)
+          }
+        }
+        const validId = (id) => typeof id === 'string' && /^[0-9a-f]{20}$/.test(id)
+        $('intro').hidden = true
+        const all = GALLERY.figures.filter(
+          (f) =>
+            validId(f.id) &&
+            (GALLERY.preview === true
+              ? /^example\/figure-\d+\.webp$/.test(f.thumb) && f.image === f.thumb
+              : /^thumbs\/[a-f0-9]{64}\.webp$/.test(f.thumb) &&
+                /^assets\/[a-f0-9]{64}\.webp$/.test(f.image)),
+        )
+        const byId = new Map(all.map((f) => [f.id, f]))
+        const reviewPreview = GALLERY.reviewPreview === true
+        $('reviewBanner').hidden = !reviewPreview
+        // A selected image always opens the rest of its paper in this catalog.
+        const papers = new Map()
+        for (const f of all) {
+          if (!papers.has(f.doi)) papers.set(f.doi, [])
+          papers.get(f.doi).push(f)
+        }
+        const covers = new Map()
+        const order = (label) =>
+          /^fig(?:ure)?\.?\s*\d/i.test(label) ? 0 : /^extended/i.test(label) ? 1 : 2
+        const numeric = new Intl.Collator('en', { numeric: true, sensitivity: 'base' })
+        for (const [doi, items] of papers) {
+          covers.set(
+            doi,
+            items.find((f) => f.cover === true) ||
+              items.find((f) => /^fig(?:ure)?\.?\s*1\.?$/i.test(f.label.trim())) ||
+              items[0],
+          )
+          items.sort((a, b) => order(a.label) - order(b.label) || numeric.compare(a.label, b.label))
+        }
+        // The index can also include papers available only as links. Older
+        // packages carry their bibliographic information on the figure rows.
+        const records = new Map()
+        for (const p of GALLERY.papers || []) {
+          if (p.doi && p.title && !records.has(p.doi)) records.set(p.doi, p)
+        }
+        for (const [doi, f] of covers) {
+          if (!records.has(doi))
+            records.set(doi, {
+              doi,
+              title: f.paper,
+              authors: f.credit,
+              journal: f.journal,
+              year: f.year,
+              topics: f.topics,
+              url: f.url,
+            })
+        }
+        const publicationYear = (f) => (/^[1-9]\d{3}$/.test(String(f.year)) ? String(f.year) : '')
+        const bibliography = [...records.values()]
+        const allowLocalFilter = reviewPreview && bibliography.some((p) => p.localSelection === true)
+        $('localPapers').hidden = !allowLocalFilter
+        let localOnly = false
+        const journals = [...new Set(bibliography.map((p) => p.journal).filter(Boolean))].sort(
+          numeric.compare,
+        )
+        const years = [...new Set(bibliography.map(publicationYear).filter(Boolean))].sort().reverse()
+        const kinds = new Set(all.map((f) => f.kind).filter(Boolean))
+        const indexedUrls = new Set(bibliography.map((p) => p.url))
+        const related = (GALLERY.links || []).filter((entry) => !indexedUrls.has(entry.url))
+        $('mode').hidden = !all.length || !bibliography.length
+        $('filters').classList.toggle('no-images', !all.length)
+        $('kind').hidden = $('saved').hidden = !all.length
+        let indexView = !all.length && !!bibliography.length
+        const topics = {
+          废塑料贸易: 'Plastic waste trade',
+          环境影响评估: 'Environmental impact assessment',
+          贸易流向: 'Trade flows',
+          回收经济性: 'Recycling economics',
+          污染排放: 'Pollutant emissions',
+          系统边界: 'System boundaries',
+          情景比较: 'Scenario comparison',
+          不确定性: 'Uncertainty',
+          气候变化: 'Climate change',
+          大气环境: 'Atmosphere',
+          水资源: 'Water resources',
+          水污染: 'Water pollution',
+          碳循环: 'Carbon cycle',
+          土壤环境: 'Soils',
+          生态系统: 'Ecosystems',
+          生物多样性: 'Biodiversity',
+          海洋环境: 'Oceans',
+          冰冻圈: 'Cryosphere',
+          极端事件: 'Extreme events',
+          土地利用: 'Land use',
+          温室气体: 'Greenhouse gases',
+          环境健康: 'Environmental health',
+          塑料污染: 'Plastic pollution',
+          能源转型: 'Energy transition',
+          废弃物管理: 'Waste management',
+          化学污染物: 'Chemical pollutants',
+          环境教育: 'Environmental education',
+          可持续发展: 'Sustainable development',
+        }
+        const types = {
+          桑基图: 'Sankey diagram',
+          柱状图: 'Bar chart',
+          流程图: 'Flowchart',
+          组合图: 'Composite figure',
+          气泡图: 'Bubble chart',
+          矩阵图: 'Matrix chart',
+          地图: 'Map',
+          折线图: 'Line chart',
+          散点图: 'Scatter plot',
+          网络图: 'Network diagram',
+          箱线图: 'Box plot',
+          其他: 'Other',
+          热力图: 'Heatmap',
+          示意图: 'Schematic',
+          小提琴图: 'Violin plot',
+          直方图: 'Histogram',
+          面积图: 'Area chart',
+          三元图: 'Ternary plot',
+          雷达图: 'Radar chart',
+          饼图: 'Pie chart',
+          等值线图: 'Contour plot',
+        }
+        const notes = {
+          '自 PDF 裁出图区并转为 WebP': 'Cropped from the PDF and converted to WebP.',
+          '从 PDF 裁出图区，生成 WebP 预览和缩略图':
+            'Cropped from the PDF to create a WebP preview and thumbnail.',
+          '从开放全文获取原图，生成 WebP 预览和缩略图':
+            'WebP preview and thumbnail created from the open full text.',
+          '从出版社取得图文摘要原图，生成 WebP 预览和缩略图': 'Graphical abstract from the publisher, converted to a WebP preview and thumbnail.',
+          '手动补图，生成 WebP 预览和缩略图':
+            'WebP preview and thumbnail created from a manually supplied image.',
+          '手动校正图片，生成 WebP 预览和缩略图':
+            'WebP preview and thumbnail created from a manually corrected image.',
+          'RCR 2020 ｜全球废塑料贸易网络与中国进口禁令':
+            'RCR 2020 · Global plastic waste trade networks and China’s import ban',
+        }
+        const topicSet = new Set()
+        const topicCounts = new Map(Object.keys(topics).map((key) => [key, 0]))
+        for (const p of bibliography)
+          for (const t of new Set(p.topics || [])) topicCounts.set(t, (topicCounts.get(t) || 0) + 1)
+        const topicKeys = [...topicCounts.keys()].sort((a, b) => topicCounts.get(b) - topicCounts.get(a))
+        const topicButtons = new Map()
+        const primaryTopics = 7
+        let expanded = false
+        const pref = (k) => {
+          try {
+            return localStorage.getItem('envfigure.' + k)
+          } catch {
+            return null
+          }
+        }
+        function remember(k, v) {
+          try {
+            localStorage.setItem('envfigure.' + k, String(v))
+          } catch {}
+        }
+        let english = pref('lang') === 'en'
+        const tr = (zh, en) => (english ? en : zh)
+        const kindName = (k) => tr(k, types[k] || k)
+        const topicName = (key) => tr(key, topics[key] || key)
+        const titleOf = (f) =>
+          tr(f.title, f.title_en || (/[一-鿿]/.test(f.title) ? f.label + ' · ' + f.paper : f.title))
+        const detail = $('detail')
+        const shortJournal = (s) => (s === 'Environmental Science & Technology' ? 'ES&T' : s)
+        const abbreviations = new Map([
+          ['The International Journal of Life Cycle Assessment', 'Int. J. Life Cycle Assess.'],
+          ['Resources, Conservation and Recycling', 'Resour. Conserv. Recycl.'],
+          ['Resources, Conservation & Recycling', 'Resour. Conserv. Recycl.'],
+          ['Resources, Conservation & Recycling Advances', 'RCR Advances'],
+          ['Environmental Research Letters', 'Environ. Res. Lett.'],
+          ['Environmental Science and Pollution Research', 'Environ. Sci. Pollut. Res.'],
+          ['ACS Sustainable Chemistry & Engineering', 'ACS Sustain. Chem. Eng.'],
+          ['Current Opinion in Green and Sustainable Chemistry', 'Curr. Opin. Green Sustain. Chem.'],
+          ['Journal of Environmental Management', 'J. Environ. Manage.'],
+          ['Journal of Cleaner Production', 'J. Clean. Prod.'],
+          ['Environmental Modeling & Assessment', 'Environ. Model. Assess.'],
+          ['Environmental Challenges', 'Environ. Chall.'],
+          ['Clean Technologies and Environmental Policy', 'Clean Technol. Environ. Policy'],
+          ['Circular Economy and Sustainability', 'Circ. Econ. Sustain.'],
+          ['Nature Communications', 'Nat. Commun.'],
+          ['Environmental Science & Technology', 'ES&T'],
+          ['Atmospheric Chemistry and Physics', 'Atmos. Chem. Phys.'],
+          ['Hydrology and Earth System Sciences', 'Hydrol. Earth Syst. Sci.'],
+          ['Earth System Science Data', 'Earth Syst. Sci. Data'],
+          ['Earth System Dynamics', 'Earth Syst. Dyn.'],
+          ['Environmental Health Perspectives', 'Environ. Health Perspect.'],
+          ['Communications Earth & Environment', 'Commun. Earth Environ.'],
+          ['Environment International', 'Environ. Int.'],
+          ['Natural Hazards and Earth System Sciences', 'Nat. Hazards Earth Syst. Sci.'],
+          ['Proceedings of the National Academy of Sciences', 'PNAS'],
+          ['Science of The Total Environment', 'Sci. Total Environ.'],
+          ['Global Change Biology', 'Glob. Change Biol.'],
+          ['Environmental Research', 'Environ. Res.'],
+          ['Environmental Pollution', 'Environ. Pollut.'],
+          ['Nature Climate Change', 'Nat. Clim. Chang.'],
+        ])
+        function byline(f) {
+          const row = el('div', null, 'byline')
+          const journal = f.journal.trim()
+          const year = publicationYear(f)
+          if (journal) {
+            const name = el('span', null, 'journal-name')
+            name.append(el('span', journal, 'journal-full'))
+            const short = abbreviations.get(journal) || journal
+            if (short !== journal) {
+              const abbreviation = el('span', short, 'journal-short')
+              abbreviation.setAttribute('aria-label', journal)
+              name.append(abbreviation)
+            }
+            row.append(name)
+          }
+          if (year) row.append(el('time', year))
+          row.title = [journal, year].filter(Boolean).join(' · ')
+          return row
+        }
+        const source = (f) =>
+          [shortJournal(f.journal), publicationYear(f), f.label, kindName(f.kind)]
+            .filter(Boolean)
+            .join(' · ')
+        const normalize = (text) => text.normalize('NFKC').toLowerCase()
+        const paperSearch = new Map(
+          bibliography.map((p) => [
+            p.doi,
+            normalize(
+              [
+                p.title,
+                p.authors,
+                p.doi,
+                p.url,
+                p.journal,
+                abbreviations.get(p.journal),
+                publicationYear(p),
+                ...(p.topics || []).flatMap((t) => [t, topics[t]]),
+              ].join(' '),
+            ),
+          ]),
+        )
+        const searchIndex = all.map((f) =>
+          normalize(
+            [paperSearch.get(f.doi), f.title, f.title_en, f.credit, f.label, f.kind, types[f.kind]].join(
+              ' ',
+            ),
+          ),
+        )
+
+        let columnPreference = Number(pref('columns'))
+        function columns(value) {
+          if (![2, 3, 4, 5].includes(value))
+            value = window.innerWidth > 1080 ? 4 : window.innerWidth > 760 ? 3 : 2
+          $('grid').style.setProperty('--cols', value)
+          $('grid').dataset.columns = String(value)
+          for (const b of $('cols').children) {
+            const n = Number(b.value)
+            b.setAttribute('aria-pressed', String(n === value))
+            b.setAttribute('aria-label', tr(n + ' 列', n + ' columns'))
+            b.onclick = () => {
+              columnPreference = n
+              remember('columns', n)
+              columns(n)
+            }
+          }
+        }
+        window.addEventListener('resize', () => columns(columnPreference))
+        function choices(id, name, values, label) {
+          const select = $(id),
+            old = select.value
+          select.replaceChildren(new Option(name, ''))
+          for (const value of values) select.add(new Option(label(value), value))
+          select.value = old
+          select.setAttribute('aria-label', name)
+        }
+        function updateTopics() {
+          let collapsible = false
+          for (const [key, button] of topicButtons) {
+            const selected = key ? topicSet.has(key) : !topicSet.size
+            const extra = key && topicKeys.indexOf(key) >= primaryTopics && !selected
+            if (extra) collapsible = true
+            button.hidden = !expanded && !!extra
+            button.setAttribute('aria-pressed', String(selected))
+          }
+          const toggle = $('moreTopics')
+          toggle.hidden = !collapsible
+          toggle.setAttribute('aria-expanded', String(expanded))
+          toggle.textContent = expanded ? tr('收起', 'Show less') : tr('更多主题', 'More topics')
+        }
+        // Support page. Links are set locally, never read from a request or a research record.
+        const supportLinks = {"afdian":"","alipay":"","wise":"","github":"https://github.com/HuiYaoooo/EnvFigure"}
+        const publicGallery = 'https://envfigures.pages.dev/'
+        function supportURL(provider, raw) {
+          if (!raw || /[\s\\]/.test(raw)) return ''
+          let u
+          try { u = new URL(raw) } catch { return '' }
+          if (u.protocol !== 'https:' || u.username || u.password || u.port || u.hash || u.search)
+            return ''
+          const routes = {
+            afdian: [['afdian.com', 'afdian.net'], /^\/a\/[A-Za-z0-9_.-]+\/?$/],
+            alipay: [['qr.alipay.com'], /^\/[A-Za-z0-9_-]+\/?$/],
+            wise: [['wise.com'], /^\/pay\/me\/[A-Za-z0-9_-]+\/?$/],
+            github: [['github.com'], /^\/[A-Za-z0-9-]+\/[A-Za-z0-9_.-]+\/?$/],
+          }
+          const [hosts, path] = routes[provider]
+          return hosts.includes(u.hostname) && path.test(u.pathname) ? u.href : ''
+        }
+        function supportContent() {
+          const channels = $('supportChannels')
+          channels.replaceChildren()
+          for (const [provider, label] of [
+            ['afdian', tr('爱发电', 'Afdian')], ['alipay', tr('支付宝', 'Alipay')], ['wise', 'Wise'],
+          ]) {
+            const url = supportURL(provider, supportLinks[provider])
+            if (!url) continue
+            const a = document.createElement('a')
+            a.target = '_blank'
+            a.rel = 'noopener noreferrer'
+            a.href = url
+            a.textContent = label + ' ↗'
+            channels.append(a)
+          }
+          $('contribute').hidden = !channels.childElementCount
+          const repo = supportURL('github', supportLinks.github)
+          $('repoLink').hidden = !repo
+          if (repo) $('repoLink').href = repo
+          $('shareNotice').textContent = ''
+          const subject = tr('EnvFigure · 环境科学论文图库', 'EnvFigure · Environmental Science Figure Gallery')
+          const note = tr('分享一个可以按图形、期刊和主题浏览论文配图的图库。', 'A gallery of environmental science figures you can browse by chart type, journal or topic.')
+          $('mailGallery').href = 'mailto:?subject=' + encodeURIComponent(subject)
+            + '&body=' + encodeURIComponent(note + '\n\n' + publicGallery)
+          if (!$('supportPage').hidden) document.title = tr('支持 EnvFigure', 'Support EnvFigure')
+        }
+        $('shareGallery').onclick = async () => {
+          try {
+            await navigator.clipboard.writeText(publicGallery)
+            $('shareNotice').textContent = tr('已复制图库链接', 'Gallery link copied')
+          } catch {
+            window.prompt(tr('复制图库链接', 'Copy gallery link'), publicGallery)
+          }
+        }
+        // End support page.
+        function changeLanguage(en) {
+          english = en
+          remember('lang', en ? 'en' : 'zh')
+          localize()
+          render()
+        }
+        $('zh').onclick = () => changeLanguage(false)
+        $('en').onclick = () => changeLanguage(true)
+        function localize() {
+          document.documentElement.lang = tr('zh-CN', 'en')
+          document.title =
+            'EnvFigure · ' + tr('环境科学论文图库', 'Environmental Science Figure Gallery')
+          for (const e of document.querySelectorAll('[data-en]')) {
+            e.dataset.zh ??= e.textContent
+            e.textContent = tr(e.dataset.zh, e.dataset.en)
+          }
+          supportContent()
+          $('zh').setAttribute('aria-pressed', String(!english))
+          $('en').setAttribute('aria-pressed', String(english))
+          $('mode').setAttribute('aria-label', tr('浏览方式', 'Browse by'))
+          $('index').setAttribute('aria-label', tr('论文索引', 'Paper index'))
+          $('search').placeholder = all.length
+            ? tr('搜索论文、图名、作者或 DOI', 'Paper, figure, author or DOI')
+            : tr('搜索论文、作者或 DOI', 'Paper, author or DOI')
+          $('search').setAttribute('aria-label', $('search').placeholder)
+          choices('journal', tr('全部期刊', 'All journals'), journals, shortJournal)
+          choices('year', tr('全部年份', 'All years'), years, String)
+          choices('kind', tr('全部图形', 'All types'), kinds, kindName)
+          $('topics').setAttribute(
+            'aria-label',
+            tr('论文主题，可多选，匹配任一主题', 'Paper topics, match any selected topic'),
+          )
+          $('topics').replaceChildren()
+          topicButtons.clear()
+          for (const key of ['', ...topicKeys]) {
+            const b = el('button', key ? topicName(key) : tr('全部', 'All'))
+            b.value = key
+            b.onclick = () => {
+              if (!key) topicSet.clear()
+              else if (topicSet.has(key)) topicSet.delete(key)
+              else topicSet.add(key)
+              render()
+            }
+            topicButtons.set(key, b)
+            $('topics').append(b)
+          }
+          const toggle = el('button')
+          toggle.id = 'moreTopics'
+          toggle.onclick = () => {
+            expanded = !expanded
+            updateTopics()
+          }
+          $('topics').append(toggle)
+          $('grid').setAttribute('aria-label', tr('论文代表图', 'Featured figures by paper'))
+          $('close').setAttribute('aria-label', tr('关闭', 'Close'))
+          $('strip').setAttribute('aria-label', tr('本篇配图', 'Figures from this paper'))
+          $('storage').textContent = storageNotice()
+          columns(columnPreference)
+          $('reading').hidden = !related.length
+          $('reading').replaceChildren(
+            el('strong', tr('延伸阅读 · 仅链接', 'Further reading · Links only')),
+          )
+          for (const entry of related.slice(0, 8))
+            $('reading').append(link(tr(entry.title, notes[entry.title] || entry.title), entry.url))
+          if (related.length > 8) {
+            const others = el('details')
+            others.append(
+              el(
+                'summary',
+                tr('更多原文链接', 'More source papers') + ' (' + (related.length - 8) + ')',
+              ),
+            )
+            for (const entry of related.slice(8)) {
+              const line = el('p')
+              line.append(link(tr(entry.title, notes[entry.title] || entry.title), entry.url))
+              others.append(line)
+            }
+            $('reading').append(others)
+          }
+        }
+        function storageNotice() {
+          return durable
+            ? tr(
+                '收藏、语言和列数保存在当前浏览器中。更换设备或网址后不会自动同步。',
+                'Favorites, language and layout are saved in this browser only. They do not sync across devices or websites.',
+              )
+            : tr(
+                '浏览器未允许保存收藏，当前收藏仅在本次打开页面期间有效。',
+                'This browser cannot save favorites beyond this visit.',
+              )
+        }
+        const favKey = 'envfigure.favorites.v1'
+        let durable = true
+        function readArray(key) {
+          try {
+            const a = JSON.parse(localStorage.getItem(key))
+            return Array.isArray(a) ? a : []
+          } catch {
+            return []
+          }
+        }
+        const favorites = new Set(readArray(favKey).filter(validId))
+        const legacy = new Set(readArray('seaPlastics').filter(Number.isInteger))
+        const migrated = new Set(readArray(favKey + '.migrated').filter(Number.isInteger))
+        function saveStars() {
+          try {
+            localStorage.setItem(favKey, JSON.stringify([...favorites]))
+            localStorage.setItem(favKey + '.migrated', JSON.stringify([...migrated]))
+          } catch {
+            durable = false
+            $('storage').textContent = storageNotice()
+          }
+        }
+        for (const f of all) {
+          if (legacy.has(f.legacy) && !migrated.has(f.legacy)) {
+            favorites.add(f.id)
+            migrated.add(f.legacy)
+          }
+        }
+        if (migrated.size) saveStars()
+        function star(btn, f) {
+          const active = favorites.has(f.id)
+          btn.setAttribute('aria-pressed', String(active))
+          const icon = active ? '★' : '☆'
+          btn.textContent =
+            btn.id === 'star' ? icon + ' ' + (active ? tr('已收藏', 'Saved') : tr('收藏', 'Save')) : icon
+          btn.title = active ? tr('取消收藏', 'Remove from favorites') : tr('收藏', 'Add to favorites')
+          btn.setAttribute('aria-label', btn.title + ' · ' + titleOf(f))
+          btn.onclick = () => {
+            if (favorites.has(f.id)) favorites.delete(f.id)
+            else favorites.add(f.id)
+            saveStars()
+            star(btn, f)
+            if (!durable) {
+              if (detail.open) $('feedback').textContent = $('storage').textContent
+              else $('notice').textContent = $('storage').textContent
+            }
+            const other = document.getElementById('save-' + f.id)
+            if (other && other !== btn) star(other, f)
+            if (!detail.open && onlySaved) render()
+          }
+        }
+        function license(container, f) {
+          const credit = f.credit || records.get(f.doi)?.authors
+          if (credit)
+            container.append(
+              el('p', tr('署名 · ' + credit, 'Credit · ' + credit.replace('插画与设计致谢', 'Illustration and design by'))),
+            )
+          if (f.copyright_notice) container.append(el('p', f.copyright_notice))
+          if (f.license) {
+            const licenseText = el('p')
+            if (reviewPreview) licenseText.append(tr('论文许可 · ', 'Article license · '))
+            licenseText.append(link(f.license, f.license_url))
+            container.append(licenseText)
+          }
+          if (f.evidence && f.evidence !== f.url && f.evidence !== f.license_url) {
+            const evidence = link(tr('查看许可依据', 'License evidence'), f.evidence)
+            if (evidence.href) container.append(evidence)
+          }
+          if (f.changes)
+            container.append(
+              el(
+                'p',
+                tr(
+                  '图像处理 · ' + f.changes,
+                  'Image processing · ' + (f.changes_en || notes[f.changes] || f.changes),
+                ),
+              ),
+            )
+        }
+        function card(f) {
+          const a = el('article'),
+            img = el('img'),
+            thumb = el('button', null, 'thumb')
+          const count = papers.get(f.doi).length,
+            title = titleOf(f)
+          img.alt = title
+          img.loading = 'lazy'
+          img.decoding = 'async'
+          img.src = f.thumb
+          thumb.title = tr(
+            '查看本篇 ' + count + ' 张图',
+            'View ' + count + (count === 1 ? ' figure' : ' figures') + ' from this paper',
+          )
+          thumb.setAttribute('aria-label', title + ' · ' + thumb.title)
+          thumb.append(img)
+          thumb.onclick = () => show(f)
+          const body = el('div', null, 'meta'),
+            heading = el('h2'),
+            original = link(title, f.url)
+          original.className = 'paperlink'
+          original.title = title + ' · ' + tr('阅读原文', 'Read paper') + ' · ' + f.doi
+          original.setAttribute('aria-label', title + ' · ' + tr('阅读原文', 'Read paper'))
+          heading.append(original)
+          const fav = el('button')
+          fav.id = 'save-' + f.id
+          star(fav, f)
+          body.append(byline(f), heading, fav)
+          a.append(thumb, body)
+          return a
+        }
+        function paperRow(p, figure) {
+          const row = el('tr')
+          const title = link(p.title, p.url)
+          title.className = 'paperlink'
+          title.title = tr('阅读原文', 'Read paper')
+          const paper = el('td')
+          const actions = el('div', null, 'paper-actions')
+          actions.append(link('DOI ' + p.doi, p.url))
+          if (figure) {
+            const button = el('button', tr('查看配图', 'View figures'), 'plain')
+            button.setAttribute('aria-label', button.textContent + ' · ' + p.title)
+            button.onclick = () => show(figure)
+            actions.append(button)
+          }
+          paper.append(title, actions)
+          const list = el('td')
+          const tags = el('div', null, 'paper-topics')
+          for (const key of p.topics || []) tags.append(el('span', topicName(key)))
+          if (tags.children.length) list.append(tags)
+          else list.textContent = '—'
+          row.append(el('td', publicationYear(p) || '—'), el('td', p.journal || '—'), paper, list)
+          return row
+        }
+        let matches = [],
+          shown = 0,
+          onlySaved = false,
+          current = null
+        const batch = 30
+        const sentinel = $('loadSentinel')
+        const prefetch = 480
+        let loadFrame = null
+        // Recheck after layout in case the first batch still fits the viewport.
+        function queueBatch() {
+          if ($('galleryPage').hidden || sentinel.hidden || loadFrame !== null) return
+          loadFrame = requestAnimationFrame(() => {
+            loadFrame = null
+            if (!$('galleryPage').hidden && !sentinel.hidden && sentinel.getBoundingClientRect().top <= innerHeight + prefetch)
+              appendBatch()
+          })
+        }
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              if (entries.some((entry) => entry.isIntersecting)) queueBatch()
+            },
+            { rootMargin: '0px 0px ' + prefetch + 'px 0px' },
+          )
+          observer.observe(sentinel)
+        } else {
+          window.addEventListener('scroll', queueBatch, { passive: true })
+        }
+        window.addEventListener('resize', queueBatch)
+        function appendBatch(size = batch) {
+          const section = document.createDocumentFragment()
+          for (const row of matches.slice(shown, shown + size)) {
+            section.append(indexView ? paperRow(row.paper, row.figure) : card(row))
+            shown++
+          }
+          const destination = indexView ? $('records') : $('grid')
+          destination.append(section)
+          sentinel.hidden = shown >= matches.length
+          queueBatch()
+        }
+        function render() {
+          const terms = normalize($('search').value).trim().split(/\s+/)
+          const journal = $('journal').value,
+            year = $('year').value,
+            kind = $('kind').value
+          const eligible = new Set(
+            bibliography
+              .filter(
+                (p) =>
+                  (!localOnly || p.localSelection === true) &&
+                  (!topicSet.size || p.topics?.some((t) => topicSet.has(t))) &&
+                  (!year || year === publicationYear(p)) &&
+                  (!journal || journal === p.journal),
+              )
+              .map((p) => p.doi),
+          )
+          const chosen = new Map()
+          all.forEach((f, i) => {
+            if (
+              !eligible.has(f.doi) ||
+              (onlySaved && !favorites.has(f.id)) ||
+              (kind && kind !== f.kind) ||
+              !terms.every((t) => searchIndex[i].includes(t))
+            )
+              return
+            if (!chosen.has(f.doi) || covers.get(f.doi) === f) chosen.set(f.doi, f)
+          })
+          if (indexView) {
+            matches = []
+            for (const p of bibliography) {
+              if (!eligible.has(p.doi)) continue
+              const figure = chosen.get(p.doi)
+              // Index-only records are searchable unless a figure-specific filter is active.
+              if (
+                figure ||
+                (!onlySaved && !kind && terms.every((t) => paperSearch.get(p.doi).includes(t)))
+              )
+                matches.push({ paper: p, figure })
+            }
+          } else matches = [...chosen.values()]
+          updateTopics()
+          $('figuresView').setAttribute('aria-pressed', String(!indexView))
+          $('papersView').setAttribute('aria-pressed', String(indexView))
+          $('columns').hidden = $('grid').hidden = indexView
+          $('index').hidden = !indexView || !matches.length
+          $('notice').textContent = ''
+          $('localPapers').setAttribute('aria-pressed', String(localOnly))
+          $('columns').parentElement.hidden = indexView && !allowLocalFilter
+          $('saved').setAttribute('aria-pressed', String(onlySaved))
+          $('saved').textContent = (onlySaved ? '★ ' : '☆ ') + tr('已收藏', 'Favorites')
+          $('grid').replaceChildren()
+          $('records').replaceChildren()
+          shown = 0
+          appendBatch()
+          $('empty').hidden = matches.length > 0
+          $('hint').textContent = indexView
+            ? tr('没有匹配的论文，请调整搜索或筛选条件。', 'No papers match your search or filters.')
+            : !all.length
+              ? tr('暂时没有公开的配图。', 'No figures have been published yet.')
+              : onlySaved
+                ? tr('当前筛选下没有收藏的图片。', 'No favorites match these filters.')
+                : tr(
+                    '没有匹配的图片，请调整搜索或筛选条件。',
+                    'No figures match your search or filters.',
+                  )
+          $('reset').hidden = !bibliography.length
+        }
+        function reset() {
+          $('search').value = ''
+          $('journal').value = ''
+          $('year').value = ''
+          $('kind').value = ''
+          onlySaved = false
+          localOnly = false
+          topicSet.clear()
+          render()
+        }
+        $('reset').onclick = reset
+        $('figuresView').onclick = () => {
+          if (!indexView) return
+          indexView = false
+          render()
+        }
+        $('papersView').onclick = () => {
+          if (indexView) return
+          indexView = true
+          render()
+        }
+        $('localPapers').onclick = () => {
+          if (!allowLocalFilter) return
+          localOnly = !localOnly
+          render()
+        }
+        $('saved').onclick = () => {
+          onlySaved = !onlySaved
+          render()
+        }
+        $('search').oninput = render
+        $('journal').onchange = $('year').onchange = $('kind').onchange = render
+        const hash = (f) => '#figure-' + f.id
+        function setHash(value) {
+          if (location.hash === value) return
+          try {
+            history.replaceState(null, '', location.href.split('#')[0] + value)
+          } catch {
+            location.hash = value
+          }
+        }
+        function filmstrip(f, items, index) {
+          const strip = $('strip')
+          if (strip.dataset.doi !== f.doi || strip.lang !== document.documentElement.lang) {
+            strip.dataset.doi = f.doi
+            strip.lang = document.documentElement.lang
+            strip.replaceChildren()
+            for (const item of items) {
+              const btn = el('button'),
+                preview = el('img')
+              preview.alt = ''
+              preview.loading = 'lazy'
+              preview.src = item.thumb
+              btn.title = item.label + ' · ' + titleOf(item)
+              btn.setAttribute('aria-label', btn.title)
+              btn.append(preview, el('span', item.label))
+              btn.onclick = () => show(item)
+              strip.append(btn)
+            }
+          }
+          for (const [i, btn] of Array.from(strip.children).entries()) {
+            btn.setAttribute('aria-current', String(i === index))
+          }
+          strip.hidden = items.length < 2
+          const active = strip.children[index]
+          if (strip.contains(document.activeElement)) active.focus({ preventScroll: true })
+          strip.scrollLeft +=
+            active.getBoundingClientRect().left -
+            strip.getBoundingClientRect().left -
+            (strip.clientWidth - active.offsetWidth) / 2
+        }
+        function show(f) {
+          current = f
+          $('reviewFlag').hidden = !reviewPreview || !f.reviewPending
+          const items = papers.get(f.doi),
+            i = items.indexOf(f)
+          $('prev').hidden = $('next').hidden = items.length < 2
+          $('position').textContent = tr(
+            '第 ' + (i + 1) + ' 张，共 ' + items.length + ' 张',
+            'Figure ' + (i + 1) + ' of ' + items.length,
+          )
+          $('prev').disabled = $('next').disabled = items.length < 2
+          $('detailSource').textContent = source(f)
+          $('name').textContent = titleOf(f)
+          $('feedback').textContent = ''
+          const large = el('img'),
+            openImage = el('a')
+          large.src = f.image
+          large.alt = titleOf(f)
+          openImage.href = f.image
+          openImage.target = '_blank'
+          openImage.rel = 'noopener noreferrer'
+          openImage.title = tr('新窗口查看大图', 'View full image in a new tab')
+          openImage.append(large)
+          $('view').replaceChildren(openImage)
+          const openPaper = link(f.paper, f.url)
+          openPaper.title = tr('阅读原文', 'Read paper')
+          $('original').replaceChildren(
+            openPaper,
+            el(
+              'p',
+              [
+                f.journal,
+                publicationYear(f),
+                f.label,
+                f.page ? tr('第 ' + f.page + ' 页', 'p. ' + f.page) : '',
+              ]
+                .filter(Boolean)
+                .join(' · '),
+            ),
+            link('DOI ' + f.doi, f.url),
+          )
+          if (f.source && f.source !== f.url) {
+            const originalFig = link(tr('查看来源原图', 'View original figure'), f.source)
+            if (originalFig.href) {
+              const line = el('p')
+              line.append(originalFig)
+              $('original').append(line)
+            }
+          }
+          $('rights').replaceChildren()
+          license($('rights'), f)
+          star($('star'), f)
+          if (!detail.open) detail.showModal()
+          filmstrip(f, items, i)
+          detail.scrollTop = 0
+          setHash(hash(f))
+        }
+        function step(n) {
+          const items = papers.get(current.doi)
+          if (items.length > 1) show(items[(items.indexOf(current) + n + items.length) % items.length])
+        }
+        $('prev').onclick = () => step(-1)
+        $('next').onclick = () => step(1)
+        $('close').onclick = () => detail.close()
+        detail.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+            e.preventDefault()
+            step(e.key === 'ArrowLeft' ? -1 : 1)
+          }
+        })
+        detail.addEventListener('close', () => {
+          if (detail.open) return
+          if (current && location.hash === hash(current)) setHash('')
+          current = null
+          if (onlySaved) render()
+        })
+        $('copy').onclick = async () => {
+          const f = current,
+            local = location.protocol === 'file:'
+          const target = local
+            ? decodeURIComponent(location.pathname.split('/').pop()) + hash(f)
+            : location.origin + location.pathname + hash(f)
+          try {
+            await navigator.clipboard.writeText(target)
+            if (current === f)
+              $('feedback').textContent = local
+                ? tr(
+                    '已复制相对链接，在同一份图库中有效。',
+                    'Relative link copied for use in this gallery.',
+                  )
+                : tr('已复制单图链接。', 'Link copied.')
+          } catch {
+            if (current === f) window.prompt(tr('请手动复制链接', 'Copy link manually'), target)
+          }
+        }
+        let beforeSupport = 0
+        function follow() {
+          const onSupport = location.hash === '#support'
+          const leaving = !onSupport && !$('supportPage').hidden
+          if (onSupport) beforeSupport = window.scrollY
+          $('supportPage').hidden = !onSupport
+          $('galleryPage').hidden = $('about').hidden = onSupport
+          $('supportLink').hidden = $('aboutLink').hidden = onSupport
+          $('backToGallery').hidden = !onSupport
+          if (onSupport) {
+            if (detail.open) detail.close()
+            supportContent()
+            window.scrollTo(0, 0)
+            $('supportTitle').focus({preventScroll: true})
+            return
+          }
+          if (leaving) {
+            document.title = 'EnvFigure · ' + tr('环境科学论文图库', 'Environmental Science Figure Gallery')
+            if (!location.hash) window.scrollTo(0, beforeSupport)
+            $('supportLink').focus({preventScroll: true})
+            queueBatch()
+          }
+          // Keep an explicit jump to the footer stable as more rows would otherwise move it.
+          if (location.hash === '#about') {
+            if (detail.open) detail.close()
+            if (shown < matches.length) appendBatch(matches.length - shown)
+            $('about').scrollIntoView()
+            return
+          }
+          const old = /^#fig-(\d+)$/.exec(location.hash)
+          const f = old
+            ? all.find((s) => s.legacy === Number(old[1]) - 1)
+            : byId.get(location.hash.replace(/^#figure-/, ''))
+          if (f) {
+            if (current !== f) show(f)
+          } else {
+            if (detail.open) detail.close()
+            if (old || location.hash.startsWith('#figure-'))
+              $('notice').textContent = tr('该图片暂未公开或已移除。', 'This figure is unavailable.')
+          }
+        }
+        localize()
+        document.querySelector('a[href="#about"]').addEventListener('click', () => {
+          if (shown < matches.length) appendBatch(matches.length - shown)
+        })
+        window.addEventListener('hashchange', follow)
+        render()
+        follow()
+      }
+    </script>
+  </body>
+</html>

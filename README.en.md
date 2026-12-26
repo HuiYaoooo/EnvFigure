@@ -1,0 +1,70 @@
+<p align="center"><a href="README.md">简体中文</a> &nbsp;·&nbsp; <strong>English</strong></p>
+
+<h1 align="center">EnvFigure · Environmental Science Figure Gallery</h1>
+
+<p align="center"><strong>Explore a paper through its figures. Find ideas for your next chart.</strong></p>
+
+<p align="center">
+  <a href="https://envfigures.pages.dev/"><img src="assets/gallery-en.svg" alt="Open gallery" height="26"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-en.svg" alt="See a figure" height="26"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-en.svg" alt="Licensing" height="26"></a>
+  <a href="SUPPORT.md"><img src="assets/support-en.svg" alt="Support" height="26"></a>
+</p>
+
+<p align="center">
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="Global plastic production, use and recycling flows in 2022" src="docs/thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="Simulated global surface air temperature anomalies across warming levels" src="docs/thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
+</p>
+
+<details>
+<summary>Figure credits and licenses</summary>
+
+- [Global plastic production, use and recycling flows in 2022](https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158) · Khaoula Houssini, Jinhui Li, Quanyin Tan. [*Communications Earth & Environment* (2025), Fig. 1](https://doi.org/10.1038/s43247-025-02169-5). © The Author(s) 2025 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped to the figure from the PDF and converted to a WebP thumbnail.
+- [Simulated global surface air temperature anomalies across warming levels](https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856) · Andrea Rivosecchi, Andrea Dittus, Ed Hawkins, Reinhard Schiemann, Erich Fischer. [*Earth System Dynamics* (2026), Fig. 1](https://doi.org/10.5194/esd-17-1889-2026). © 2026 Andrea Rivosecchi et al. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Converted to a WebP thumbnail from the original image.
+
+</details>
+
+## 🌱 Why EnvFigure?
+
+A search for “plastic recycling” turns up plenty of papers. Finding out how different researchers illustrate the journey from production through use to recycling often means paging through one PDF after another.
+
+EnvFigure brings figures from environmental science papers together. Browse them to spot studies worth reading or compare how different researchers visualize similar data.
+
+## 🔎 See the main findings at a glance
+
+1. **Find a study.** Filter by journal, publication year or topic. Search by figure title, paper title, author or DOI. The paper index also lists studies with no public figures yet.
+2. **Explore the figures.** Each card shows one representative figure. Click to enlarge it and move between other available figures from that paper. [Try this study of China’s plastic waste import ban ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
+3. **Read the paper.** Click the figure title to check the scope, data and methods in the original paper. Use **Copy link** in the enlarged view to share a specific figure.
+
+## 🎨 Find ideas for your own figures
+
+Choose **Sankey diagram** under **All types** to compare node placement, flow labels and crossing lines. You can also explore maps, line charts and multi-panel figures. Switch between two and five columns to compare layouts.
+
+Star a figure to save it to **Favorites** in your current browser. Saved figures do not sync across devices.
+
+<details>
+<summary>Browse offline</summary>
+
+Select **Code → Download ZIP** on the repository page. Unzip the archive and open `docs/index.html` in a browser. Keep the folders inside `docs` together. Browsing and search work offline. Paper and license links require an internet connection.
+
+</details>
+
+## 📚 Sources and selection
+
+- **Coverage.** Most papers date from 2018 onward, with a few earlier studies. Topics include climate change, soil and water, resource use and plastic pollution. This curated collection cannot establish publication trends across the field.
+- **Selection.** Bibliographic details are checked against Crossref. Candidate figures come from open full texts such as Copernicus and PubMed Central, or PDFs cleared for use. Preference goes to legible figures that illustrate a finding or method.
+- **Review.** The article license, caption and third-party credits are checked for each figure before publication as a WebP preview. A paper can appear in the index without its figures when reuse rights are unclear.
+
+## 🤝 Suggest a paper or report a problem
+
+Open an [issue](https://github.com/HuiYaoooo/EnvFigure/issues) with the DOI, figure number and a short note. For credit corrections, licensing concerns or removal requests, include a public link to the source or rights statement. Please keep full PDFs and personal contact details out of public issues.
+
+## ⚖️ Credits and reuse
+
+The gallery displays figures for noncommercial study. Rights remain with their authors or other rights holders. Open a figure to see the source, attribution, license and processing notes. Before reuse, check the original paper and any separate terms for maps, illustrations or photographs. [Read the gallery notice ↗](https://envfigures.pages.dev/#about)
+
+## 💚 Support and acknowledgments
+
+**Star** the repository to save the project or [share the gallery](https://envfigures.pages.dev/) with a colleague. [Support EnvFigure →](SUPPORT.md)
+
+The browsing experience was inspired by [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) and [its upstream project](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). Thanks to the researchers and publishers who share their work.
