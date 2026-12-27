@@ -48,7 +48,7 @@ Choose **Sankey diagram** under **All types** to compare node placement, flow la
 ### 🔎 2. See the main findings at a glance
 
 1. **Find a study.** Filter by journal, publication year or topic. Search by figure title, paper title, author or DOI. The paper index also lists studies with no public figures yet.
-2. **Explore the figures.** Each card shows one representative figure. Click to enlarge it and move between other available figures from that paper. [Try this study of China’s plastic waste import ban ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
+2. **Explore the figures.** Each card shows one representative figure. Click to enlarge it and move between other available figures from that paper.
 3. **Read the paper.** Click the figure or paper title to open a verified open-access copy when available. Both the figure details and the paper index include a DOI link to the publisher. If a page fails to load, you can also search for the paper by DOI. Use **Copy link** in the enlarged view to share a specific figure.
 
 By default, papers appear in descending order of publication year. Within each year, journals with a verified impact factor are sorted from highest to lowest. Browse recent additions to catch up on new entries, or shuffle the gallery for a fresh selection.

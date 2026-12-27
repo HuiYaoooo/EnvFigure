@@ -46,7 +46,7 @@ Dans **All types**, choisissez **Sankey diagram** pour comparer la disposition d
 ### 🔎 2. Repérer les principaux résultats en un coup d’œil
 
 1. **Trouver une étude.** Filtrez les articles par revue, année de publication ou thème. La recherche porte sur les titres des figures et des articles, les noms des auteurs et les DOI. L’index recense aussi des articles dont les figures ne sont pas disponibles dans la galerie.
-2. **Examiner les figures.** Chaque fiche présente une figure représentative de l’article. Cliquez dessus pour l’agrandir et parcourir les autres figures disponibles pour cette étude. [Voir l’étude sur l’interdiction d’importer des déchets plastiques en Chine ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
+2. **Examiner les figures.** Chaque fiche présente une figure représentative de l’article. Cliquez dessus pour l’agrandir et parcourir les autres figures disponibles pour cette étude.
 3. **Lire l’article.** Cliquez sur le titre de la figure ou de l’article pour accéder en priorité au texte intégral en libre accès si un lien a pu être vérifié. La vue agrandie et l’index des articles proposent aussi un lien DOI vers le site de l’éditeur. Si la page ne s’ouvre pas, vous pouvez chercher l’article à partir de son DOI. Dans la vue agrandie, **Copy link** permet de partager un lien direct vers la figure.
 
 Par défaut, les articles sont classés par année de publication, du plus récent au plus ancien. Pour une même année, les revues dont le facteur d’impact a pu être vérifié sont classées par ordre décroissant de cet indicateur. Vous pouvez aussi afficher les derniers ajouts à la galerie ou parcourir les figures dans un ordre aléatoire.
