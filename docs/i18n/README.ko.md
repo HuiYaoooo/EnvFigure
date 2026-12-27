@@ -1,19 +1,19 @@
-<p align="center">🌐 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <strong>한국어</strong> · <a href="README.ja.md">日本語</a></p>
+<p align="center">🌐 <a href="../../README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <strong>한국어</strong> · <a href="README.ja.md">日本語</a></p>
 
 <h1 align="center">EnvFigure · 환경과학 논문 그림 갤러리</h1>
 
 <p align="center"><strong>그림으로 연구 결과를 살펴보고 다음 논문에 쓸 그래프의 아이디어를 얻어 보세요.</strong></p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/"><img src="assets/gallery-en.svg" alt="갤러리 열기" height="26"></a>
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-en.svg" alt="예시 그림 보기" height="26"></a>
-  <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-en.svg" alt="이용 허락 조건" height="26"></a>
-  <a href="SUPPORT.md"><img src="assets/support-en.svg" alt="프로젝트 지원" height="26"></a>
+  <a href="https://envfigures.pages.dev/"><img src="../../assets/gallery-en.svg" alt="갤러리 열기" height="26"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="../../assets/example-en.svg" alt="예시 그림 보기" height="26"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="../../assets/rights-en.svg" alt="이용 허락 조건" height="26"></a>
+  <a href="../../SUPPORT.md"><img src="../../assets/support-en.svg" alt="프로젝트 지원" height="26"></a>
 </p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="2022년 전 세계 플라스틱의 생산·사용·재활용 흐름" src="docs/thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
-  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="온난화 수준별 전 지구 평균 지표 기온 편차 모의 결과" src="docs/thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="2022년 전 세계 플라스틱의 생산·사용·재활용 흐름" src="../thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="온난화 수준별 전 지구 평균 지표 기온 편차 모의 결과" src="../thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
 </p>
 
 <details>
@@ -36,7 +36,7 @@ EnvFigure는 환경과학 논문에 실린 그림을 한곳에 모았습니다. 
 
 1. **논문 찾기**　학술지, 발행 연도, 주제별로 결과를 좁히거나 그림 제목, 논문 제목, 저자명, DOI로 검색하세요. 논문 목록에는 갤러리에 공개된 그림이 없는 논문도 포함됩니다.
 2. **그림 살펴보기**　각 카드에는 논문 한 편을 대표하는 그림이 하나씩 표시됩니다. 그림을 누르면 확대해서 볼 수 있고, 같은 논문에 공개된 다른 그림이 있으면 좌우로 넘겨 볼 수 있습니다. [중국의 폐플라스틱 수입 금지에 관한 논문 살펴보기 ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
-3. **원문 읽기**　그림 제목을 누르면 논문 원문에서 연구 범위와 데이터 출처, 연구 방법을 확인할 수 있습니다. 특정 그림을 공유하려면 확대 화면에서 **Copy link**를 누르세요.
+3. **원문 읽기**　공개 원문 링크가 확인된 논문은 그림 제목이나 논문 제목을 누르면 해당 원문이 먼저 열립니다. 그림 상세 화면과 논문 목록에는 출판사 페이지로 연결되는 DOI 링크도 있습니다. 페이지가 열리지 않으면 DOI로 논문을 검색해 보세요. 특정 그림을 공유하려면 확대 화면에서 **Copy link**를 누르세요.
 
 기본 정렬 기준은 발행 연도가 최신인 순입니다. 같은 해에 발행된 논문은 학술지 영향력 지수(Impact Factor)가 확인된 경우 지수가 높은 순으로 정렬됩니다. 최근에 갤러리에 추가된 논문부터 보거나 그림을 무작위 순서로 둘러볼 수도 있습니다.
 
@@ -75,6 +75,6 @@ EnvFigure는 환경과학 논문에 실린 그림을 한곳에 모았습니다. 
 
 ## 💚 프로젝트 지원과 감사의 글
 
-GitHub에서 **Star**를 눌러 프로젝트를 저장하거나 동료에게 [갤러리 링크](https://envfigures.pages.dev/)를 공유해 주세요. [EnvFigure 지원하기 →](SUPPORT.md)
+GitHub에서 **Star**를 눌러 프로젝트를 저장하거나 동료에게 [갤러리 링크](https://envfigures.pages.dev/)를 공유해 주세요. [EnvFigure 지원하기 →](../../SUPPORT.md)
 
 그림을 탐색하는 방식은 [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/)와 [원본 프로젝트](https://github.com/qwdwqfwq/topconf-paper-figure-gallery)를 참고했습니다. 연구 성과를 공개해 주신 연구자와 출판사에 감사드립니다.

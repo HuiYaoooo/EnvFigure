@@ -1,4 +1,4 @@
-<p align="center">🌐 <strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
+<p align="center">🌐 <strong>简体中文</strong> · <a href="docs/i18n/README.en.md">English</a> · <a href="docs/i18n/README.fr.md">Français</a> · <a href="docs/i18n/README.ru.md">Русский</a> · <a href="docs/i18n/README.ko.md">한국어</a> · <a href="docs/i18n/README.ja.md">日本語</a></p>
 
 <h1 align="center">EnvFigure · 环境科学论文图库</h1>
 
@@ -36,7 +36,7 @@ EnvFigure 把环境科学论文里的图放到一起。读文献时，先从图�
 
 1. **找论文**　按期刊、年份或主题筛选，也可以搜图名、论文标题、作者或 DOI。「论文索引」还包含暂时没有公开配图的文献。
 2. **看配图**　每篇论文先展示一张代表图。点击图片放大，如有同篇其他配图，可以左右切换。[试试这篇关于中国废塑料进口禁令的论文 ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
-3. **读原文**　点击图名打开论文，核对研究范围、数据来源和方法。想分享某张图，在大图详情里点「复制单图链接」即可。
+3. **读原文**　点击图名或论文题名时，图库会优先打开已核实的开放全文。配图详情和论文索引里也有指向出版社页面的 DOI 链接。如果页面打不开，可以用 DOI 检索论文。想分享某张图，在大图详情里点「复制单图链接」即可。
 
 默认按发表年份从新到旧排列。同年论文按可核实的期刊影响因子从高到低排列。「最新收录」方便查看最近加入图库的论文，「随机浏览」可以换个顺序找灵感。
 

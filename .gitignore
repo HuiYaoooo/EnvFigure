@@ -2,11 +2,6 @@
 /*
 !/.gitignore
 !/README.md
-!/README.en.md
-!/README.fr.md
-!/README.ru.md
-!/README.ko.md
-!/README.ja.md
 !/SUPPORT.md
 !/assets/
 /assets/*
@@ -17,6 +12,13 @@
 !/docs/
 /docs/*
 !/docs/index.html
+!/docs/i18n/
+/docs/i18n/*
+!/docs/i18n/README.en.md
+!/docs/i18n/README.fr.md
+!/docs/i18n/README.ru.md
+!/docs/i18n/README.ko.md
+!/docs/i18n/README.ja.md
 !/docs/catalog.js
 !/docs/assets/
 !/docs/thumbs/

@@ -1,19 +1,19 @@
-<p align="center">🌐 <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
+<p align="center">🌐 <a href="../../README.md">简体中文</a> · <strong>English</strong> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
 
 <h1 align="center">EnvFigure · Environmental Science Figure Gallery</h1>
 
 <p align="center"><strong>Explore a paper through its figures. Find ideas for your next chart.</strong></p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/"><img src="assets/gallery-en.svg" alt="Open gallery" height="26"></a>
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-en.svg" alt="See a figure" height="26"></a>
-  <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-en.svg" alt="Licensing" height="26"></a>
-  <a href="SUPPORT.md"><img src="assets/support-en.svg" alt="Support" height="26"></a>
+  <a href="https://envfigures.pages.dev/"><img src="../../assets/gallery-en.svg" alt="Open gallery" height="26"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="../../assets/example-en.svg" alt="See a figure" height="26"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="../../assets/rights-en.svg" alt="Licensing" height="26"></a>
+  <a href="../../SUPPORT.md"><img src="../../assets/support-en.svg" alt="Support" height="26"></a>
 </p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="Global plastic production, use and recycling flows in 2022" src="docs/thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
-  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="Simulated global surface air temperature anomalies across warming levels" src="docs/thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="Global plastic production, use and recycling flows in 2022" src="../thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="Simulated global surface air temperature anomalies across warming levels" src="../thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
 </p>
 
 <details>
@@ -36,7 +36,7 @@ Use the language switch at the top of the gallery to choose Simplified Chinese o
 
 1. **Find a study.** Filter by journal, publication year or topic. Search by figure title, paper title, author or DOI. The paper index also lists studies with no public figures yet.
 2. **Explore the figures.** Each card shows one representative figure. Click to enlarge it and move between other available figures from that paper. [Try this study of China’s plastic waste import ban ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
-3. **Read the paper.** Click the figure title to check the scope, data and methods in the original paper. Use **Copy link** in the enlarged view to share a specific figure.
+3. **Read the paper.** Click the figure or paper title to open a verified open-access copy when available. Both the figure details and the paper index include a DOI link to the publisher. If a page fails to load, you can also search for the paper by DOI. Use **Copy link** in the enlarged view to share a specific figure.
 
 By default, papers appear in descending order of publication year. Within each year, journals with a verified impact factor are sorted from highest to lowest. Browse recent additions to catch up on new entries, or shuffle the gallery for a fresh selection.
 
@@ -75,6 +75,6 @@ The gallery displays figures for noncommercial study. Rights remain with their a
 
 ## 💚 Support and acknowledgments
 
-**Star** the repository to save the project or [share the gallery](https://envfigures.pages.dev/) with a colleague. [Support EnvFigure →](SUPPORT.md)
+**Star** the repository to save the project or [share the gallery](https://envfigures.pages.dev/) with a colleague. [Support EnvFigure →](../../SUPPORT.md)
 
 The browsing experience was inspired by [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) and [its upstream project](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). Thanks to the researchers and publishers who share their work.

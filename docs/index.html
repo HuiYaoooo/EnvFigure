@@ -589,6 +589,19 @@
         color: var(--muted);
         text-decoration-color: var(--line);
       }
+      .paper-actions .read-copy {
+        color: var(--accent);
+        font-weight: 600;
+      }
+      #original .paper-actions {
+        display: flex;
+        margin: 8px 0;
+        gap: 5px 16px;
+      }
+      .paper-actions a:hover {
+        color: var(--accent);
+        text-decoration-color: currentColor;
+      }
       .paper-actions button {
         padding-block: 2px;
       }
@@ -1960,10 +1973,8 @@
           thumb.onclick = () => show(f)
           const body = el('div', null, 'meta'),
             heading = el('h2'),
-            original = link(title, f.url)
+            original = readingLink(f, title)
           original.className = 'paperlink'
-          original.title = title + ' · ' + tr('阅读原文', 'Read paper') + ' · ' + f.doi
-          original.setAttribute('aria-label', title + ' · ' + tr('阅读原文', 'Read paper'))
           heading.append(original)
           const fav = el('button')
           fav.id = 'save-' + f.id
@@ -1972,14 +1983,43 @@
           a.append(thumb, body)
           return a
         }
+        function readingLink(item, title) {
+          const copy = GALLERY.fulltext?.[item.doi]
+          const a = link(title, copy?.url || item.url)
+          const label = copy ? fulltextLabel(copy) : tr('出版社原文', 'Publisher page')
+          a.title = title + ' · ' + label + ' · ' + item.doi
+          a.setAttribute('aria-label', title + ' · ' + tr('阅读原文', 'Read paper') + ' · ' + label)
+          return a
+        }
+        function fulltextLabel(copy) {
+          if (copy.provider === 'repository') return tr('机构库全文', 'Repository copy')
+          return copy.provider + tr(' 全文', ' full text')
+        }
+        function paperLinks(item) {
+          const actions = el('div', null, 'paper-actions')
+          const copy = GALLERY.fulltext?.[item.doi]
+          if (copy) {
+            const a = link(fulltextLabel(copy) + ' ↗', copy.url)
+            a.className = 'read-copy'
+            actions.append(a)
+          }
+          const doi = link('DOI ' + item.doi, item.url)
+          doi.title = tr('打开出版社页面', 'Open publisher page')
+          actions.append(doi)
+          if (item.doi) {
+            const search = link(tr('按 DOI 检索 ↗', 'Search by DOI ↗'),
+              'https://scholar.google.com/scholar?q=' + encodeURIComponent(item.doi))
+            search.title = tr('在 Google 学术搜索其他版本', 'Find other versions on Google Scholar')
+            actions.append(search)
+          }
+          return actions
+        }
         function paperRow(p, figure) {
           const row = el('tr')
-          const title = link(p.title, p.url)
+          const title = readingLink(p, p.title)
           title.className = 'paperlink'
-          title.title = tr('阅读原文', 'Read paper')
           const paper = el('td')
-          const actions = el('div', null, 'paper-actions')
-          actions.append(link('DOI ' + p.doi, p.url))
+          const actions = paperLinks(p)
           if (figure) {
             const button = el('button', tr('查看配图', 'View figures'), 'plain')
             button.setAttribute('aria-label', button.textContent + ' · ' + p.title)
@@ -2332,8 +2372,7 @@
           openImage.title = tr('新窗口查看大图', 'View full image in a new tab')
           openImage.append(large)
           $('view').replaceChildren(openImage)
-          const openPaper = link(f.paper, f.url)
-          openPaper.title = tr('阅读原文', 'Read paper')
+          const openPaper = readingLink(f, f.paper)
           $('original').replaceChildren(
             openPaper,
             el(
@@ -2347,7 +2386,7 @@
                 .filter(Boolean)
                 .join(' · '),
             ),
-            link('DOI ' + f.doi, f.url),
+            paperLinks(f),
           )
           if (f.source && f.source !== f.url) {
             const originalFig = link(tr('查看来源原图', 'View original figure'), f.source)

@@ -1,19 +1,19 @@
-<p align="center">🌐 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>Français</strong> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
+<p align="center">🌐 <a href="../../README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>Français</strong> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
 
 <h1 align="center">EnvFigure · Galerie de figures en sciences de l’environnement</h1>
 
 <p align="center"><strong>Saisir les résultats d’une étude à travers ses figures. Trouver des idées pour la prochaine illustration.</strong></p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/"><img src="assets/gallery-en.svg" alt="Ouvrir la galerie" height="26"></a>
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-en.svg" alt="Voir un exemple" height="26"></a>
-  <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-en.svg" alt="Conditions de réutilisation" height="26"></a>
-  <a href="SUPPORT.md"><img src="assets/support-en.svg" alt="Soutenir le projet" height="26"></a>
+  <a href="https://envfigures.pages.dev/"><img src="../../assets/gallery-en.svg" alt="Ouvrir la galerie" height="26"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="../../assets/example-en.svg" alt="Voir un exemple" height="26"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="../../assets/rights-en.svg" alt="Conditions de réutilisation" height="26"></a>
+  <a href="../../SUPPORT.md"><img src="../../assets/support-en.svg" alt="Soutenir le projet" height="26"></a>
 </p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="Flux mondiaux de plastiques en 2022, de la production au recyclage en passant par l’utilisation" src="docs/thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
-  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="Simulation des anomalies de la température moyenne mondiale de l’air en surface selon le niveau de réchauffement" src="docs/thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="Flux mondiaux de plastiques en 2022, de la production au recyclage en passant par l’utilisation" src="../thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="Simulation des anomalies de la température moyenne mondiale de l’air en surface selon le niveau de réchauffement" src="../thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
 </p>
 
 <details>
@@ -36,7 +36,7 @@ Le sélecteur en haut de la galerie permet de choisir entre le chinois simplifi�
 
 1. **Trouver une étude.** Filtrez les articles par revue, année de publication ou thème. La recherche porte sur les titres des figures et des articles, les noms des auteurs et les DOI. L’index recense aussi des articles dont les figures ne sont pas disponibles dans la galerie.
 2. **Examiner les figures.** Chaque fiche présente une figure représentative de l’article. Cliquez dessus pour l’agrandir et parcourir les autres figures disponibles pour cette étude. [Voir l’étude sur l’interdiction d’importer des déchets plastiques en Chine ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
-3. **Lire l’article.** Cliquez sur le titre de la figure pour consulter l’article original et vérifier le périmètre de l’étude, les données et les méthodes. Dans la vue agrandie, **Copy link** permet de partager un lien direct vers la figure.
+3. **Lire l’article.** Cliquez sur le titre de la figure ou de l’article pour accéder en priorité au texte intégral en libre accès si un lien a pu être vérifié. La vue agrandie et l’index des articles proposent aussi un lien DOI vers le site de l’éditeur. Si la page ne s’ouvre pas, vous pouvez chercher l’article à partir de son DOI. Dans la vue agrandie, **Copy link** permet de partager un lien direct vers la figure.
 
 Par défaut, les articles sont classés par année de publication, du plus récent au plus ancien. Pour une même année, les revues dont le facteur d’impact a pu être vérifié sont classées par ordre décroissant de cet indicateur. Vous pouvez aussi afficher les derniers ajouts à la galerie ou parcourir les figures dans un ordre aléatoire.
 
@@ -75,6 +75,6 @@ La galerie présente les figures à des fins d’étude, sans but commercial. Le
 
 ## 💚 Soutien et remerciements
 
-Cliquez sur **Star** dans GitHub pour retrouver facilement le projet ou partagez [la galerie](https://envfigures.pages.dev/) avec vos collègues. [Soutenir EnvFigure →](SUPPORT.md)
+Cliquez sur **Star** dans GitHub pour retrouver facilement le projet ou partagez [la galerie](https://envfigures.pages.dev/) avec vos collègues. [Soutenir EnvFigure →](../../SUPPORT.md)
 
 La navigation s’inspire de [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) et du [projet d’origine](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). Merci aux équipes de recherche et aux maisons d’édition qui donnent libre accès aux résultats scientifiques.

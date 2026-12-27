@@ -1,19 +1,19 @@
-<p align="center">🌐 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <strong>Русский</strong> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
+<p align="center">🌐 <a href="../../README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <strong>Русский</strong> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
 
 <h1 align="center">EnvFigure · Галерея иллюстраций из научных статей об окружающей среде</h1>
 
 <p align="center"><strong>Узнайте о результатах исследования по рисункам и найдите идеи для собственных графиков.</strong></p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/"><img src="assets/gallery-en.svg" alt="Открыть галерею" height="26"></a>
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-en.svg" alt="Посмотреть пример" height="26"></a>
-  <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-en.svg" alt="Условия использования" height="26"></a>
-  <a href="SUPPORT.md"><img src="assets/support-en.svg" alt="Поддержать проект" height="26"></a>
+  <a href="https://envfigures.pages.dev/"><img src="../../assets/gallery-en.svg" alt="Открыть галерею" height="26"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="../../assets/example-en.svg" alt="Посмотреть пример" height="26"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="../../assets/rights-en.svg" alt="Условия использования" height="26"></a>
+  <a href="../../SUPPORT.md"><img src="../../assets/support-en.svg" alt="Поддержать проект" height="26"></a>
 </p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="Мировые потоки пластмасс на этапах производства, использования и переработки в 2022 году" src="docs/thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
-  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="Модельные аномалии средней глобальной температуры приземного воздуха при разных уровнях потепления" src="docs/thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="Мировые потоки пластмасс на этапах производства, использования и переработки в 2022 году" src="../thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="Модельные аномалии средней глобальной температуры приземного воздуха при разных уровнях потепления" src="../thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
 </p>
 
 <details>
@@ -36,7 +36,7 @@
 
 1. **Найдите статью.** Отбирайте работы по журналу, году публикации или теме. Для поиска введите название статьи или рисунка, имя автора или DOI. В указатель входят и статьи, иллюстрации к которым пока недоступны в галерее.
 2. **Рассмотрите рисунки.** На карточке каждой статьи показан один из её рисунков. Нажмите на него, чтобы увеличить изображение и пролистать остальные доступные рисунки из той же работы. [Пример статьи о запрете на ввоз пластиковых отходов в Китай ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
-3. **Откройте статью.** Нажмите на название рисунка, чтобы узнать, что именно изучали авторы, какие данные и методы они использовали. В режиме просмотра нажмите **Copy link**, чтобы поделиться ссылкой на конкретный рисунок.
+3. **Откройте статью.** Нажмите на название рисунка или статьи. Если есть проверенная ссылка на полный текст в открытом доступе, откроется именно он. В описании рисунка и в указателе статей также есть ссылка DOI на сайт издателя. Если страница не открывается, попробуйте найти статью по DOI. В режиме просмотра нажмите **Copy link**, чтобы поделиться ссылкой на конкретный рисунок.
 
 По умолчанию статьи отсортированы по году публикации, начиная с самых новых. В пределах одного года журналы с подтверждённым импакт-фактором расположены в порядке его убывания. Можно также посмотреть последние поступления или просматривать рисунки в случайном порядке.
 
@@ -75,6 +75,6 @@
 
 ## 💚 Поддержка и благодарности
 
-Нажмите **Star** в GitHub, чтобы сохранить проект в избранном, или поделитесь [ссылкой на галерею](https://envfigures.pages.dev/) с коллегами. [Поддержать EnvFigure →](SUPPORT.md)
+Нажмите **Star** в GitHub, чтобы сохранить проект в избранном, или поделитесь [ссылкой на галерею](https://envfigures.pages.dev/) с коллегами. [Поддержать EnvFigure →](../../SUPPORT.md)
 
 Идея навигации по рисункам заимствована у [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) и [исходного проекта](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). Спасибо исследователям и издателям, которые открывают доступ к результатам научных работ.

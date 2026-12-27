@@ -1,19 +1,19 @@
-<p align="center">🌐 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <strong>日本語</strong></p>
+<p align="center">🌐 <a href="../../README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <strong>日本語</strong></p>
 
 <h1 align="center">EnvFigure · 環境科学の論文図版ギャラリー</h1>
 
 <p align="center"><strong>図から研究の成果を読み取り、次の作図のヒントを見つける。</strong></p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/"><img src="assets/gallery-en.svg" alt="ギャラリーを開く" height="26"></a>
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-en.svg" alt="図の例を見る" height="26"></a>
-  <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-en.svg" alt="利用条件" height="26"></a>
-  <a href="SUPPORT.md"><img src="assets/support-en.svg" alt="プロジェクトを支援する" height="26"></a>
+  <a href="https://envfigures.pages.dev/"><img src="../../assets/gallery-en.svg" alt="ギャラリーを開く" height="26"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="../../assets/example-en.svg" alt="図の例を見る" height="26"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="../../assets/rights-en.svg" alt="利用条件" height="26"></a>
+  <a href="../../SUPPORT.md"><img src="../../assets/support-en.svg" alt="プロジェクトを支援する" height="26"></a>
 </p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="2022年の世界のプラスチックの流れ（生産・使用・リサイクル）" src="docs/thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
-  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="温暖化の程度別にシミュレーションした世界平均地上気温の偏差" src="docs/thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="2022年の世界のプラスチックの流れ（生産・使用・リサイクル）" src="../thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="温暖化の程度別にシミュレーションした世界平均地上気温の偏差" src="../thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
 </p>
 
 <details>
@@ -36,7 +36,7 @@ EnvFigure は、環境科学の論文に掲載された図を集めたギャラ�
 
 1. **論文を探す**　掲載誌、発表年、テーマで絞り込めます。図のタイトル、論文名、著者名、DOI でも検索できます。論文索引には、ギャラリーで図を公開していない論文も含まれます。
 2. **図を見る**　論文ごとに代表的な図を1点表示します。クリックすると拡大でき、同じ論文のほかの図が公開されていれば、左右に切り替えて閲覧できます。[中国の廃プラスチック輸入禁止に関する論文で試す ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
-3. **原著を読む**　図のタイトルをクリックすると論文が開き、研究対象やデータの出典、手法を確認できます。特定の図を共有するには、拡大画面で **Copy link** を選びます。
+3. **原著を読む**　図のタイトルや論文名をクリックすると、確認済みの公開全文があれば優先的に表示します。図の詳細と論文索引には、出版社のページに移動する DOI リンクもあります。ページが開かないときは DOI で論文を検索できます。特定の図を共有するには、拡大画面で **Copy link** を選びます。
 
 初期表示では発表年の新しい順に並びます。同じ発表年の論文は、掲載誌のインパクトファクターを確認できたものについて、値の高い順に並びます。ギャラリーに最近追加された順に見ることも、ランダムに眺めることもできます。
 
@@ -75,6 +75,6 @@ EnvFigure は、環境科学の論文に掲載された図を集めたギャラ�
 
 ## 💚 プロジェクトの支援と謝辞
 
-GitHub の **Star** でプロジェクトを保存したり、[ギャラリーのリンク](https://envfigures.pages.dev/)を同僚や友人に共有したりできます。[EnvFigure を支援する →](SUPPORT.md)
+GitHub の **Star** でプロジェクトを保存したり、[ギャラリーのリンク](https://envfigures.pages.dev/)を同僚や友人に共有したりできます。[EnvFigure を支援する →](../../SUPPORT.md)
 
 図の閲覧方法は [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) と[その元になったプロジェクト](https://github.com/qwdwqfwq/topconf-paper-figure-gallery)を参考にしました。研究成果を公開してくださった著者と出版社の皆さまに感謝いたします。
