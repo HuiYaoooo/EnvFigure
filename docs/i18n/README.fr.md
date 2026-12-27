@@ -69,6 +69,8 @@ Sur la page du dépôt, sélectionnez **Code → Download ZIP**. Décompressez l
 
 </details>
 
+Pour créer votre galerie, [lancez la console en local](../../backend/README.md) pour collecter les articles, extraire les figures, vérifier les droits et exporter votre sélection.
+
 ## 📚 Sources et sélection
 
 - **Périmètre.** L’index recense plus de 500 publications, principalement des articles parus entre 2018 et 2026 dans des revues en sciences de l’environnement, notamment *Nature Communications* et *Environmental Science & Technology*. Il comprend aussi quelques travaux plus anciens et des articles de conférence. Les thèmes couvrent notamment le changement climatique, les sols, l’eau, la gestion des ressources et la pollution plastique. Cette sélection ne permet pas de déduire les tendances de publication de l’ensemble du domaine.

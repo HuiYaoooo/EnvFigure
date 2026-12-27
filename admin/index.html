@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>环境科学论文图库 · 管理台</title>
+    <link rel="stylesheet" href="/admin.css" />
+    <script src="/admin.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <div class="brand">EnvFigure</div>
+        <nav id="nav" aria-label="主导航">
+          <button data-tab="library" class="active">配图库</button>
+          <button data-tab="papers">文献采集</button>
+          <button data-tab="review">版权审核 <span id="todo"></span></button>
+          <button data-tab="settings">数据管理</button>
+        </nav>
+        <div class="row end">
+          <button id="mode" data-tab="settings">临时会话</button><span class="pipe"></span
+          ><button
+            aria-label="退出管理台"
+            title="退出管理台"
+            class="icon"
+            data-do="exit"
+            id="exit"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="wrap"><p role="status">正在读取文献和配图…</p></main>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" hidden></div>
+    <div id="busy" hidden>
+      <div><span class="spin"></span><span role="status" id="busytext"></span></div>
+    </div>
+  </body>
+</html>

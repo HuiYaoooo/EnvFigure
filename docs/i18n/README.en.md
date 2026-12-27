@@ -71,6 +71,8 @@ Select **Code → Download ZIP** on the repository page. Unzip the archive and o
 
 </details>
 
+To build your own gallery, [run the local review console](../../backend/README.md) to collect papers, extract figures, check reuse rights and export the results.
+
 ## 📚 Paper sources
 
 - **Coverage.** The index lists over 500 papers, mostly environmental science studies published in 2018–2026 in journals including *Nature Communications* and *Environmental Science & Technology*. It also includes a few earlier studies and conference papers. Topics include climate change, soil and water, resource use and plastic pollution. This curated collection cannot establish publication trends across the field.

@@ -1,4 +1,4 @@
-# Track the multilingual project pages and the reviewed reader export only.
+# Publish only the reader, project documentation and explicitly listed source files.
 /*
 !/.gitignore
 !/.gitattributes
@@ -32,3 +32,30 @@
 /docs/originals/*
 !/docs/originals/*.zip
 .DS_Store
+
+# Management tools. Keep local archives, review data and environment files out.
+!/requirements.txt
+!/backend/
+/backend/*
+!/backend/README.md
+!/backend/__init__.py
+!/backend/app.py
+!/backend/catalog.py
+!/backend/citations.py
+!/backend/cloud_store.py
+!/backend/copernicus.py
+!/backend/figures.py
+!/backend/harvest_copernicus.py
+!/backend/harvest_pmc.py
+!/backend/papers.py
+!/backend/reader.py
+!/backend/reader_features.py
+!/backend/supabase.sql
+!/admin/
+/admin/*
+!/admin/index.html
+!/admin/admin.js
+!/admin/admin.css
+!/tests/
+/tests/*
+!/tests/test_*.py
