@@ -6,10 +6,10 @@
 
 <p align="center">
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fenvfigures.pages.dev%2F&amp;label=Gallery&amp;up_message=online&amp;up_color=blue" alt="ギャラリーを開く" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-571-orange" alt="Papers · 571" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-478-gold" alt="Figures · 478" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-1086-orange" alt="Papers · 1086" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-993-gold" alt="Figures · 993" height="20"></a>
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/journals-Nature%C2%B7Nat.%20Commun.%C2%B7ES%26T%C2%B7One%20Earth-purple" alt="Nature · Nature Communications · ES&amp;T · One Earth" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-21-success" alt="Figure types · 21" height="20"></a>
   <br>
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="コードのライセンス · MIT" height="20"></a>
@@ -69,7 +69,7 @@ Web of Science や Google Scholar で論文を探していて、グラフィカ�
 
 ## 📚 出典と選定方法
 
-- **収録範囲**　論文索引には500本以上の論文を収録しています。中心となるのは2018年から2026年にかけて *Nature Communications* や *Environmental Science & Technology* などの学術誌に掲載された環境科学の論文です。それ以前の論文や会議論文も一部含みます。主なテーマは気候変動、土壌・水環境、資源循環、プラスチック汚染などです。論文を選んで収録しているため、この索引だけで分野全体の出版動向を判断することはできません。
+- **収録範囲**　論文索引に収録した1,086本のうち、982本から選んだ計993点の図を掲載しています。中心となるのは2018年から2026年にかけて *Nature Communications* や *Environmental Science & Technology* などの学術誌に掲載された環境科学の論文です。それ以前の論文や会議論文も一部含みます。主なテーマは資源循環、産業エコロジー、環境研究へのAIの応用、気候変動、土壌・水環境、プラスチック汚染などです。論文を選んで収録しているため、この索引だけで分野全体の出版動向を判断することはできません。
 - **今後の更新**　新しい論文を毎週自動で収集する予定です。図は利用条件の確認を終えたものから公開します。
 - **論文と図の選定**　書誌情報を Crossref と照合し、Copernicus や PubMed Central などで公開されている論文の全文、または使用許可のある PDF から図を選びます。研究結果や手法が伝わり、凡例や注記が読みやすい図を優先します。
 - **図ごとの確認**　論文のライセンス、図のキャプション、第三者の著作物に関する記載を確認したうえで、WebP 形式のプレビューを作成します。図の利用条件を確認できない場合は、論文の書誌情報のみを掲載することがあります。

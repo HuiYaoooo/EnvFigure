@@ -6,10 +6,10 @@
 
 <p align="center">
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fenvfigures.pages.dev%2F&amp;label=Gallery&amp;up_message=online&amp;up_color=blue" alt="Ouvrir la galerie" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-571-orange" alt="Papers · 571" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-478-gold" alt="Figures · 478" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-1086-orange" alt="Papers · 1086" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-993-gold" alt="Figures · 993" height="20"></a>
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/journals-Nature%C2%B7Nat.%20Commun.%C2%B7ES%26T%C2%B7One%20Earth-purple" alt="Nature · Nature Communications · ES&amp;T · One Earth" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-21-success" alt="Figure types · 21" height="20"></a>
   <br>
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="Licence du code · MIT" height="20"></a>
@@ -69,7 +69,7 @@ Pour créer votre galerie, [lancez la console en local](../../backend/README.md)
 
 ## 📚 Sources et sélection
 
-- **Périmètre.** L’index recense plus de 500 publications, principalement des articles parus entre 2018 et 2026 dans des revues en sciences de l’environnement, notamment *Nature Communications* et *Environmental Science & Technology*. Il comprend aussi quelques travaux plus anciens et des articles de conférence. Les thèmes couvrent notamment le changement climatique, les sols, l’eau, la gestion des ressources et la pollution plastique. Cette sélection ne permet pas de déduire les tendances de publication de l’ensemble du domaine.
+- **Périmètre.** L’index recense 1 086 publications. La galerie présente 993 figures tirées de 982 d’entre elles. Il s’agit principalement d’articles parus entre 2018 et 2026 dans des revues en sciences de l’environnement, notamment *Nature Communications* et *Environmental Science & Technology*. L’index comprend aussi quelques travaux plus anciens et des articles de conférence. Les thèmes abordés incluent la circularité des ressources, l’écologie industrielle, l’intelligence artificielle appliquée à l’environnement, le changement climatique, les sols, l’eau et la pollution plastique. Cette sélection ne permet pas de déduire les tendances de publication de l’ensemble du domaine.
 - **Mises à jour.** À terme, la galerie devrait recenser automatiquement les nouvelles publications chaque semaine. Les figures ne seront publiées qu’après vérification des droits.
 - **Choix des figures.** Les références sont vérifiées à l’aide de Crossref. Les figures proviennent de textes en libre accès, notamment chez Copernicus et dans PubMed Central, ou de PDF dont l’utilisation est autorisée. La priorité va aux figures qui illustrent un résultat ou une méthode et dont les légendes et annotations sont lisibles.
 - **Vérification des droits.** La licence de l’article, la légende et les mentions relatives aux contenus tiers sont examinées pour chaque figure avant la création de l’aperçu WebP. En cas de doute sur les droits, seule la référence de l’article peut figurer dans l’index.

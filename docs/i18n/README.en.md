@@ -6,10 +6,10 @@
 
 <p align="center">
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fenvfigures.pages.dev%2F&amp;label=Gallery&amp;up_message=online&amp;up_color=blue" alt="Open gallery" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-571-orange" alt="Papers · 571" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-478-gold" alt="Figures · 478" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-1086-orange" alt="Papers · 1086" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-993-gold" alt="Figures · 993" height="20"></a>
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/journals-Nature%C2%B7Nat.%20Commun.%C2%B7ES%26T%C2%B7One%20Earth-purple" alt="Nature · Nature Communications · ES&amp;T · One Earth" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-21-success" alt="Figure types · 21" height="20"></a>
   <br>
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="Code license · MIT" height="20"></a>
@@ -71,7 +71,7 @@ To build your own gallery, [run the local review console](../../backend/README.m
 
 ## 📚 Paper sources
 
-- **Coverage.** The index lists over 500 papers, mostly environmental science studies published in 2018–2026 in journals including *Nature Communications* and *Environmental Science & Technology*. It also includes a few earlier studies and conference papers. Topics include climate change, soil and water, resource use and plastic pollution. This curated collection cannot establish publication trends across the field.
+- **Coverage.** The index lists 1,086 papers. The gallery features 993 figures from 982 of those papers. Most are environmental science studies published in 2018–2026 in journals such as *Nature Communications* and *Environmental Science & Technology*. The index also includes a few earlier studies and conference papers. Topics include resource circularity, industrial ecology, AI for Environment, climate change, soil and water, and plastic pollution. This curated collection cannot establish publication trends across the field.
 - **Selection.** Bibliographic details are checked against Crossref. Candidate figures come from open full texts such as Copernicus and PubMed Central, or PDFs cleared for use. Preference goes to legible figures that illustrate a finding or method.
 - **Review.** The article license, caption and third-party credits are checked for each figure before publication as a WebP preview. A paper can appear in the index without its figures when reuse rights are unclear.
 - **Planned updates.** The plan is to collect new papers automatically each week and publish figures only after review.

@@ -6,10 +6,10 @@
 
 <p align="center">
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fenvfigures.pages.dev%2F&amp;label=Gallery&amp;up_message=online&amp;up_color=blue" alt="갤러리 열기" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-571-orange" alt="Papers · 571" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-478-gold" alt="Figures · 478" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-1086-orange" alt="Papers · 1086" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-993-gold" alt="Figures · 993" height="20"></a>
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/journals-Nature%C2%B7Nat.%20Commun.%C2%B7ES%26T%C2%B7One%20Earth-purple" alt="Nature · Nature Communications · ES&amp;T · One Earth" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-21-success" alt="Figure types · 21" height="20"></a>
   <br>
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
   <a href="../../LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="코드 라이선스 · MIT" height="20"></a>
@@ -69,7 +69,7 @@ Web of Science나 Google Scholar에서 논문을 검색하다 보면 그래픽 �
 
 ## 📚 자료 출처와 선정 기준
 
-- **수록 범위**　논문 목록에는 500편이 넘는 논문이 있습니다. 대부분 2018년부터 2026년까지 *Nature Communications*, *Environmental Science & Technology* 등의 학술지에 실린 환경과학 논문입니다. 그보다 앞서 발표된 논문과 학회 논문도 일부 포함합니다. 주요 주제는 기후변화, 토양과 물 환경, 자원순환, 플라스틱 오염 등입니다. 선별한 자료이므로 이 목록만으로 분야 전체의 논문 출판 동향을 판단하기는 어렵습니다.
+- **수록 범위**　논문 목록에는 총 1,086편이 수록되어 있으며, 이 가운데 982편에서 선별한 그림 993점을 갤러리에서 볼 수 있습니다. 대부분 2018년부터 2026년까지 *Nature Communications*, *Environmental Science & Technology* 등의 학술지에 실린 환경과학 논문입니다. 그보다 앞서 발표된 논문과 학회 논문도 일부 포함합니다. 주요 주제는 자원순환, 산업생태학, 환경 연구를 위한 인공지능, 기후변화, 토양과 물 환경, 플라스틱 오염 등입니다. 선별한 자료이므로 이 목록만으로 분야 전체의 논문 출판 동향을 판단하기는 어렵습니다.
 - **업데이트 계획**　앞으로 매주 새 논문을 자동으로 수집할 계획입니다. 그림은 이용 조건 검토를 통과한 경우에만 공개합니다.
 - **자료 선정**　서지 정보는 Crossref와 대조합니다. Copernicus, PubMed Central 등에서 공개한 논문 원문이나 사용 허가를 받은 PDF에서 그림을 찾습니다. 연구 결과나 방법을 잘 보여 주고 범례와 표기가 선명한 그림을 우선합니다.
 - **그림별 검토**　각 그림의 논문 라이선스, 그림 설명, 제3자 저작물에 관한 고지를 확인한 뒤 WebP 미리보기를 만듭니다. 그림의 이용 허락 여부가 불분명하면 논문 정보만 수록하기도 합니다.

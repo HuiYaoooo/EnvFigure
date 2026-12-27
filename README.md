@@ -6,10 +6,10 @@
 
 <p align="center">
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fenvfigures.pages.dev%2F&amp;label=Gallery&amp;up_message=online&amp;up_color=blue" alt="浏览图库" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-571-orange" alt="Papers · 571" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-478-gold" alt="Figures · 478" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-1086-orange" alt="Papers · 1086" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-993-gold" alt="Figures · 993" height="20"></a>
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/journals-Nature%C2%B7Nat.%20Commun.%C2%B7ES%26T%C2%B7One%20Earth-purple" alt="Nature · Nature Communications · ES&amp;T · One Earth" height="20"></a>
-  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-21-success" alt="Figure types · 21" height="20"></a>
   <br>
   <a href="backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="代码许可 · MIT" height="20"></a>
@@ -71,7 +71,7 @@
 
 ## 📚 论文来源
 
-- **收录范围**　论文索引已收录 500 多篇论文，以 2018–2026 年发表的环境科学期刊论文为主，包括 *Nature Communications*、*Environmental Science & Technology* 等期刊的研究，也收录了少量早期文献和会议论文。主题涵盖气候变化、土壤与水环境、资源循环、塑料污染等。选图供阅读和绘图参考，不能用来推断整个领域的发表趋势。
+- **收录范围**　论文索引共收录 1,086 篇论文，图库展示了其中 982 篇的 993 张配图。大部分论文发表于 2018–2026 年，来源包括 *Nature Communications*、*Environmental Science & Technology* 等期刊。另收录少量早期文献和会议论文。主题涵盖资源循环、工业生态学、人工智能在环境研究中的应用（AI for Environment）、气候变化、土壤与水环境、塑料污染等。选图供阅读和绘图参考，不能用来推断整个领域的发表趋势。
 - **文献与选图**　通过 Crossref 核对书目信息，从 Copernicus、PubMed Central 等开放全文来源或获准使用的 PDF 提取候选图。优先保留能说明研究结果或方法、图例与标注清晰的配图。
 - **逐图审核**　核对论文许可、图注和第三方素材声明，审核通过后生成 WebP 预览。暂时无法确认配图授权时，可只保留论文出处。
 - **更新计划**　后续计划每周自动采集新论文，配图通过审核后再发布。
