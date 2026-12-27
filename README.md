@@ -8,7 +8,7 @@
   <a href="https://envfigures.pages.dev/"><img src="assets/gallery-zh.svg" alt="浏览图库" height="26"></a>
   <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-zh.svg" alt="示例配图" height="26"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-zh.svg" alt="图片授权" height="26"></a>
-  <a href="SUPPORT.md"><img src="assets/support-zh.svg" alt="支持项目" height="26"></a>
+  <a href="#support"><img src="assets/support-zh.svg" alt="支持项目" height="26"></a>
 </p>
 
 <p align="center">
@@ -73,8 +73,18 @@ EnvFigure 把环境科学论文里的图放到一起。读文献时，先从图�
 
 本站展示配图仅供学习，不作商业用途。配图权利归原作者或相应权利人所有。点击大图可查看作者、原文、许可和处理说明。引用或再利用前请核对原论文及该图的具体条款，特别留意地图、插图和照片的单独声明。[查看图库授权说明 ↗](https://envfigures.pages.dev/#about)
 
+<a name="support"></a>
+
 ## 💚 支持与致谢
 
-喜欢这个图库，可以在 GitHub 点 **Star** 收藏项目，或把[图库链接](https://envfigures.pages.dev/)分享给同学和同行。[支持 EnvFigure →](SUPPORT.md)
+<p align="center">☕ 由好奇心和咖啡因驱动。<br><em>Powered by curiosity and caffeine.</em></p>
+
+<p align="center">
+  <a href="assets/wechat-appreciation.jpg"><img src="assets/wechat-appreciation.jpg" width="320" alt="Yaooo 的微信赞赏码 · WeChat appreciation code for Yaooo"></a>
+</p>
+
+<p align="center"><a href="assets/wechat-appreciation.jpg">查看微信赞赏码原图</a></p>
+
+喜欢这个图库，可以在 GitHub 点 **Star** 收藏项目，或把[图库链接](https://envfigures.pages.dev/)分享给同学和同行。
 
 浏览方式受到 [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) 和[原项目](https://github.com/qwdwqfwq/topconf-paper-figure-gallery)的启发。感谢开放分享研究成果的作者和出版机构。

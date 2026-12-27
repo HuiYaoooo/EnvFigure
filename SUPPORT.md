@@ -7,9 +7,7 @@
 - **帮忙纠错**　发现原文链接失效、图片不清或署名有误，请附单图链接和需要修改的内容。涉及授权或下架时，请附公开的依据链接，不要在公开留言中发布私人资料。
 
 <!-- support-links:start -->
-目前未开通资金赞助。分享、推荐论文和纠错都能帮助图库持续更新。
-
-Financial contributions are not currently enabled. Sharing the gallery, suggesting papers and reporting errors all help keep it up to date.
+[微信赞赏码 · WeChat appreciation code](README.md#support)
 <!-- support-links:end -->
 
 ## How to help
