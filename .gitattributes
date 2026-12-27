@@ -1,5 +1,6 @@
-# Count the hand-written reader entry point, not the generated catalog or translations.
+# Count the reader entry point and exclude its generated gallery data.
 docs/index.html -linguist-documentation linguist-detectable
+docs/catalog.js -linguist-detectable
 
 # Include the local review tools, their UI and their tests in repository stats.
 backend/*.py linguist-detectable
