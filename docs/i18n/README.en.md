@@ -14,7 +14,7 @@
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
   <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="See a figure" height="20"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="Licensing · CC BY 4.0" height="20"></a>
-  <a href="../../SUPPORT.md"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="Support" height="20"></a>
+  <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="Support" height="20"></a>
   <a href="https://github.com/HuiYaoooo/EnvFigure/commits/main/"><img src="https://img.shields.io/github/last-commit/HuiYaoooo/EnvFigure" alt="Last commit" height="20"></a>
   <a href="https://github.com/HuiYaoooo/EnvFigure/stargazers"><img src="https://img.shields.io/github/stars/HuiYaoooo/EnvFigure?style=social" alt="GitHub Stars" height="20"></a>
 </p>
@@ -83,8 +83,13 @@ Open an [issue](https://github.com/HuiYaoooo/EnvFigure/issues) with the DOI, fig
 
 The gallery displays figures for noncommercial study. Rights remain with their authors or other rights holders. Open a figure to see the source, attribution, license and processing notes. Before reuse, check the original paper and any separate terms for maps, illustrations or photographs. [Read the gallery notice ↗](https://envfigures.pages.dev/#about)
 
+<a name="support"></a>
+
 ## 💚 Support and acknowledgments
 
 <p align="center">☕ <em>Powered by curiosity and caffeine.</em></p>
 
-<p align="center"><a href="../../README.md#support">Buy me a coffee</a></p>
+<p align="center">
+  <a href="../../assets/wechat-appreciation.jpg"><img src="../../assets/wechat-appreciation.jpg" width="220" alt="WeChat appreciation code"></a><br>
+  <sub>WeChat appreciation code · <a href="../../assets/wechat-appreciation.jpg">Click to view full size</a></sub>
+</p>

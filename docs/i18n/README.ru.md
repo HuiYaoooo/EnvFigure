@@ -14,7 +14,7 @@
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
   <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="Посмотреть пример" height="20"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="Условия использования · CC BY 4.0" height="20"></a>
-  <a href="../../SUPPORT.md"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="Поддержать проект" height="20"></a>
+  <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="Поддержать проект" height="20"></a>
   <a href="https://github.com/HuiYaoooo/EnvFigure/commits/main/"><img src="https://img.shields.io/github/last-commit/HuiYaoooo/EnvFigure" alt="Last commit" height="20"></a>
   <a href="https://github.com/HuiYaoooo/EnvFigure/stargazers"><img src="https://img.shields.io/github/stars/HuiYaoooo/EnvFigure?style=social" alt="GitHub Stars" height="20"></a>
 </p>
@@ -81,8 +81,13 @@
 
 Галерея показывает рисунки в некоммерческих учебных целях. Права принадлежат авторам или другим правообладателям. Откройте рисунок, чтобы увидеть источник, сведения об авторстве, лицензию и описание изменений. Перед повторным использованием проверьте условия в исходной статье, особенно отдельные оговорки для карт, иллюстраций и фотографий. [Условия использования галереи ↗](https://envfigures.pages.dev/#about)
 
+<a name="support"></a>
+
 ## 💚 Поддержка и благодарности
 
 <p align="center">☕ EnvFigure работает на любопытстве и кофеине.<br><em>Powered by curiosity and caffeine.</em></p>
 
-<p align="center"><a href="../../README.md#support">Угостить автора кофе</a></p>
+<p align="center">
+  <a href="../../assets/wechat-appreciation.jpg"><img src="../../assets/wechat-appreciation.jpg" width="220" alt="Код для поддержки через WeChat"></a><br>
+  <sub>Код для поддержки через WeChat · <a href="../../assets/wechat-appreciation.jpg">Нажмите, чтобы увеличить</a></sub>
+</p>

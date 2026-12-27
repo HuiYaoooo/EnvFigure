@@ -14,7 +14,7 @@
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
   <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="Voir un exemple" height="20"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="Conditions de réutilisation · CC BY 4.0" height="20"></a>
-  <a href="../../SUPPORT.md"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="Soutenir le projet" height="20"></a>
+  <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="Soutenir le projet" height="20"></a>
   <a href="https://github.com/HuiYaoooo/EnvFigure/commits/main/"><img src="https://img.shields.io/github/last-commit/HuiYaoooo/EnvFigure" alt="Last commit" height="20"></a>
   <a href="https://github.com/HuiYaoooo/EnvFigure/stargazers"><img src="https://img.shields.io/github/stars/HuiYaoooo/EnvFigure?style=social" alt="GitHub Stars" height="20"></a>
 </p>
@@ -81,8 +81,13 @@ Ouvrez un ticket dans [Issues](https://github.com/HuiYaoooo/EnvFigure/issues) en
 
 La galerie présente les figures à des fins d’étude, sans but commercial. Les droits appartiennent aux auteurs ou aux autres titulaires concernés. Ouvrez une figure pour connaître sa source, les crédits, la licence et les modifications apportées. Avant toute réutilisation, consultez l’article et les éventuelles conditions propres aux cartes, illustrations et photographies. [Consulter les conditions d’utilisation ↗](https://envfigures.pages.dev/#about)
 
+<a name="support"></a>
+
 ## 💚 Soutien et remerciements
 
 <p align="center">☕ EnvFigure tourne à la curiosité et à la caféine.<br><em>Powered by curiosity and caffeine.</em></p>
 
-<p align="center"><a href="../../README.md#support">Offrir un café</a></p>
+<p align="center">
+  <a href="../../assets/wechat-appreciation.jpg"><img src="../../assets/wechat-appreciation.jpg" width="220" alt="Code de soutien WeChat"></a><br>
+  <sub>Code de soutien WeChat · <a href="../../assets/wechat-appreciation.jpg">Cliquer pour agrandir</a></sub>
+</p>

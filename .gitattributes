@@ -1,2 +1,9 @@
-# The gallery runs in this HTML file. Other docs include translations and generated data.
-docs/index.html -linguist-documentation
+# Count the hand-written reader entry point, not the generated catalog or translations.
+docs/index.html -linguist-documentation linguist-detectable
+
+# Include the local review tools, their UI and their tests in repository stats.
+backend/*.py linguist-detectable
+tests/test_*.py linguist-detectable
+admin/*.html linguist-detectable
+admin/*.js linguist-detectable
+admin/*.css linguist-detectable

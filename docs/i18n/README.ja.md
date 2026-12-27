@@ -14,7 +14,7 @@
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
   <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="図の例を見る" height="20"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="利用条件 · CC BY 4.0" height="20"></a>
-  <a href="../../SUPPORT.md"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="プロジェクトを支援する" height="20"></a>
+  <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="プロジェクトを支援する" height="20"></a>
   <a href="https://github.com/HuiYaoooo/EnvFigure/commits/main/"><img src="https://img.shields.io/github/last-commit/HuiYaoooo/EnvFigure" alt="Last commit" height="20"></a>
   <a href="https://github.com/HuiYaoooo/EnvFigure/stargazers"><img src="https://img.shields.io/github/stars/HuiYaoooo/EnvFigure?style=social" alt="GitHub Stars" height="20"></a>
 </p>
@@ -81,8 +81,13 @@ Web of Science や Google Scholar で論文を探していて、グラフィカ�
 
 本ギャラリーは非営利の学習目的で図を掲載しています。各図の権利は原著者または各権利者に帰属します。図を開くと、著者、原著へのリンク、ライセンス、加工内容を確認できます。引用や再利用の前に、原著と各図の利用条件を確認してください。地図、イラスト、写真には個別の条件が付く場合があります。[ギャラリーの利用条件を見る ↗](https://envfigures.pages.dev/#about)
 
+<a name="support"></a>
+
 ## 💚 プロジェクトの支援と謝辞
 
 <p align="center">☕ 好奇心とカフェインで動いています。<br><em>Powered by curiosity and caffeine.</em></p>
 
-<p align="center"><a href="../../README.md#support">コーヒーを一杯贈る</a></p>
+<p align="center">
+  <a href="../../assets/wechat-appreciation.jpg"><img src="../../assets/wechat-appreciation.jpg" width="220" alt="WeChat 応援用コード"></a><br>
+  <sub>WeChat 応援用コード · <a href="../../assets/wechat-appreciation.jpg">クリックで原寸表示</a></sub>
+</p>

@@ -89,13 +89,7 @@
 
 <p align="center">☕ 由好奇心和咖啡因驱动。<br><em>Powered by curiosity and caffeine.</em></p>
 
-<details>
-<summary>请喝杯咖啡 · Buy me a coffee</summary>
-
 <p align="center">
-  <a href="assets/wechat-appreciation.jpg"><img src="assets/wechat-appreciation.jpg" width="320" alt="Yaooo 的微信赞赏码 · WeChat appreciation code for Yaooo"></a>
+  <a href="assets/wechat-appreciation.jpg"><img src="assets/wechat-appreciation.jpg" width="220" alt="微信赞赏码"></a><br>
+  <sub>微信赞赏码 · <a href="assets/wechat-appreciation.jpg">点击查看原图</a></sub>
 </p>
-
-<p align="center"><a href="assets/wechat-appreciation.jpg">查看微信赞赏码原图</a></p>
-
-</details>
