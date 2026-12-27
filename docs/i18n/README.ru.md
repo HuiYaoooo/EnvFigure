@@ -12,6 +12,7 @@
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
   <br>
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="Лицензия на код · MIT" height="20"></a>
   <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="Посмотреть пример" height="20"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="Условия использования · CC BY 4.0" height="20"></a>
   <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="Поддержать проект" height="20"></a>
@@ -78,6 +79,8 @@
 Создайте обращение в разделе [Issues](https://github.com/HuiYaoooo/EnvFigure/issues). Укажите DOI, номер рисунка и кратко опишите предложение или проблему. Если нужно исправить сведения об авторстве, уточнить условия лицензии или удалить материал, добавьте общедоступную ссылку на источник или заявление правообладателя. Не прикрепляйте полные тексты статей в PDF и не публикуйте личные контактные данные.
 
 ## ⚖️ Авторство и повторное использование
+
+Исходный код, написанный для EnvFigure, распространяется по [лицензии MIT](../../LICENSE). Она не распространяется на иллюстрации из статей, данные галереи и QR-код для пожертвований. Для сторонних библиотек, включая [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/about.html), действуют их собственные лицензии.
 
 Галерея показывает рисунки в некоммерческих учебных целях. Права принадлежат авторам или другим правообладателям. Откройте рисунок, чтобы увидеть источник, сведения об авторстве, лицензию и описание изменений. Перед повторным использованием проверьте условия в исходной статье, особенно отдельные оговорки для карт, иллюстраций и фотографий. [Условия использования галереи ↗](https://envfigures.pages.dev/#about)
 

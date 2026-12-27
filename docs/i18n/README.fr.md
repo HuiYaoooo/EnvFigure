@@ -12,6 +12,7 @@
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
   <br>
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="Licence du code · MIT" height="20"></a>
   <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="Voir un exemple" height="20"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="Conditions de réutilisation · CC BY 4.0" height="20"></a>
   <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="Soutenir le projet" height="20"></a>
@@ -78,6 +79,8 @@ Pour créer votre galerie, [lancez la console en local](../../backend/README.md)
 Ouvrez un ticket dans [Issues](https://github.com/HuiYaoooo/EnvFigure/issues) en indiquant le DOI, le numéro de la figure et une courte explication. Pour une correction d’attribution, une question de licence ou une demande de retrait, joignez un lien public vers la source ou la déclaration de droits. Évitez de publier des PDF complets ou des coordonnées personnelles.
 
 ## ⚖️ Attribution et réutilisation
+
+Le code source original d’EnvFigure est publié sous [licence MIT](../../LICENSE). Cette licence ne couvre ni les figures des articles, ni les données de la galerie, ni le code QR de soutien. Les dépendances tierces, dont [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/about.html), conservent leurs propres licences.
 
 La galerie présente les figures à des fins d’étude, sans but commercial. Les droits appartiennent aux auteurs ou aux autres titulaires concernés. Ouvrez une figure pour connaître sa source, les crédits, la licence et les modifications apportées. Avant toute réutilisation, consultez l’article et les éventuelles conditions propres aux cartes, illustrations et photographies. [Consulter les conditions d’utilisation ↗](https://envfigures.pages.dev/#about)
 

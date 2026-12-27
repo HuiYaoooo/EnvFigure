@@ -12,6 +12,7 @@
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
   <br>
   <a href="backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="代码许可 · MIT" height="20"></a>
   <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="示例配图" height="20"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="图片授权 · CC BY 4.0" height="20"></a>
   <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="支持项目" height="20"></a>
@@ -80,6 +81,8 @@
 欢迎通过 [Issues](https://github.com/HuiYaoooo/EnvFigure/issues) 推荐论文或纠错。提供 DOI、图号和一句说明即可。涉及署名、授权或下架请求时，请附原文或权利声明的公开链接。请勿上传整篇 PDF 或在公开留言中留下私人联系方式。
 
 ## ⚖️ 使用与署名
+
+EnvFigure 的原创代码采用 [MIT 许可证](LICENSE)。论文配图、图库数据和赞赏码不在此许可范围内。第三方依赖（包括 [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/about.html)）遵循各自的许可条款。
 
 本站展示配图仅供学习，不作商业用途。配图权利归原作者或相应权利人所有。点击大图可查看作者、原文、许可和处理说明。引用或再利用前请核对原论文及该图的具体条款，特别留意地图、插图和照片的单独声明。[查看图库授权说明 ↗](https://envfigures.pages.dev/#about)
 

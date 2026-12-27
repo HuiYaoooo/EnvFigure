@@ -12,6 +12,7 @@
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
   <br>
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="코드 라이선스 · MIT" height="20"></a>
   <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="예시 그림 보기" height="20"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="이용 허락 조건 · CC BY 4.0" height="20"></a>
   <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="프로젝트 지원" height="20"></a>
@@ -78,6 +79,8 @@ Web of Science나 Google Scholar에서 논문을 검색하다 보면 그래픽 �
 [Issues](https://github.com/HuiYaoooo/EnvFigure/issues)에 DOI, 그림 번호, 간단한 설명을 남겨 주세요. 저작자 표시 수정, 이용 허락 관련 문의, 자료 삭제 요청 시 원문이나 권리 고지를 확인할 수 있는 공개 링크를 첨부해 주세요. 논문 PDF 전체나 개인 연락처는 공개 게시물에 올리지 마세요.
 
 ## ⚖️ 저작자 표시와 재사용
+
+EnvFigure에서 직접 작성한 소스 코드에는 [MIT 라이선스](../../LICENSE)가 적용됩니다. 논문 그림, 갤러리 데이터, 후원용 QR 코드는 적용 대상에서 제외됩니다. [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/about.html) 등 외부 라이브러리에는 각각의 라이선스가 적용됩니다.
 
 갤러리는 비영리 학습 목적으로 그림을 게시합니다. 각 그림의 권리는 원저작자 또는 해당 권리자에게 있습니다. 그림을 열면 저자, 원문, 라이선스, 가공 내역을 확인할 수 있습니다. 인용하거나 재사용하기 전에 논문과 개별 그림에 적용되는 이용 조건을 확인하세요. 지도, 삽화, 사진에는 별도의 조건이 붙을 수 있습니다. [갤러리 이용 조건 보기 ↗](https://envfigures.pages.dev/#about)
 

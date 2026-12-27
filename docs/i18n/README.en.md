@@ -12,6 +12,7 @@
   <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
   <br>
   <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/code_license-MIT-green" alt="Code license · MIT" height="20"></a>
   <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="See a figure" height="20"></a>
   <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="Licensing · CC BY 4.0" height="20"></a>
   <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="Support" height="20"></a>
@@ -80,6 +81,8 @@ To build your own gallery, [run the local review console](../../backend/README.m
 Open an [issue](https://github.com/HuiYaoooo/EnvFigure/issues) with the DOI, figure number and a short note. For credit corrections, licensing concerns or removal requests, include a public link to the source or rights statement. Please keep full PDFs and personal contact details out of public issues.
 
 ## ⚖️ Credits and reuse
+
+EnvFigure’s original source code is available under the [MIT License](../../LICENSE). This license excludes paper figures, gallery data and the WeChat tip code. Third-party dependencies, including [PyMuPDF](https://pymupdf.readthedocs.io/en/latest/about.html), retain their own licenses.
 
 The gallery displays figures for noncommercial study. Rights remain with their authors or other rights holders. Open a figure to see the source, attribution, license and processing notes. Before reuse, check the original paper and any separate terms for maps, illustrations or photographs. [Read the gallery notice ↗](https://envfigures.pages.dev/#about)
 
