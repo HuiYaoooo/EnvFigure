@@ -1036,7 +1036,6 @@
         border-radius: 9px;
       }
       .support-actions button:hover, #supportChannels a:hover { background: #183d35; }
-      #mailGallery { font-size: 14px; font-weight: 550; text-underline-offset: 4px; }
       #shareNotice { margin: 9px 0 -29px; min-height: 20px; font-size: 13px; color: var(--accent); }
       #contribute { padding: 30px 0; border-bottom: 1px solid var(--line); }
       #contribute p { margin: 8px 0 16px; }
@@ -1254,7 +1253,6 @@
                 <path d="M10 14a5 5 0 0 0 7 0l3.4-3.4a5 5 0 0 0-7-7L11.5 5.5M14 10a5 5 0 0 0-7 0l-3.4 3.4a5 5 0 1 0 7 7l1.9-1.9"/>
               </svg><span data-en="Copy gallery link">复制图库链接</span>
             </button>
-            <a id="mailGallery" href="mailto:?subject=EnvFigure&amp;body=https%3A%2F%2Fenvfigures.pages.dev%2F" data-en="Share by email ↗">通过邮件分享 ↗</a>
             <a id="repoLink" hidden target="_blank" rel="noopener noreferrer" data-en="Star on GitHub ↗">在 GitHub 上收藏 ↗</a>
           </div>
           <div id="shareNotice" role="status" aria-live="polite"></div>
@@ -1760,10 +1758,6 @@
           $('githubLink').hidden = !repo
           if (repo) $('githubLink').href = repo
           $('shareNotice').textContent = ''
-          const subject = tr('EnvFigure · 环境科学论文图库', 'EnvFigure · Environmental Science Figure Gallery')
-          const note = tr('分享一个可以按图形、期刊和主题浏览论文配图的图库。', 'A gallery of environmental science figures you can browse by chart type, journal or topic.')
-          $('mailGallery').href = 'mailto:?subject=' + encodeURIComponent(subject)
-            + '&body=' + encodeURIComponent(note + '\n\n' + publicGallery)
           if (!$('supportPage').hidden) document.title = tr('支持 EnvFigure', 'Support EnvFigure')
         }
         $('shareGallery').onclick = async () => {
