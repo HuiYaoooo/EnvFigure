@@ -1,0 +1,80 @@
+<p align="center">🌐 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <strong>Français</strong> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
+
+<h1 align="center">EnvFigure · Galerie de figures en sciences de l’environnement</h1>
+
+<p align="center"><strong>Saisir les résultats d’une étude à travers ses figures. Trouver des idées pour la prochaine illustration.</strong></p>
+
+<p align="center">
+  <a href="https://envfigures.pages.dev/"><img src="assets/gallery-en.svg" alt="Ouvrir la galerie" height="26"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-en.svg" alt="Voir un exemple" height="26"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-en.svg" alt="Conditions de réutilisation" height="26"></a>
+  <a href="SUPPORT.md"><img src="assets/support-en.svg" alt="Soutenir le projet" height="26"></a>
+</p>
+
+<p align="center">
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="Flux mondiaux de plastiques en 2022, de la production au recyclage en passant par l’utilisation" src="docs/thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="Simulation des anomalies de la température moyenne mondiale de l’air en surface selon le niveau de réchauffement" src="docs/thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
+</p>
+
+<details>
+<summary>Sources et licences des figures</summary>
+
+- [Flux mondiaux de plastiques en 2022, de la production au recyclage en passant par l’utilisation](https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158) · Khaoula Houssini, Jinhui Li, Quanyin Tan. [*Communications Earth & Environment* (2025), Fig. 1](https://doi.org/10.1038/s43247-025-02169-5). © The Author(s) 2025 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figure extraite du PDF par recadrage, puis convertie en miniature WebP.
+- [Simulation des anomalies de la température moyenne mondiale de l’air en surface selon le niveau de réchauffement](https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856) · Andrea Rivosecchi, Andrea Dittus, Ed Hawkins, Reinhard Schiemann, Erich Fischer. [*Earth System Dynamics* (2026), Fig. 1](https://doi.org/10.5194/esd-17-1889-2026). © 2026 Andrea Rivosecchi et al. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Miniature WebP créée à partir de la figure originale.
+
+</details>
+
+## 🌱 Pourquoi cette galerie ?
+
+Une recherche sur le « recyclage des plastiques » donne accès à de nombreux articles. Mais pour comparer la façon dont les équipes représentent le parcours du plastique, de la production au recyclage, il faut souvent feuilleter les PDF un à un.
+
+EnvFigure réunit des figures tirées d’articles en sciences de l’environnement. Elles permettent de repérer les études à lire de plus près et de comparer différentes façons de présenter des données similaires.
+
+Le sélecteur en haut de la galerie permet de choisir entre le chinois simplifié et l’anglais.
+
+## 🔎 Repérer les principaux résultats en un coup d’œil
+
+1. **Trouver une étude.** Filtrez les articles par revue, année de publication ou thème. La recherche porte sur les titres des figures et des articles, les noms des auteurs et les DOI. L’index recense aussi des articles dont les figures ne sont pas disponibles dans la galerie.
+2. **Examiner les figures.** Chaque fiche présente une figure représentative de l’article. Cliquez dessus pour l’agrandir et parcourir les autres figures disponibles pour cette étude. [Voir l’étude sur l’interdiction d’importer des déchets plastiques en Chine ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
+3. **Lire l’article.** Cliquez sur le titre de la figure pour consulter l’article original et vérifier le périmètre de l’étude, les données et les méthodes. Dans la vue agrandie, **Copy link** permet de partager un lien direct vers la figure.
+
+Par défaut, les articles sont classés par année de publication, du plus récent au plus ancien. Pour une même année, les revues dont le facteur d’impact a pu être vérifié sont classées par ordre décroissant de cet indicateur. Vous pouvez aussi afficher les derniers ajouts à la galerie ou parcourir les figures dans un ordre aléatoire.
+
+## 🎨 Trouver des idées pour une figure
+
+Dans **All types**, choisissez **Sankey diagram** pour comparer la disposition des nœuds, l’indication des quantités et les croisements de flux. Essayez aussi les cartes, les courbes ou les figures à plusieurs volets. L’affichage de deux à cinq colonnes facilite les comparaisons.
+
+Cliquez sur l’étoile d’une fiche pour ajouter la figure aux favoris. Les favoris sont enregistrés dans le navigateur utilisé et ne sont pas synchronisés entre appareils.
+
+## 📎 Citer un article ou télécharger une figure
+
+- **Copier une référence.** Choisissez le style bibliographique de la revue visée, puis copiez la référence mise en forme. Avant de soumettre votre article, consultez les dernières consignes de la revue aux auteurs.
+- **Exporter une référence.** Téléchargez un fichier BibTeX ou RIS pour l’importer dans Zotero ou un autre logiciel de gestion bibliographique.
+- **Télécharger la figure originale.** Le fichier est accompagné des mentions d’attribution. Le téléchargement est proposé uniquement si la source de l’original a été vérifiée et si la licence en autorise la redistribution. Pour certaines figures, seul un aperçu est disponible.
+
+<details>
+<summary>Consulter la galerie hors ligne</summary>
+
+Sur la page du dépôt, sélectionnez **Code → Download ZIP**. Décompressez l’archive et ouvrez `docs/index.html` dans un navigateur. Conservez la structure du dossier `docs`. La consultation des figures et la recherche fonctionnent hors ligne. Les liens vers les articles et les licences nécessitent une connexion à Internet.
+
+</details>
+
+## 📚 Sources et sélection
+
+- **Périmètre.** La plupart des articles ont été publiés depuis 2018. Quelques travaux antérieurs figurent aussi dans la collection. Les thèmes couvrent notamment le changement climatique, les sols, l’eau, la gestion des ressources et la pollution plastique. Cette sélection ne permet pas de déduire les tendances de publication de l’ensemble du domaine.
+- **Choix des figures.** Les références sont vérifiées à l’aide de Crossref. Les figures proviennent de textes en libre accès, notamment chez Copernicus et dans PubMed Central, ou de PDF dont l’utilisation est autorisée. La priorité va aux figures qui illustrent un résultat ou une méthode et dont les légendes et annotations sont lisibles.
+- **Vérification des droits.** La licence de l’article, la légende et les mentions relatives aux contenus tiers sont examinées pour chaque figure avant la création de l’aperçu WebP. En cas de doute sur les droits, seule la référence de l’article peut figurer dans l’index.
+
+## 🤝 Proposer un article ou signaler un problème
+
+Ouvrez un ticket dans [Issues](https://github.com/HuiYaoooo/EnvFigure/issues) en indiquant le DOI, le numéro de la figure et une courte explication. Pour une correction d’attribution, une question de licence ou une demande de retrait, joignez un lien public vers la source ou la déclaration de droits. Évitez de publier des PDF complets ou des coordonnées personnelles.
+
+## ⚖️ Attribution et réutilisation
+
+La galerie présente les figures à des fins d’étude, sans but commercial. Les droits appartiennent aux auteurs ou aux autres titulaires concernés. Ouvrez une figure pour connaître sa source, les crédits, la licence et les modifications apportées. Avant toute réutilisation, consultez l’article et les éventuelles conditions propres aux cartes, illustrations et photographies. [Consulter les conditions d’utilisation ↗](https://envfigures.pages.dev/#about)
+
+## 💚 Soutien et remerciements
+
+Cliquez sur **Star** dans GitHub pour retrouver facilement le projet ou partagez [la galerie](https://envfigures.pages.dev/) avec vos collègues. [Soutenir EnvFigure →](SUPPORT.md)
+
+La navigation s’inspire de [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) et du [projet d’origine](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). Merci aux équipes de recherche et aux maisons d’édition qui donnent libre accès aux résultats scientifiques.

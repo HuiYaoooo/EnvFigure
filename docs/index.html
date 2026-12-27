@@ -1068,6 +1068,63 @@
         .tools #supportLink svg, .tools #backToGallery svg { width: 20px; height: 20px; }
       }
       @media(max-width:355px) { .tools { gap: 3px; } .brand { font-size: 21px; } }
+      #orderBy {display:flex; align-items:center; gap:0; margin-right:auto; max-width:100%}
+      #orderBy button {display:inline-flex; align-items:center; gap:6px; border:none; background:none; color:var(--muted); border-radius:0; line-height:1.4; padding:5px 14px; position:relative}
+      #orderBy button:first-child {padding-left:0}
+      #orderBy button + button::before {content:''; height:1em; border-left:1px solid #c8d6ce; position:absolute; left:0}
+      #orderBy button[aria-pressed=true], #orderBy button:hover {color:var(--accent);font-weight:650}
+      #orderBy button[aria-pressed=true] span {text-decoration: underline 2px; text-underline-offset:6px}
+      #orderBy svg {width:16px;height:16px}
+      .tools #githubLink {display:inline-flex;gap:5px;align-items:center;font-weight:600}
+      #githubLink svg {width:17px;height:17px;fill:#edb83d;stroke:#986c0c;stroke-width:1.25}
+      .citeBar, .refFiles {display:flex;align-items:center;gap:8px}
+      .citeBar {margin-top:10px}
+      .citeBar select {flex:1;padding:8px;max-width:100%;text-overflow:ellipsis}
+      .citeBar button,.citeBar select,.refFiles button {font-size:14px}
+      .citeBar .copyRef {padding:8px 11px; background:var(--accent);color:white;border-color:var(--accent);white-space:nowrap}
+      .citeBar .copyRef:hover {background:#06382f}
+      .refFiles {color:var(--muted); gap:14px; margin-top:5px; font-size:13px}
+      .citationPreview {margin-top:10px; font-size:13px; color:var(--accent)}
+      .citationPreview summary {cursor:pointer}
+      .citationBody {padding:11px 13px;background:white;color:var(--ink);font-size:14px;line-height:1.6;border:1px solid var(--line);border-radius:8px;margin-top:6px;max-height:220px;overflow:auto;overflow-wrap:anywhere}
+      .citationStatus:not(:empty) {font-size:13px; margin:6px 0; color:var(--accent)}
+      .citationStatus:empty {display:none}
+      #citeDialog {width:min(570px,94vw);background:var(--bg);font-size:15px}
+      #citeDialog section {padding:20px}
+      #citePaperName {margin:0 0 14px;line-height:1.5;font-size:17px;overflow-wrap:anywhere}
+      #closeCitation {font-size:23px; padding:3px 11px}
+      #downloadOriginal {display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--accent);font-weight:600; margin:6px 0 2px; text-decoration:none}
+      #downloadOriginal:hover {text-decoration:underline}
+      #downloadOriginal svg {width:17px;height:17px}
+      #metricLink {display:inline-block; font-size:13px; margin-top:5px}
+      #toIndex {margin-right:15px}
+      @media (min-width:761px) {
+        #content {grid-template-columns:minmax(0,1fr) minmax(332px,32%);align-items:start}
+        #stage {position:sticky;top:63px}
+        #content aside {min-height:100%}
+      }
+      @media (max-width:760px) {
+        .tools {gap:12px}
+        #orderBy button {padding:6px 9px;font-size:13px}
+        .bar {row-gap:10px}
+        #orderBy button:last-child {padding-right:0}
+      }
+      @media (max-width:630px) {
+        header {display:grid;grid-template-columns:1fr auto;gap:12px}
+        header .tools {display:contents}
+        .tools #language {grid-column:2;grid-row:1;justify-self:end}
+        .tools #githubLink,.tools #aboutLink,.tools #supportLink,.tools #backToGallery {display:inline-flex; align-items:center;justify-self:start;font-size:13px;white-space:nowrap}
+        header:has(#aboutLink:not([hidden])) {grid-template-columns:1fr 1fr auto;column-gap:6px}
+        header:has(#aboutLink:not([hidden])) .brand {grid-column:1/3}
+        header:has(#aboutLink:not([hidden])) #language {grid-column:3}
+        .tools #supportLink {justify-self:center}
+        .tools #aboutLink {justify-self:end}
+        .tools #supportLink span,.tools #backToGallery span {position:static;clip-path:none;width:auto;height:auto;overflow:visible}
+        .tools #supportLink,.tools #backToGallery {padding:0;margin:0}
+        .tools #supportLink svg,.tools #backToGallery svg {width:16px;height:16px}
+        #orderBy {overflow-x:auto;min-height:35px}
+        #orderBy button {white-space:nowrap}
+      }
       /* End support */
     </style>
   </head>
@@ -1075,6 +1132,9 @@
     <header>
       <div class="brand">EnvFigure</div>
       <div class="tools">
+        <a id="githubLink" href="https://github.com/HuiYaoooo/EnvFigure" rel="noopener noreferrer" target="_blank">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 15 8.5 22.5 9.6 17 14.7 18.4 22 12 18.45 5.6 22 7 14.7 1.5 9.6 9 8.5Z"/></svg>GitHub
+        </a>
         <a id="supportLink" href="#support">
           <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M12 21 3.6 12.6a5.7 5.7 0 0 1 8.1-8l.3.4.3-.4a5.7 5.7 0 0 1 8.1 8Z"/></svg>
           <span data-en="Support">支持项目</span>
@@ -1086,7 +1146,7 @@
         <a id="aboutLink" href="#about" data-en="About &amp; licensing">关于与授权</a>
         <div class="switch" role="group" aria-label="语言 / Language" id="language">
           <button id="zh" lang="zh-CN" aria-pressed="true">中文</button
-          ><button id="en" lang="en" aria-pressed="false">English</button>
+          ><button id="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
         </div>
       </div>
     </header>
@@ -1131,6 +1191,11 @@
       </div>
       <div id="topics" role="group"></div>
       <div class="bar">
+        <div id="orderBy" role="group" aria-label="排序">
+          <button value="published" aria-pressed="true"><span data-en="Year &amp; JIF">年份与影响因子</span></button>
+          <button value="recent" aria-pressed="false"><span data-en="Recently added">最新收录</span></button>
+          <button value="random" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 3 4 4-4 4M3 17h2c6 0 6-10 12-10h4m-4 6 4 4-4 4M3 7h2c2 0 3 .7 4 2m6 7c.6.6 1.2 1 2 1h4"/></svg><span data-en="Shuffle">随机浏览</span></button>
+        </div>
         <button id="localPapers" hidden aria-pressed="false" data-en="Local papers">本地文献</button>
         <p id="notice" role="status"></p>
         <div id="columns">
@@ -1158,6 +1223,7 @@
       </section>
       <div id="empty" hidden>
         <p id="hint"></p>
+        <button id="toIndex" hidden data-en="See matching papers">查看相关论文</button>
         <button class="plain" id="reset" data-en="Reset filters">清除筛选</button>
       </div>
       <div id="loadSentinel" hidden role="status">
@@ -1257,6 +1323,7 @@
       >
         图像归各原作者或权利人所有。每张图的详情列有原文、许可和处理说明。使用前请核对原文及相应许可。
       </p>
+      <p id="metricInfo"></p>
       <p id="storage">收藏只在当前浏览器中保存。清除本站数据、换设备或换网址后，收藏可能无法显示。</p>
       <div id="reading" hidden></div>
       <p><a href="#support" data-en="Support EnvFigure">支持 EnvFigure</a></p>
@@ -1295,16 +1362,38 @@
             <button id="star"></button><button id="copy" data-en="Copy link">复制单图链接</button>
           </div>
           <p id="feedback" role="status"></p>
+          <a id="downloadOriginal" download hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>
+            <span data-en="Original + credits (.zip)">下载原图与署名（ZIP）</span>
+          </a>
+          <div id="detailCitation"></div>
           <h3 data-en="Source paper">论文出处</h3>
           <div id="original"></div>
+          <div id="metricLink" hidden></div>
           <h3 data-en="Attribution and license">署名与许可</h3>
           <div id="rights"></div>
         </aside>
       </div>
     </dialog>
+    <dialog id="citeDialog" aria-labelledby="citeHeading">
+      <div class="nav">
+        <span id="citeHeading" data-en="Cite this paper">引用论文</span>
+        <button id="closeCitation" type="button" aria-label="关闭">×</button>
+      </div>
+      <section>
+        <h2 id="citePaperName"></h2>
+        <div id="citeTools"></div>
+      </section>
+    </dialog>
     <script src="catalog.js"></script>
     <script>
       'use strict'
+      // A normal load starts at the top. Keep explicit links to figures and sections.
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual'
+      window.addEventListener('pageshow', (event) => {
+        if (!event.persisted && !location.hash) window.scrollTo(0, 0)
+      })
+
       if (typeof GALLERY !== 'undefined') {
         const $ = (id) => document.getElementById(id)
         const el = (tag, text, cls) => {
@@ -1424,6 +1513,12 @@
           化学污染物: 'Chemical pollutants',
           环境教育: 'Environmental education',
           可持续发展: 'Sustainable development',
+          物料组成: 'Material composition',
+          处置路径: 'Waste treatment',
+          技术适配: 'Technology choice',
+          智能体: 'AI agents',
+          机器学习: 'Machine learning',
+          自然语言处理: 'Natural language processing',
         }
         const types = {
           桑基图: 'Sankey diagram',
@@ -1449,6 +1544,7 @@
           等值线图: 'Contour plot',
         }
         const notes = {
+          '从 PDF 提取嵌入的原尺寸图，生成 WebP 预览和缩略图': 'Full-size embedded figure extracted from the PDF and converted to a WebP preview and thumbnail.',
           '自 PDF 裁出图区并转为 WebP': 'Cropped from the PDF and converted to WebP.',
           '从 PDF 裁出图区，生成 WebP 预览和缩略图':
             'Cropped from the PDF to create a WebP preview and thumbnail.',
@@ -1648,6 +1744,8 @@
           const repo = supportURL('github', supportLinks.github)
           $('repoLink').hidden = !repo
           if (repo) $('repoLink').href = repo
+          $('githubLink').hidden = !repo
+          if (repo) $('githubLink').href = repo
           $('shareNotice').textContent = ''
           const subject = tr('EnvFigure · 环境科学论文图库', 'EnvFigure · Environmental Science Figure Gallery')
           const note = tr('分享一个可以按图形、期刊和主题浏览论文配图的图库。', 'A gallery of environmental science figures you can browse by chart type, journal or topic.')
@@ -1722,6 +1820,15 @@
           $('strip').setAttribute('aria-label', tr('本篇配图', 'Figures from this paper'))
           $('storage').textContent = storageNotice()
           columns(columnPreference)
+          $('orderBy').setAttribute('aria-label', tr('排序','Sort'))
+          $('closeCitation').setAttribute('aria-label',tr('关闭','Close'))
+          const jifYear = GALLERY.metrics?.year || ''
+          const note = tr(
+            '按发表年份从新到旧排列。同年按 ' + jifYear + ' 年度期刊影响因子降序，无已核实数值的期刊及会议排在同年末尾。影响因子不代表单篇论文质量。',
+            'Newest publication year first. Within each year, journals are ranked by ' + jifYear + ' JIF, followed by unranked journals and conferences. JIF does not measure the quality of individual papers.')
+          $('metricInfo').textContent = jifYear ? note : ''
+          $('orderBy').children[0].title = note
+          $('orderBy').children[2].title = tr('再次点击重新打乱','Click again to reshuffle')
           $('reading').hidden = !related.length
           $('reading').replaceChildren(
             el('strong', tr('延伸阅读 · 仅链接', 'Further reading · Links only')),
@@ -1879,6 +1986,11 @@
             button.onclick = () => show(figure)
             actions.append(button)
           }
+          if (GALLERY.citations?.[p.doi]) {
+            const cite = el('button', tr('引用与导出','Cite & export'), 'plain')
+            cite.onclick = () => citePaper(p)
+            actions.append(cite)
+          }
           paper.append(title, actions)
           const list = el('td')
           const tags = el('div', null, 'paper-topics')
@@ -1928,6 +2040,132 @@
           sentinel.hidden = shown >= matches.length
           queueBatch()
         }
+        // Sort the DOI-level result only, never the sequence of figures in a paper.
+        const recent = new Map((GALLERY.recent || []).map((doi, i) => [doi, i]))
+        const metric = (p) => GALLERY.metrics?.journals?.[p.journal]
+        const impact = (p) => Number.isFinite(metric(p)?.value) ? metric(p).value : -1
+        const comparePapers = (a, b) =>
+          Number(publicationYear(b)) - Number(publicationYear(a)) ||
+          impact(b) - impact(a) || numeric.compare(a.title, b.title) || numeric.compare(a.doi, b.doi)
+        let sorting = 'published'
+        const randomOrder = new Map()
+        function shufflePapers() {
+          const shuffled = bibliography.slice()
+          for (let i = shuffled.length - 1; i > 0; --i) {
+            const j = Math.floor(Math.random() * (i + 1))
+            const item = shuffled[i]
+            shuffled[i] = shuffled[j]
+            shuffled[j] = item
+          }
+          shuffled.forEach((p,i) => randomOrder.set(p.doi, i))
+        }
+        function sortResults() {
+          const paper = row => row.paper && typeof row.paper === 'object' ? row.paper : records.get(row.doi)
+          matches.sort((x, y) => {
+            const a = paper(x), b = paper(y)
+            if (sorting === 'random') return randomOrder.get(a.doi) - randomOrder.get(b.doi)
+            if (sorting === 'recent') {
+              const delta = (recent.get(a.doi) ?? Infinity) - (recent.get(b.doi) ?? Infinity)
+              if (delta) return delta
+            }
+            return comparePapers(a,b)
+          })
+          for (const b of $('orderBy').children) b.setAttribute('aria-pressed', String(b.value === sorting))
+        }
+        for (const b of $('orderBy').children) b.onclick = () => {
+          sorting = b.value
+          if (sorting === 'random') shufflePapers()
+          render()
+        }
+        const citeDialog = $('citeDialog')
+        $('closeCitation').onclick = () => citeDialog.close()
+        function saveRef(text, extension, doi) {
+          const type = extension === 'bib' ? 'application/x-bibtex' : 'application/x-research-info-systems'
+          const url = URL.createObjectURL(new Blob([text], {type: type + ';charset=utf-8'}))
+          const anchor = el('a')
+          anchor.href = url
+          anchor.download = 'EnvFigure-' + doi.replace(/[^a-z0-9.-]/gi, '_').slice(0,110) + '.' + extension
+          document.body.append(anchor)
+          anchor.click()
+          anchor.remove()
+          setTimeout(() => URL.revokeObjectURL(url), 30000)
+        }
+        function citationTools(box, p, full) {
+          const c = GALLERY.citations?.[p.doi]
+          box.replaceChildren()
+          box.hidden = !c
+          if (!c) return
+          const bar = el('div', null, 'citeBar')
+          const select = el('select')
+          select.setAttribute('aria-label', tr('目标期刊或引用格式','Target journal or citation style'))
+          for (const [key, label] of Object.entries(GALLERY.styles || {}))
+            if (c.html?.[key]) select.add(new Option(label, key))
+          const style = pref('citationStyle')
+          const same = Array.from(select.options).find(opt => opt.text === p.journal)
+          if (style && c.html?.[style]) select.value = style
+          else if (same) select.value = same.value
+          const copy = el('button', tr('复制引用','Copy citation'), 'copyRef')
+          const feedback = el('p', '', 'citationStatus')
+          feedback.setAttribute('role','status')
+          const preview = el('details',null,'citationPreview')
+          preview.open = full
+          const formatted = el('div', null,'citationBody')
+          preview.append(el('summary',tr('查看引文','Preview citation')), formatted)
+          function display() {
+            const html = c.html?.[select.value] || ''
+            // Only literal emphasis and script-position tags can be interpreted as markup.
+            const valid = !html.replace(/<\/?(?:i|b|sub|sup)>/g,'').includes('<')
+            if (valid) formatted.innerHTML = html
+            else formatted.textContent = html
+            feedback.textContent = ''
+            select.title = select.selectedOptions[0]?.text || ''
+          }
+          select.onchange = () => {
+            remember('citationStyle', select.value)
+            display()
+            preview.open = true
+          }
+          display()
+          copy.onclick = async () => {
+            const plain = formatted.textContent, rich = formatted.innerHTML
+            try {
+              try {
+                await navigator.clipboard.write([new ClipboardItem({
+                  'text/html': new Blob([rich], {type:'text/html'}),
+                  'text/plain': new Blob([plain], {type:'text/plain'}),
+                })])
+              } catch {
+                await navigator.clipboard.writeText(plain)
+              }
+              feedback.textContent = tr('已复制引用。','Citation copied.')
+            } catch {
+              preview.open = true
+              const range = document.createRange()
+              range.selectNodeContents(formatted)
+              const selection = window.getSelection()
+              selection.removeAllRanges()
+              selection.addRange(range)
+              feedback.textContent = tr('请按 ⌘C 或 Ctrl+C 复制已选引文。','Press ⌘C or Ctrl+C to copy the selection.')
+            }
+          }
+          bar.append(select, copy)
+          const files = el('div', null, 'refFiles')
+          files.append(el('span',tr('导出','Export')))
+          for (const [extension, label] of [['bib','BibTeX'],['ris','RIS']]) {
+            if (!c[extension]) continue
+            const button = el('button', label, 'plain')
+            button.onclick = () => saveRef(c[extension], extension, p.doi)
+            files.append(button)
+          }
+          if (select.length) box.append(bar, feedback, preview)
+          if (c.partial) box.append(el('p',tr('部分书目信息待核对，请以原文为准。','Some fields need checking against the paper.'),'citationStatus'))
+          box.append(files)
+        }
+        function citePaper(p) {
+          $('citePaperName').textContent = p.title
+          citationTools($('citeTools'),p,true)
+          citeDialog.showModal()
+        }
         function render() {
           const terms = normalize($('search').value).trim().split(/\s+/)
           const journal = $('journal').value,
@@ -1968,6 +2206,9 @@
                 matches.push({ paper: p, figure })
             }
           } else matches = [...chosen.values()]
+          sortResults()
+          $('toIndex').hidden = indexView || !!matches.length || onlySaved || !!kind ||
+            !bibliography.some(p => eligible.has(p.doi) && terms.every(t => paperSearch.get(p.doi).includes(t)))
           updateTopics()
           $('figuresView').setAttribute('aria-pressed', String(!indexView))
           $('papersView').setAttribute('aria-pressed', String(indexView))
@@ -1975,7 +2216,7 @@
           $('index').hidden = !indexView || !matches.length
           $('notice').textContent = ''
           $('localPapers').setAttribute('aria-pressed', String(localOnly))
-          $('columns').parentElement.hidden = indexView && !allowLocalFilter
+          $('orderBy').hidden = !bibliography.length
           $('saved').setAttribute('aria-pressed', String(onlySaved))
           $('saved').textContent = (onlySaved ? '★ ' : '☆ ') + tr('已收藏', 'Favorites')
           $('grid').replaceChildren()
@@ -2006,6 +2247,7 @@
           render()
         }
         $('reset').onclick = reset
+        $('toIndex').onclick = () => $('papersView').click()
         $('figuresView').onclick = () => {
           if (!indexView) return
           indexView = false
@@ -2115,6 +2357,22 @@
               $('original').append(line)
             }
           }
+          const m = metric(f)
+          $('metricLink').hidden = !m
+          $('metricLink').replaceChildren()
+          if (m) $('metricLink').append(link(GALLERY.metrics.year + ' JIF · ' + m.value.toFixed(1) + ' ↗', m.source))
+          const download = $('downloadOriginal')
+          download.removeAttribute('href')
+          download.hidden = f.reviewPending || !f.original || f.original !== 'originals/' + f.id + '.zip' ||
+                            f.license !== 'CC BY 4.0' || !f.credit
+          if (!download.hidden) {
+            download.href = (reviewPreview && location.protocol === 'file:' ? '已审核图库/' : '') + f.original
+            download.download = 'EnvFigure-' + f.id + '.zip'
+          }
+          if (m && m.source.includes('niic.nsc.ru/')) {
+            $('metricLink').firstChild.title = tr('按发布年列示，请查看 JIF 2026 栏（2025 年度指标）。','Use the JIF 2026 release column for the 2025 metric.')
+          }
+          citationTools($('detailCitation'), records.get(f.doi), false)
           $('rights').replaceChildren()
           license($('rights'), f)
           star($('star'), f)
@@ -2131,6 +2389,7 @@
         $('next').onclick = () => step(1)
         $('close').onclick = () => detail.close()
         detail.addEventListener('keydown', (e) => {
+          if (e.target.closest('select,input,textarea')) return
           if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
             e.preventDefault()
             step(e.key === 'ArrowLeft' ? -1 : 1)

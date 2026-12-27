@@ -1,0 +1,80 @@
+<p align="center">🌐 <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <strong>한국어</strong> · <a href="README.ja.md">日本語</a></p>
+
+<h1 align="center">EnvFigure · 환경과학 논문 그림 갤러리</h1>
+
+<p align="center"><strong>그림으로 연구 결과를 살펴보고 다음 논문에 쓸 그래프의 아이디어를 얻어 보세요.</strong></p>
+
+<p align="center">
+  <a href="https://envfigures.pages.dev/"><img src="assets/gallery-en.svg" alt="갤러리 열기" height="26"></a>
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-en.svg" alt="예시 그림 보기" height="26"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-en.svg" alt="이용 허락 조건" height="26"></a>
+  <a href="SUPPORT.md"><img src="assets/support-en.svg" alt="프로젝트 지원" height="26"></a>
+</p>
+
+<p align="center">
+  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="2022년 전 세계 플라스틱의 생산·사용·재활용 흐름" src="docs/thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
+  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="온난화 수준별 전 지구 평균 지표 기온 편차 모의 결과" src="docs/thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
+</p>
+
+<details>
+<summary>그림 출처와 라이선스</summary>
+
+- [2022년 전 세계 플라스틱의 생산·사용·재활용 흐름](https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158) · Khaoula Houssini, Jinhui Li, Quanyin Tan. [*Communications Earth & Environment* (2025), Fig. 1](https://doi.org/10.1038/s43247-025-02169-5). © The Author(s) 2025 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). PDF에서 그림 영역을 잘라 WebP 썸네일로 변환했습니다.
+- [온난화 수준별 전 지구 평균 지표 기온 편차 모의 결과](https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856) · Andrea Rivosecchi, Andrea Dittus, Ed Hawkins, Reinhard Schiemann, Erich Fischer. [*Earth System Dynamics* (2026), Fig. 1](https://doi.org/10.5194/esd-17-1889-2026). © 2026 Andrea Rivosecchi et al. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 원본 그림으로 WebP 썸네일을 만들었습니다.
+
+</details>
+
+## 🌱 갤러리를 만든 이유
+
+‘플라스틱 재활용’을 검색하면 관련 논문을 쉽게 찾을 수 있습니다. 하지만 플라스틱이 생산과 사용을 거쳐 재활용되기까지의 과정을 연구자마다 어떻게 그렸는지 비교하려면 PDF를 하나씩 열어 그림을 찾아야 합니다.
+
+EnvFigure는 환경과학 논문에 실린 그림을 한곳에 모았습니다. 그림을 먼저 훑으며 자세히 읽을 논문을 고르거나, 비슷한 데이터를 서로 다른 방식으로 시각화한 사례를 나란히 비교할 수 있습니다.
+
+갤러리 상단에서 화면 언어를 중국어 간체 또는 영어로 선택할 수 있습니다.
+
+## 🔎 논문의 주요 결과를 한눈에 보기
+
+1. **논문 찾기**　학술지, 발행 연도, 주제별로 결과를 좁히거나 그림 제목, 논문 제목, 저자명, DOI로 검색하세요. 논문 목록에는 갤러리에 공개된 그림이 없는 논문도 포함됩니다.
+2. **그림 살펴보기**　각 카드에는 논문 한 편을 대표하는 그림이 하나씩 표시됩니다. 그림을 누르면 확대해서 볼 수 있고, 같은 논문에 공개된 다른 그림이 있으면 좌우로 넘겨 볼 수 있습니다. [중국의 폐플라스틱 수입 금지에 관한 논문 살펴보기 ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
+3. **원문 읽기**　그림 제목을 누르면 논문 원문에서 연구 범위와 데이터 출처, 연구 방법을 확인할 수 있습니다. 특정 그림을 공유하려면 확대 화면에서 **Copy link**를 누르세요.
+
+기본 정렬 기준은 발행 연도가 최신인 순입니다. 같은 해에 발행된 논문은 학술지 영향력 지수(Impact Factor)가 확인된 경우 지수가 높은 순으로 정렬됩니다. 최근에 갤러리에 추가된 논문부터 보거나 그림을 무작위 순서로 둘러볼 수도 있습니다.
+
+## 🎨 논문 그림을 그릴 때 참고할 사례 찾기
+
+**All types**에서 **Sankey diagram**을 선택해 보세요. 생키 다이어그램에서 연구자들이 노드를 어디에 배치하고, 흐름의 양을 어떻게 표시하며, 선이 교차하는 부분을 어떻게 처리했는지 비교할 수 있습니다. 지도, 선 그래프, 여러 패널로 구성된 그림도 찾아볼 수 있습니다. 화면에 맞춰 열 수를 2~5개로 조절하세요.
+
+카드의 별표를 누르면 해당 그림이 즐겨찾기에 추가됩니다. 즐겨찾기는 현재 브라우저에 저장되며 다른 기기와 동기화되지 않습니다.
+
+## 📎 논문 인용 및 원본 그림 다운로드
+
+- **인용 정보 복사**　투고할 학술지에 맞는 참고문헌 양식을 선택하고 서지 정보를 복사하세요. 투고 전에는 해당 학술지의 최신 투고 규정과 대조하세요.
+- **서지 정보 내보내기**　BibTeX 또는 RIS 파일을 내려받아 Zotero 등의 문헌 관리 프로그램으로 가져올 수 있습니다.
+- **원본 그림 다운로드**　원본 출처가 확인되고 라이선스에서 재배포를 허용하는 경우에만 저작자 표시 정보와 함께 원본을 제공합니다. 일부 그림은 미리보기만 가능합니다.
+
+<details>
+<summary>오프라인으로 갤러리 보기</summary>
+
+저장소 첫 화면에서 **Code → Download ZIP**을 선택한 다음, 압축을 풀고 브라우저로 `docs/index.html`을 여세요. `docs` 안의 폴더 구조를 그대로 유지해야 합니다. 오프라인에서도 그림을 보거나 검색할 수 있습니다. 논문 원문과 라이선스 페이지를 열려면 인터넷 연결이 필요합니다.
+
+</details>
+
+## 📚 자료 출처와 선정 기준
+
+- **수록 범위**　주로 2018년 이후에 발표된 환경과학 논문을 다루며, 그보다 이른 연구도 일부 포함합니다. 주요 주제는 기후변화, 토양과 물 환경, 자원순환, 플라스틱 오염 등입니다. 선별한 자료이므로 이 목록만으로 분야 전체의 논문 출판 동향을 판단하기는 어렵습니다.
+- **자료 선정**　서지 정보는 Crossref와 대조합니다. Copernicus, PubMed Central 등에서 공개한 논문 원문이나 사용 허가를 받은 PDF에서 그림을 찾습니다. 연구 결과나 방법을 잘 보여 주고 범례와 표기가 선명한 그림을 우선합니다.
+- **그림별 검토**　각 그림의 논문 라이선스, 그림 설명, 제3자 저작물에 관한 고지를 확인한 뒤 WebP 미리보기를 만듭니다. 그림의 이용 허락 여부가 불분명하면 논문 정보만 수록하기도 합니다.
+
+## 🤝 논문 추천 및 오류 제보
+
+[Issues](https://github.com/HuiYaoooo/EnvFigure/issues)에 DOI, 그림 번호, 간단한 설명을 남겨 주세요. 저작자 표시 수정, 이용 허락 관련 문의, 자료 삭제 요청 시 원문이나 권리 고지를 확인할 수 있는 공개 링크를 첨부해 주세요. 논문 PDF 전체나 개인 연락처는 공개 게시물에 올리지 마세요.
+
+## ⚖️ 저작자 표시와 재사용
+
+갤러리는 비영리 학습 목적으로 그림을 게시합니다. 각 그림의 권리는 원저작자 또는 해당 권리자에게 있습니다. 그림을 열면 저자, 원문, 라이선스, 가공 내역을 확인할 수 있습니다. 인용하거나 재사용하기 전에 논문과 개별 그림에 적용되는 이용 조건을 확인하세요. 지도, 삽화, 사진에는 별도의 조건이 붙을 수 있습니다. [갤러리 이용 조건 보기 ↗](https://envfigures.pages.dev/#about)
+
+## 💚 프로젝트 지원과 감사의 글
+
+GitHub에서 **Star**를 눌러 프로젝트를 저장하거나 동료에게 [갤러리 링크](https://envfigures.pages.dev/)를 공유해 주세요. [EnvFigure 지원하기 →](SUPPORT.md)
+
+그림을 탐색하는 방식은 [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/)와 [원본 프로젝트](https://github.com/qwdwqfwq/topconf-paper-figure-gallery)를 참고했습니다. 연구 성과를 공개해 주신 연구자와 출판사에 감사드립니다.

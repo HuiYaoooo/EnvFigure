@@ -1,4 +1,4 @@
-<p align="center"><a href="README.md">简体中文</a> &nbsp;·&nbsp; <strong>English</strong></p>
+<p align="center">🌐 <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.fr.md">Français</a> · <a href="README.ru.md">Русский</a> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
 
 <h1 align="center">EnvFigure · Environmental Science Figure Gallery</h1>
 
@@ -30,17 +30,27 @@ A search for “plastic recycling” turns up plenty of papers. Finding out how 
 
 EnvFigure brings figures from environmental science papers together. Browse them to spot studies worth reading or compare how different researchers visualize similar data.
 
+Use the language switch at the top of the gallery to choose Simplified Chinese or English.
+
 ## 🔎 See the main findings at a glance
 
 1. **Find a study.** Filter by journal, publication year or topic. Search by figure title, paper title, author or DOI. The paper index also lists studies with no public figures yet.
 2. **Explore the figures.** Each card shows one representative figure. Click to enlarge it and move between other available figures from that paper. [Try this study of China’s plastic waste import ban ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
 3. **Read the paper.** Click the figure title to check the scope, data and methods in the original paper. Use **Copy link** in the enlarged view to share a specific figure.
 
+By default, papers appear in descending order of publication year. Within each year, journals with a verified impact factor are sorted from highest to lowest. Browse recent additions to catch up on new entries, or shuffle the gallery for a fresh selection.
+
 ## 🎨 Find ideas for your own figures
 
 Choose **Sankey diagram** under **All types** to compare node placement, flow labels and crossing lines. You can also explore maps, line charts and multi-panel figures. Switch between two and five columns to compare layouts.
 
 Star a figure to save it to **Favorites** in your current browser. Saved figures do not sync across devices.
+
+## 📎 Cite a paper or download a figure
+
+- **Copy a citation.** Choose the reference style for your target journal and copy the formatted citation. Check the journal’s current author guidelines before submission.
+- **Export a reference.** Download a BibTeX or RIS file to import into Zotero or another reference manager.
+- **Download an original figure.** Downloads include attribution and are available only when the original source is verified and the license permits redistribution. Some figures are available as previews only.
 
 <details>
 <summary>Browse offline</summary>

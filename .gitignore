@@ -1,8 +1,12 @@
-# Track the bilingual project pages and the reviewed reader export only.
+# Track the multilingual project pages and the reviewed reader export only.
 /*
 !/.gitignore
 !/README.md
 !/README.en.md
+!/README.fr.md
+!/README.ru.md
+!/README.ko.md
+!/README.ja.md
 !/SUPPORT.md
 !/assets/
 /assets/*
@@ -20,4 +24,7 @@
 /docs/thumbs/*
 !/docs/assets/*.webp
 !/docs/thumbs/*.webp
+!/docs/originals/
+/docs/originals/*
+!/docs/originals/*.zip
 .DS_Store
