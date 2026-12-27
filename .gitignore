@@ -1,6 +1,7 @@
 # Track the multilingual project pages and the reviewed reader export only.
 /*
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/SUPPORT.md
 !/assets/

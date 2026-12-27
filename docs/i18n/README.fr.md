@@ -26,13 +26,29 @@
 
 ## 🌱 Pourquoi cette galerie ?
 
-Une recherche sur le « recyclage des plastiques » donne accès à de nombreux articles. Mais pour comparer la façon dont les équipes représentent le parcours du plastique, de la production au recyclage, il faut souvent feuilleter les PDF un à un.
+Quand je cherche des articles dans Web of Science ou Google Scholar, j’aimerais pouvoir parcourir les résumés graphiques et les figures qui présentent les résultats clés. Pour les voir, il faut souvent ouvrir les PDF un à un.
 
-EnvFigure réunit des figures tirées d’articles en sciences de l’environnement. Elles permettent de repérer les études à lire de plus près et de comparer différentes façons de présenter des données similaires.
+En cherchant des exemples de schémas d’architecture dans les actes de grandes conférences en informatique, j’ai découvert [Top-Conf Figure Gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). La galerie rassemble les figures principales des articles. En quelques minutes, on peut comparer plusieurs façons de représenter une architecture et saisir l’idée centrale de chaque étude.
 
-Le sélecteur en haut de la galerie permet de choisir entre le chinois simplifié et l’anglais.
+J’aurais aimé pouvoir faire la même chose avec les articles de revues scientifiques. C’est de là qu’est née EnvFigure. Les figures aident à repérer les études à lire de près. Au moment de préparer sa propre figure, on peut aussi comparer côte à côte les choix de plusieurs équipes pour présenter des données similaires.
 
-## 🔎 Repérer les principaux résultats en un coup d’œil
+J’espère que la galerie vous fera gagner du temps dans vos lectures et vos recherches ! J’ai commencé par mon domaine, les sciences de l’environnement. Vos suggestions m’aideront à choisir les prochains domaines à explorer.
+
+🥰 Si la galerie vous plaît, ajoutez le projet à vos favoris sur GitHub avec le bouton **Star** ou partagez [la galerie](https://envfigures.pages.dev/) avec vos camarades et vos collègues.
+
+La navigation s’inspire de [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) et du [projet d’origine](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). Merci aux équipes de recherche et aux maisons d’édition qui donnent libre accès aux résultats scientifiques.
+
+> Cliquez sur l’étoile d’une fiche pour ajouter la figure aux favoris. Les favoris sont enregistrés dans le navigateur utilisé et ne sont pas synchronisés entre appareils.
+>
+> Le sélecteur en haut de la galerie permet de choisir entre le chinois simplifié et l’anglais.
+
+## Principales fonctionnalités d’EnvFigure
+
+### 🎨 1. Trouver des idées pour une figure
+
+Dans **All types**, choisissez **Sankey diagram** pour comparer la disposition des nœuds, l’indication des quantités et les croisements de flux. Essayez aussi les cartes, les courbes ou les figures à plusieurs volets. L’affichage de deux à cinq colonnes facilite les comparaisons.
+
+### 🔎 2. Repérer les principaux résultats en un coup d’œil
 
 1. **Trouver une étude.** Filtrez les articles par revue, année de publication ou thème. La recherche porte sur les titres des figures et des articles, les noms des auteurs et les DOI. L’index recense aussi des articles dont les figures ne sont pas disponibles dans la galerie.
 2. **Examiner les figures.** Chaque fiche présente une figure représentative de l’article. Cliquez dessus pour l’agrandir et parcourir les autres figures disponibles pour cette étude. [Voir l’étude sur l’interdiction d’importer des déchets plastiques en Chine ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
@@ -40,13 +56,7 @@ Le sélecteur en haut de la galerie permet de choisir entre le chinois simplifi�
 
 Par défaut, les articles sont classés par année de publication, du plus récent au plus ancien. Pour une même année, les revues dont le facteur d’impact a pu être vérifié sont classées par ordre décroissant de cet indicateur. Vous pouvez aussi afficher les derniers ajouts à la galerie ou parcourir les figures dans un ordre aléatoire.
 
-## 🎨 Trouver des idées pour une figure
-
-Dans **All types**, choisissez **Sankey diagram** pour comparer la disposition des nœuds, l’indication des quantités et les croisements de flux. Essayez aussi les cartes, les courbes ou les figures à plusieurs volets. L’affichage de deux à cinq colonnes facilite les comparaisons.
-
-Cliquez sur l’étoile d’une fiche pour ajouter la figure aux favoris. Les favoris sont enregistrés dans le navigateur utilisé et ne sont pas synchronisés entre appareils.
-
-## 📎 Citer un article ou télécharger une figure
+### 📎 3. Citer un article ou télécharger une figure
 
 - **Copier une référence.** Choisissez le style bibliographique de la revue visée, puis copiez la référence mise en forme. Avant de soumettre votre article, consultez les dernières consignes de la revue aux auteurs.
 - **Exporter une référence.** Téléchargez un fichier BibTeX ou RIS pour l’importer dans Zotero ou un autre logiciel de gestion bibliographique.
@@ -61,7 +71,8 @@ Sur la page du dépôt, sélectionnez **Code → Download ZIP**. Décompressez l
 
 ## 📚 Sources et sélection
 
-- **Périmètre.** La plupart des articles ont été publiés depuis 2018. Quelques travaux antérieurs figurent aussi dans la collection. Les thèmes couvrent notamment le changement climatique, les sols, l’eau, la gestion des ressources et la pollution plastique. Cette sélection ne permet pas de déduire les tendances de publication de l’ensemble du domaine.
+- **Périmètre.** L’index recense plus de 500 publications, principalement des articles parus entre 2018 et 2026 dans des revues en sciences de l’environnement, notamment *Nature Communications* et *Environmental Science & Technology*. Il comprend aussi quelques travaux plus anciens et des articles de conférence. Les thèmes couvrent notamment le changement climatique, les sols, l’eau, la gestion des ressources et la pollution plastique. Cette sélection ne permet pas de déduire les tendances de publication de l’ensemble du domaine.
+- **Mises à jour.** À terme, la galerie devrait recenser automatiquement les nouvelles publications chaque semaine. Les figures ne seront publiées qu’après vérification des droits.
 - **Choix des figures.** Les références sont vérifiées à l’aide de Crossref. Les figures proviennent de textes en libre accès, notamment chez Copernicus et dans PubMed Central, ou de PDF dont l’utilisation est autorisée. La priorité va aux figures qui illustrent un résultat ou une méthode et dont les légendes et annotations sont lisibles.
 - **Vérification des droits.** La licence de l’article, la légende et les mentions relatives aux contenus tiers sont examinées pour chaque figure avant la création de l’aperçu WebP. En cas de doute sur les droits, seule la référence de l’article peut figurer dans l’index.
 
@@ -75,6 +86,6 @@ La galerie présente les figures à des fins d’étude, sans but commercial. Le
 
 ## 💚 Soutien et remerciements
 
-Cliquez sur **Star** dans GitHub pour retrouver facilement le projet ou partagez [la galerie](https://envfigures.pages.dev/) avec vos collègues. [Soutenir EnvFigure →](../../SUPPORT.md)
+<p align="center">☕ EnvFigure tourne à la curiosité et à la caféine.<br><em>Powered by curiosity and caffeine.</em></p>
 
-La navigation s’inspire de [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) et du [projet d’origine](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). Merci aux équipes de recherche et aux maisons d’édition qui donnent libre accès aux résultats scientifiques.
+<p align="center"><a href="../../README.md#support">Offrir un café</a></p>

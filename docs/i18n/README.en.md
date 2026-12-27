@@ -26,13 +26,31 @@
 
 ## 🌱 Why EnvFigure?
 
-A search for “plastic recycling” turns up plenty of papers. Finding out how different researchers illustrate the journey from production through use to recycling often means paging through one PDF after another.
+Search for “plastic recycling” on Web of Science or Google Scholar and you’ll get a long list of papers. To see the graphical abstracts or the figures that show the main results, you often have to open one PDF after another.
 
-EnvFigure brings figures from environmental science papers together. Browse them to spot studies worth reading or compare how different researchers visualize similar data.
+While browsing computer science conference papers, I came across [Top-Conf Figure Gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). It puts the main figures from leading conferences side by side. Sometimes a single architecture diagram tells you what the authors did and gives you an idea for drawing your own model.
 
-Use the language switch at the top of the gallery to choose Simplified Chinese or English.
+I wanted to browse figures from environmental science journals the same way. I couldn’t find a gallery that fit, so I built **EnvFigure**.
 
-## 🔎 See the main findings at a glance
+Use the figures to pick out papers worth reading closely, or compare how different authors present similar data before drawing your own chart. I hope this saves you time leafing through PDFs and leaves more time for research.
+
+The collection starts with my own field, environmental science. What comes next depends on what readers would like to see. [Suggest a field or topic](https://github.com/HuiYaoooo/EnvFigure/issues).
+
+🥰 **Star** the repository to save the project or [share the gallery](https://envfigures.pages.dev/) with a colleague.
+
+Thanks to [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) and [its upstream project](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) for the inspiration, and to the authors and publishers who share their work.
+
+> **Save a figure** by clicking the star on its card. Favorites stay in this browser and do not sync across devices.
+>
+> **Switch languages** in the top right corner of the gallery to choose Simplified Chinese or English.
+
+## What you can do with EnvFigure
+
+### 🎨 1. Find ideas for your own figures
+
+Choose **Sankey diagram** under **All types** to compare node placement, flow labels and crossing lines. You can also explore maps, line charts and multi-panel figures. Switch between two and five columns to compare layouts.
+
+### 🔎 2. See the main findings at a glance
 
 1. **Find a study.** Filter by journal, publication year or topic. Search by figure title, paper title, author or DOI. The paper index also lists studies with no public figures yet.
 2. **Explore the figures.** Each card shows one representative figure. Click to enlarge it and move between other available figures from that paper. [Try this study of China’s plastic waste import ban ↗](https://envfigures.pages.dev/#figure-5225199496f9eb912739)
@@ -40,13 +58,7 @@ Use the language switch at the top of the gallery to choose Simplified Chinese o
 
 By default, papers appear in descending order of publication year. Within each year, journals with a verified impact factor are sorted from highest to lowest. Browse recent additions to catch up on new entries, or shuffle the gallery for a fresh selection.
 
-## 🎨 Find ideas for your own figures
-
-Choose **Sankey diagram** under **All types** to compare node placement, flow labels and crossing lines. You can also explore maps, line charts and multi-panel figures. Switch between two and five columns to compare layouts.
-
-Star a figure to save it to **Favorites** in your current browser. Saved figures do not sync across devices.
-
-## 📎 Cite a paper or download a figure
+### 📎 3. Cite a paper or download a figure
 
 - **Copy a citation.** Choose the reference style for your target journal and copy the formatted citation. Check the journal’s current author guidelines before submission.
 - **Export a reference.** Download a BibTeX or RIS file to import into Zotero or another reference manager.
@@ -59,11 +71,12 @@ Select **Code → Download ZIP** on the repository page. Unzip the archive and o
 
 </details>
 
-## 📚 Sources and selection
+## 📚 Paper sources
 
-- **Coverage.** Most papers date from 2018 onward, with a few earlier studies. Topics include climate change, soil and water, resource use and plastic pollution. This curated collection cannot establish publication trends across the field.
+- **Coverage.** The index lists over 500 papers, mostly environmental science studies published in 2018–2026 in journals including *Nature Communications* and *Environmental Science & Technology*. It also includes a few earlier studies and conference papers. Topics include climate change, soil and water, resource use and plastic pollution. This curated collection cannot establish publication trends across the field.
 - **Selection.** Bibliographic details are checked against Crossref. Candidate figures come from open full texts such as Copernicus and PubMed Central, or PDFs cleared for use. Preference goes to legible figures that illustrate a finding or method.
 - **Review.** The article license, caption and third-party credits are checked for each figure before publication as a WebP preview. A paper can appear in the index without its figures when reuse rights are unclear.
+- **Planned updates.** The plan is to collect new papers automatically each week and publish figures only after review.
 
 ## 🤝 Suggest a paper or report a problem
 
@@ -75,6 +88,6 @@ The gallery displays figures for noncommercial study. Rights remain with their a
 
 ## 💚 Support and acknowledgments
 
-**Star** the repository to save the project or [share the gallery](https://envfigures.pages.dev/) with a colleague. [Support EnvFigure →](../../SUPPORT.md)
+<p align="center">☕ <em>Powered by curiosity and caffeine.</em></p>
 
-The browsing experience was inspired by [Top-Conf Figure Gallery](https://lee-plus-plus.github.io/topconf-paper-figure-gallery/) and [its upstream project](https://github.com/qwdwqfwq/topconf-paper-figure-gallery). Thanks to the researchers and publishers who share their work.
+<p align="center"><a href="../../README.md#support">Buy me a coffee</a></p>
