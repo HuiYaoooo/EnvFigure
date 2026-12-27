@@ -5,24 +5,19 @@
 <p align="center"><strong>그림으로 연구 결과를 살펴보고 다음 논문에 쓸 그래프의 아이디어를 얻어 보세요.</strong></p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/"><img src="../../assets/gallery-en.svg" alt="갤러리 열기" height="26"></a>
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="../../assets/example-en.svg" alt="예시 그림 보기" height="26"></a>
-  <a href="https://envfigures.pages.dev/#about"><img src="../../assets/rights-en.svg" alt="이용 허락 조건" height="26"></a>
-  <a href="../../SUPPORT.md"><img src="../../assets/support-en.svg" alt="프로젝트 지원" height="26"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fenvfigures.pages.dev%2F&amp;label=Gallery&amp;up_message=online&amp;up_color=blue" alt="갤러리 열기" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-571-orange" alt="Papers · 571" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-478-gold" alt="Figures · 478" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/journals-Nature%C2%B7Nat.%20Commun.%C2%B7ES%26T%C2%B7One%20Earth-purple" alt="Nature · Nature Communications · ES&amp;T · One Earth" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
+  <br>
+  <a href="../../backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
+  <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="예시 그림 보기" height="20"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="이용 허락 조건 · CC BY 4.0" height="20"></a>
+  <a href="../../SUPPORT.md"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="프로젝트 지원" height="20"></a>
+  <a href="https://github.com/HuiYaoooo/EnvFigure/commits/main/"><img src="https://img.shields.io/github/last-commit/HuiYaoooo/EnvFigure" alt="Last commit" height="20"></a>
+  <a href="https://github.com/HuiYaoooo/EnvFigure/stargazers"><img src="https://img.shields.io/github/stars/HuiYaoooo/EnvFigure?style=social" alt="GitHub Stars" height="20"></a>
 </p>
-
-<p align="center">
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="2022년 전 세계 플라스틱의 생산·사용·재활용 흐름" src="../thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
-  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="온난화 수준별 전 지구 평균 지표 기온 편차 모의 결과" src="../thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
-</p>
-
-<details>
-<summary>그림 출처와 라이선스</summary>
-
-- [2022년 전 세계 플라스틱의 생산·사용·재활용 흐름](https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158) · Khaoula Houssini, Jinhui Li, Quanyin Tan. [*Communications Earth & Environment* (2025), Fig. 1](https://doi.org/10.1038/s43247-025-02169-5). © The Author(s) 2025 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). PDF에서 그림 영역을 잘라 WebP 썸네일로 변환했습니다.
-- [온난화 수준별 전 지구 평균 지표 기온 편차 모의 결과](https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856) · Andrea Rivosecchi, Andrea Dittus, Ed Hawkins, Reinhard Schiemann, Erich Fischer. [*Earth System Dynamics* (2026), Fig. 1](https://doi.org/10.5194/esd-17-1889-2026). © 2026 Andrea Rivosecchi et al. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 원본 그림으로 WebP 썸네일을 만들었습니다.
-
-</details>
 
 ## 🌱 갤러리를 만든 이유
 

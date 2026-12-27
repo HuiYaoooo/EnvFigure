@@ -5,24 +5,19 @@
 <p align="center"><strong>从一张图读懂研究，给下一张图找灵感。</strong></p>
 
 <p align="center">
-  <a href="https://envfigures.pages.dev/"><img src="assets/gallery-zh.svg" alt="浏览图库" height="26"></a>
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img src="assets/example-zh.svg" alt="示例配图" height="26"></a>
-  <a href="https://envfigures.pages.dev/#about"><img src="assets/rights-zh.svg" alt="图片授权" height="26"></a>
-  <a href="#support"><img src="assets/support-zh.svg" alt="支持项目" height="26"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/website?url=https%3A%2F%2Fenvfigures.pages.dev%2F&amp;label=Gallery&amp;up_message=online&amp;up_color=blue" alt="浏览图库" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/papers-571-orange" alt="Papers · 571" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figures-478-gold" alt="Figures · 478" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/journals-Nature%C2%B7Nat.%20Commun.%C2%B7ES%26T%C2%B7One%20Earth-purple" alt="Nature · Nature Communications · ES&amp;T · One Earth" height="20"></a>
+  <a href="https://envfigures.pages.dev/"><img src="https://img.shields.io/badge/figure_types-19-success" alt="Figure types · 19" height="20"></a>
+  <br>
+  <a href="backend/README.md"><img src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&amp;logoColor=white" alt="Python 3.12" height="20"></a>
+  <a href="https://envfigures.pages.dev/#figure-5225199496f9eb912739"><img src="https://img.shields.io/badge/example-view_figure-138884" alt="示例配图" height="20"></a>
+  <a href="https://envfigures.pages.dev/#about"><img src="https://img.shields.io/badge/images-CC_BY_4.0-yellow" alt="图片授权 · CC BY 4.0" height="20"></a>
+  <a href="#support"><img src="https://img.shields.io/badge/support-EnvFigure-b84063?logo=githubsponsors&amp;logoColor=white" alt="支持项目" height="20"></a>
+  <a href="https://github.com/HuiYaoooo/EnvFigure/commits/main/"><img src="https://img.shields.io/github/last-commit/HuiYaoooo/EnvFigure" alt="Last commit" height="20"></a>
+  <a href="https://github.com/HuiYaoooo/EnvFigure/stargazers"><img src="https://img.shields.io/github/stars/HuiYaoooo/EnvFigure?style=social" alt="GitHub Stars" height="20"></a>
 </p>
-
-<p align="center">
-  <a href="https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158"><img width="54%" alt="2022 年全球塑料生产、使用与回收流向" src="docs/thumbs/211023bbd178eac79249d8ade9edbb86d2fdb00cb0a88b4abacdead371e2b5ce.webp"></a>
-  <a href="https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856"><img width="41%" alt="不同增温水平下全球平均地表气温距平的模拟变化" src="docs/thumbs/a693495681805e8376073b728cbffd5106cf76240979b8405b5ea6d496703d22.webp"></a>
-</p>
-
-<details>
-<summary>配图出处与许可</summary>
-
-- [2022 年全球塑料生产、使用与回收流向](https://envfigures.pages.dev/#figure-7abb063f5f79c78a9158) · Khaoula Houssini, Jinhui Li, Quanyin Tan. [*Communications Earth & Environment* (2025), Fig. 1](https://doi.org/10.1038/s43247-025-02169-5). © The Author(s) 2025 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 从 PDF 裁出图区并转为 WebP 缩略图。
-- [不同增温水平下全球平均地表气温距平的模拟变化](https://envfigures.pages.dev/#figure-1bf2c514f12ea14ff856) · Andrea Rivosecchi, Andrea Dittus, Ed Hawkins, Reinhard Schiemann, Erich Fischer. [*Earth System Dynamics* (2026), Fig. 1](https://doi.org/10.5194/esd-17-1889-2026). © 2026 Andrea Rivosecchi et al. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 由原图生成 WebP 缩略图。
-
-</details>
 
 ## 🌱 为什么做这个图库
 
