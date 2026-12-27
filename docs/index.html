@@ -1137,25 +1137,299 @@
         #orderBy {overflow-x:auto;min-height:35px}
         #orderBy button {white-space:nowrap}
       }
+      .phone-only { display: none; }
+      #mobileMenu { display: contents; }
+      @media (max-width: 760px) {
+        header, header:has(#aboutLink:not([hidden])) {
+          display: flex;
+          justify-content: space-between;
+          position: relative;
+          align-items: center;
+          gap: 4px;
+          padding: 7px 0;
+        }
+        header .brand { font-size: clamp(22px, 6.8vw, 27px); }
+        header .tools { display: flex; gap: 1px; margin-right: -7px; }
+        header #language { order: -1; gap: 0; margin-right: 6px; }
+        #language button { padding: 0 9px; min-height: 31px; white-space: nowrap; min-width: 39px; font-size: 13px; }
+        .phone-only { display: inline-flex; align-items: center; justify-content: center; }
+        .phone-only svg {
+          width: 22px; height: 22px; fill: none; stroke: currentColor;
+          stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round;
+        }
+        .tools .phone-only {
+          background: transparent; border: 0; color: var(--ink);
+          width: 42px; height: 42px; padding: 0;
+        }
+        #mobileSaved[aria-pressed="true"] { background: var(--tint); color: var(--accent); }
+        #mobileSaved[aria-pressed="true"] svg { fill: currentColor; }
+        #menuOpen[aria-expanded="true"] { background: var(--tint); }
+        #mobileMenu { display: none; }
+        #menuOpen[aria-expanded="true"] + #mobileMenu {
+          display: grid; position: absolute; top: calc(100% - 2px); right: 0;
+          min-width: 182px; border: 1px solid var(--line); padding: 6px;
+          border-radius: 14px; background: white; z-index: 5;
+          box-shadow: 0 10px 32px #123e3224;
+        }
+        #mobileMenu :is(#githubLink, #supportLink, #aboutLink) {
+          display: flex; align-items: center; justify-self: stretch; white-space: nowrap;
+          padding: 11px 13px; min-height: 46px; gap: 10px; font-size: 15px;
+          font-weight: 550; border-radius: 8px;
+        }
+        #mobileMenu > a:hover { background: var(--tint); text-decoration: none; }
+        #mobileMenu #aboutLink::before {
+          content: 'i'; width: 15px; height: 15px; text-align: center;
+          border: 1.5px solid; border-radius: 50%; font: bold 12px/15px Georgia, serif;
+        }
+        header:has(#backToGallery:not([hidden])) :is(#mobileSaved, #menuOpen, #mobileMenu) {
+          display: none;
+        }
+        .tools #backToGallery { padding: 0 7px; margin: 0; min-height: 42px; }
+        .tools #backToGallery span { position: static; width: auto; height: auto; clip-path: none; }
+      }
+      @media (max-width: 374px) {
+        .tools .phone-only { width: 38px; }
+        #language { margin-right: 2px; }
+        #language button { padding-inline: 7px; min-width: 36px; }
+      }
+      @media (max-width: 425px) {
+        html:lang(en) .tools #backToGallery span {
+          position: absolute; overflow: hidden; clip-path: inset(50%); width: 1px; height: 1px;
+        }
+        html:lang(en) .tools #backToGallery::after { content: 'Gallery'; }
+      }
       /* End support */
+      /* Phone reader. Keep the full controls and saved layout separate on wider screens. */
+      @media (max-width: 760px) {
+        #galleryPage .headline { flex-wrap: nowrap; gap: 8px; margin: 15px 0 14px; }
+        .headline h1 { font-size: clamp(18px, 5.9vw, 27px); line-height: 1.22; }
+        html:lang(en) .headline h1 { font-size: clamp(15px, 4.6vw, 24px); text-wrap: balance; }
+        #mode { gap: 1px; padding: 3px; }
+        #mode button { min-height: 33px; font-size: 13px; padding: 5px clamp(6px, 2vw, 12px); }
+        #filters { grid-template-columns: minmax(0,1fr) auto; gap: 9px; }
+        #filters > label { grid-column: auto; }
+        #filters > select, #filters #saved { display: none; }
+        #filters #search {
+          height: 44px; padding: 0 10px 0 38px; border-color: var(--line);
+          font-size: 16px; border-radius: 12px;
+        }
+        #search::placeholder { font-size: 14px; }
+        #filters label svg { left: 12px; width: 17px; }
+        #filters #filterOpen {
+          height: 44px; gap: 6px; padding: 0 14px; border-radius: 12px; white-space: nowrap;
+          background: var(--accent); color: #fff; border: 0; font-size: 14px; font-weight: 550;
+        }
+        #filterOpen svg { width: 18px; height: 18px; }
+        #topics, #activeFilters {
+          display: flex; flex-flow: row nowrap; justify-content: flex-start;
+          overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none;
+          margin: 0; gap: 5px; padding-block: 10px;
+        }
+        html:lang(zh) #topics, html:lang(en) #topics {
+          display: flex;
+          padding-right: 24px;
+          -webkit-mask-image: linear-gradient(to right,black calc(100% - 19px),transparent);
+          mask-image: linear-gradient(to right,black calc(100% - 19px),transparent);
+        }
+        #topics::-webkit-scrollbar, #activeFilters::-webkit-scrollbar { display: none; }
+        html:lang(zh) #topics button, html:lang(en) #topics button, #activeFilters button {
+          flex: none; white-space: nowrap; padding: 8px 12px; border: 0;
+          font-size: 14px; font-weight: 500; min-height: 36px; border-radius: 99px;
+        }
+        #topics button[aria-pressed="false"] { color: var(--muted); }
+        #topics button[aria-pressed="true"] { font-weight: 600; }
+        #activeFilters { padding: 9px 0 0; flex-wrap: wrap; }
+        #activeFilters button {
+          display: flex; align-items: center; gap: 7px; font-size: 13px;
+          padding: 6px 10px; min-height: 34px; max-width: 100%;
+          color: var(--accent); background: var(--tint);
+        }
+        #activeFilters button span { overflow: hidden; text-overflow: ellipsis; }
+        #activeFilters button::after { content: '×'; font: 17px/1 system-ui; }
+        body:has(#filterSheet[open]), body:has(#citeDialog[open]) { overflow: hidden; }
+        #filterSheet {
+          position: fixed; inset: auto 0 0; width: min(100%,540px); margin: 0 auto;
+          border-radius: 22px 22px 0 0; padding: 17px 20px max(22px,env(safe-area-inset-bottom));
+          max-height: 92vh; max-height: 92dvh; overscroll-behavior: contain;
+        }
+        #filterSheet .sheet-head, #filterSheet .sheet-pair, #filterSheet .sheet-actions {
+          display: flex; gap: 12px; align-items: center; justify-content: space-between;
+        }
+        #filterTitle { font-size: 21px; }
+        #filterClose {
+          border: none; font: 26px/1 system-ui; padding: 6px; margin-right: -5px;
+          color: var(--muted); width: 42px; height: 42px;
+        }
+        #filterSheet label { display: block; flex: 1; margin-top: 15px; min-width: 0; font-size: 14px; }
+        #filterSheet select {
+          width: 100%; font-size: 16px; padding: 10px; height: 46px; margin-top: 7px;
+          text-overflow: ellipsis; background-color: var(--bg);
+        }
+        .sheet-actions { margin-top: 26px; }
+        .sheet-actions button { flex: 1; height: 47px; font-size: 16px; font-weight: 600; }
+        .sheet-actions button[type="submit"] { flex: 2; background: var(--accent); color: white; border-color: var(--accent); }
+        .bar { padding: 5px 0 8px; gap: 4px; }
+        #orderBy { gap: clamp(12px,4.1vw,22px); }
+        #orderBy button, #orderBy button:first-child {
+          min-height: 42px; gap: 4px; padding: 0; white-space: nowrap; font-size: 14px;
+        }
+        #orderBy button + button::before, #columnLabel, #orderBy .wide-label { display: none; }
+        #orderBy button[aria-pressed=true] span { text-decoration: none; }
+        #orderBy button[aria-pressed=true]::after {
+          content: ''; position: absolute; height: 3px; border-radius: 2px;
+          bottom: 1px; width: 20px; left: 50%; transform: translateX(-50%); background: var(--accent);
+        }
+        #orderBy svg { width: 15px; height: 15px; }
+        #cols { padding: 2px; }
+        #cols button { display: grid; place-items: center; width: 39px; height: 34px; padding: 0; }
+        #cols button[value='3'], #cols button[value='4'], #cols button[value='5'], #cols .wide-label { display: none; }
+        #cols svg { width: 18px; height: 18px; fill: currentColor; stroke: none; }
+        #notice:not(:empty), #localPapers:not([hidden]) { order: 1; flex-basis: 100%; }
+        #grid { gap: 12px 10px; }
+        #grid .thumb:hover img { transform: none; }
+        button, a, summary { -webkit-tap-highlight-color: transparent; }
+        button:active, a:active, summary:active { opacity: .78; }
+        #grid article { border-radius: 13px; }
+        #grid .meta { grid-template-columns: 1fr; padding: 10px 12px 12px; position: relative; gap: 5px; }
+        #grid .byline { padding-right: 27px; flex-flow: row nowrap; align-items: center; gap: .25em; font-size: 12px; min-height: 18px; }
+        #grid .journal-name + time::before { content: '·'; margin-right: .25em; }
+        #grid .journal-name { text-wrap: wrap; }
+        #grid .meta h2 { font-size: 14px; line-height: 1.42; text-wrap: pretty; overflow-wrap: anywhere; }
+        #grid .meta button {
+          position: absolute; right: 0; top: 0; margin: 0; font-size: 21px;
+          padding: 0; width: 39px; height: 38px; border: 0;
+        }
+        #grid .meta button[aria-pressed=true] { color: var(--accent); background: none; }
+        #grid[data-columns='1'] .meta { padding: 13px 15px 16px; }
+        #grid[data-columns='1'] .meta h2 { font-size: 17px; }
+        #grid[data-columns='1'] .meta button { width: 46px; height: 44px; font-size: 24px; }
+        #grid[data-columns='1'] .byline { font-size: 14px; padding-right: 32px; }
+        #grid[data-columns='1'] .thumb { aspect-ratio: 1.48; }
+        #index tbody tr { padding: 14px; gap: 7px 10px; }
+        .paper-actions { gap: 3px 14px; }
+        .paper-actions :is(a,button) { display: inline-block; padding: 7px 0; min-width: 0; overflow-wrap: anywhere; }
+        #citeDialog section { padding: 15px; }
+        #citePaperName { font-size: 16px; }
+        .citeBar select { font-size: 16px; min-height: 43px; }
+        .citeBar .copyRef, .refFiles button, .citationPreview summary { padding-block: 11px; }
+        .citationPreview { margin-top: 2px; }
+        footer { padding-bottom: env(safe-area-inset-bottom); }
+      }
+      @media (max-width: 365px) {
+        #mode button { font-size: 12px; padding: 5px; }
+        #filters { gap: 6px; }
+        #filters #search { padding-left: 30px; padding-right: 5px; }
+        #filters label svg { left: 9px; width: 15px; }
+        #search::placeholder { font-size: 12px; }
+        html:lang(en) #mode button { padding-inline: 4px; }
+        #filters #filterOpen { padding-inline: 10px; }
+        #orderBy { gap: 10px; }
+        #orderBy button, #orderBy button:first-child { font-size: 13px; }
+        #cols button { width: 35px; }
+        #grid { gap: 9px 8px; }
+        #grid .meta { padding-inline: 9px; }
+        #grid .byline { font-size: 11px; padding-right: 25px; }
+        #grid .meta button { width: 34px; }
+        html:lang(en) #orderBy button svg { display: none; }
+      }
+      #viewerTools { display: none; }
+      @media (max-width: 760px) {
+        #detail {
+          margin: 0;
+          width: 100%;
+          height: 100vh;
+          height: 100dvh;
+          max-height: none;
+          border-radius: 0;
+          background: var(--bg);
+          overscroll-behavior: contain;
+          overflow: auto;
+        }
+        #detail .nav {
+          flex: none;
+          padding: calc(7px + env(safe-area-inset-top)) 12px 7px;
+          gap: 6px;
+        }
+        #detail .nav button { min-height: 40px; padding-inline: 9px; }
+        #detail #close { min-width: 40px; font-size: 24px; }
+        #detail #stage { background: white; }
+        #detail #view {
+          position: relative;
+          grid-template-columns: minmax(0, 1fr);
+          padding: 12px 10px 0;
+          overflow: hidden;
+          touch-action: pan-y;
+          -webkit-touch-callout: none;
+          -webkit-user-select: none;
+          user-select: none;
+        }
+        #detail #view img { -webkit-user-drag: none; }
+        #detail aside { padding: 17px 16px calc(24px + env(safe-area-inset-bottom)); }
+        #detail aside h2 { font-size: 19px; line-height: 1.35; }
+        #detail .actions button, #detail .copyRef { min-height: 42px; }
+        #detail .citeBar select { font-size: 16px; }
+        #viewerTools {
+          display: flex;
+          flex: none;
+          align-items: center;
+          justify-content: center;
+          gap: 4px;
+          padding: 3px 10px;
+        }
+        #viewerTools button {
+          min-height: 40px;
+          padding: 4px 10px;
+          font-size: 14px;
+          font-weight: 600;
+          color: var(--accent);
+          border: 0;
+          touch-action: manipulation;
+        }
+        #toggleViewer { display: inline-flex; align-items: center; gap: 7px; }
+        #toggleViewer svg { width: 17px; height: 17px; }
+        #viewerTools .zoom-step { width: 42px; font: 23px/1 system-ui; }
+        #viewerTools button:disabled { opacity: 0.53; background: none; }
+        #detail.focus-image[open] { display: flex; flex-direction: column; overflow: hidden; }
+        #detail.focus-image #content,
+        #detail.focus-image #stage { display: flex; flex: 1; min-height: 0; }
+        #detail.focus-image aside, #detail.focus-image #strip { display: none; }
+        #detail.focus-image #view { padding: 0; min-height: 0; touch-action: none; }
+        #detail.focus-image #view a { position: absolute; inset: 0; cursor: zoom-in; }
+        #detail.focus-image #view img { min-height: 0; max-height: none; height: 100%; object-fit: contain; }
+        #detail.focus-image #viewerTools {
+          padding-block: 6px calc(6px + env(safe-area-inset-bottom));
+          border-top: 1px solid var(--line);
+        }
+        #detail.focus-image #toggleViewer { margin-right: auto; }
+        #detail.focus-image #zoomReset { min-width: 62px; font-variant-numeric: tabular-nums; }
+        #detail.focus-image #zoomReset:disabled { opacity: 1; }
+      }
     </style>
   </head>
   <body>
     <header>
       <div class="brand">EnvFigure</div>
       <div class="tools">
-        <a id="githubLink" href="https://github.com/HuiYaoooo/EnvFigure" rel="noopener noreferrer" target="_blank">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 15 8.5 22.5 9.6 17 14.7 18.4 22 12 18.45 5.6 22 7 14.7 1.5 9.6 9 8.5Z"/></svg>GitHub
-        </a>
-        <a id="supportLink" href="#support">
-          <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M12 21 3.6 12.6a5.7 5.7 0 0 1 8.1-8l.3.4.3-.4a5.7 5.7 0 0 1 8.1 8Z"/></svg>
-          <span data-en="Support">支持项目</span>
-        </a>
+        <button class="phone-only" id="mobileSaved" aria-label="已收藏" aria-pressed="false" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.8 2.85 5.8 6.4.94-4.63 4.52 1.09 6.37-5.71-3.01-5.71 3.01 1.09-6.37-4.63-4.52 6.4-.94Z"/></svg>
+        </button>
+        <button class="phone-only" id="menuOpen" aria-controls="mobileMenu" aria-expanded="false" aria-label="菜单">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18M3 12h18M3 18.5h18"/></svg>
+        </button>
+        <nav id="mobileMenu">
+          <a id="githubLink" href="https://github.com/HuiYaoooo/EnvFigure" rel="noopener noreferrer" target="_blank">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 15 8.5 22.5 9.6 17 14.7 18.4 22 12 18.45 5.6 22 7 14.7 1.5 9.6 9 8.5Z"/></svg>GitHub
+          </a>
+          <a id="supportLink" href="#support">
+            <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M12 21 3.6 12.6a5.7 5.7 0 0 1 8.1-8l.3.4.3-.4a5.7 5.7 0 0 1 8.1 8Z"/></svg>
+            <span data-en="Support">支持项目</span>
+          </a>
+          <a id="aboutLink" href="#about" data-en="About &amp; licensing">关于与授权</a>
+        </nav>
         <a id="backToGallery" href="#" hidden>
           <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M5 12h15M11 5l-7 7 7 7"/></svg>
           <span data-en="Back to gallery">返回图库</span>
         </a>
-        <a id="aboutLink" href="#about" data-en="About &amp; licensing">关于与授权</a>
         <div class="switch" role="group" aria-label="语言 / Language" id="language">
           <button id="zh" lang="zh-CN" aria-pressed="true">中文</button
           ><button id="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
@@ -1200,11 +1474,33 @@
           <option value="">全部图形</option>
         </select>
         <button id="saved" aria-pressed="false">☆ 已收藏</button>
+        <button id="filterOpen" class="phone-only" type="button" aria-haspopup="dialog" aria-controls="filterSheet">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h9m5 0h4M3 17h4m5 0h9"/><circle cx="14.5" cy="7" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/></svg>
+          <span data-en="Filter">筛选</span>
+        </button>
       </div>
+      <div id="activeFilters" class="phone-only" hidden></div>
+      <dialog id="filterSheet" aria-labelledby="filterTitle">
+        <div class="sheet-head">
+          <h2 id="filterTitle" data-en="Filters">筛选</h2>
+          <button id="filterClose" type="button" aria-label="关闭" autofocus>×</button>
+        </div>
+        <form id="filterForm">
+          <label><span data-en="Journal">期刊</span><select id="pick-journal"></select></label>
+          <div class="sheet-pair">
+            <label><span data-en="Year">年份</span><select id="pick-year"></select></label>
+            <label><span data-en="Figure type">图形类型</span><select id="pick-kind"></select></label>
+          </div>
+          <div class="sheet-actions">
+            <button id="filterReset" type="reset" data-en="Reset">重置</button>
+            <button type="submit" data-en="Apply filters">应用筛选</button>
+          </div>
+        </form>
+      </dialog>
       <div id="topics" role="group"></div>
       <div class="bar">
         <div id="orderBy" role="group" aria-label="排序">
-          <button value="published" aria-pressed="true"><span data-en="Year &amp; JIF">年份与影响因子</span></button>
+          <button value="published" aria-pressed="true"><span class="wide-label" data-en="Year &amp; JIF">年份与影响因子</span><span class="phone-only" data-en="Default">默认</span></button>
           <button value="recent" aria-pressed="false"><span data-en="Recently added">最新收录</span></button>
           <button value="random" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 3 4 4-4 4M3 17h2c6 0 6-10 12-10h4m-4 6 4 4-4 4M3 7h2c2 0 3 .7 4 2m6 7c.6.6 1.2 1 2 1h4"/></svg><span data-en="Shuffle">随机浏览</span></button>
         </div>
@@ -1213,7 +1509,11 @@
         <div id="columns">
           <span id="columnLabel" data-en="Columns">显示列数</span>
           <div id="cols" class="switch" role="group" aria-labelledby="columnLabel">
-            <button value="2">2</button><button value="3">3</button><button value="4">4</button
+            <button class="phone-only" value="1">
+              <svg aria-hidden="true" viewBox="0 0 20 20"><rect x="1" y="1" width="18" height="8" rx="1.5"/><rect x="1" y="11" width="18" height="8" rx="1.5"/></svg>
+            </button><button value="2">
+              <span class="wide-label">2</span><svg class="phone-only" aria-hidden="true" viewBox="0 0 20 20"><rect x="1" y="1" width="8" height="8" rx="1.5"/><rect x="11" y="1" width="8" height="8" rx="1.5"/><rect x="1" y="11" width="8" height="8" rx="1.5"/><rect x="11" y="11" width="8" height="8" rx="1.5"/></svg>
+            </button><button value="3">3</button><button value="4">4</button
             ><button value="5">5</button>
           </div>
         </div>
@@ -1678,24 +1978,105 @@
           ),
         )
 
+        const phone = window.matchMedia('(max-width: 760px)')
         let columnPreference = Number(pref('columns'))
-        function columns(value) {
-          if (![2, 3, 4, 5].includes(value))
-            value = window.innerWidth > 1080 ? 4 : window.innerWidth > 760 ? 3 : 2
+        let phoneColumns = Number(pref('phoneColumns')) === 1 ? 1 : 2
+        function columns() {
+          const wide = [2, 3, 4, 5].includes(columnPreference)
+            ? columnPreference : window.innerWidth > 1080 ? 4 : 3
+          const value = phone.matches ? phoneColumns : wide
           $('grid').style.setProperty('--cols', value)
           $('grid').dataset.columns = String(value)
           for (const b of $('cols').children) {
             const n = Number(b.value)
             b.setAttribute('aria-pressed', String(n === value))
-            b.setAttribute('aria-label', tr(n + ' 列', n + ' columns'))
+            b.setAttribute('aria-label', tr(n + ' 列', n === 1 ? '1 column' : n + ' columns'))
             b.onclick = () => {
-              columnPreference = n
-              remember('columns', n)
-              columns(n)
+              if (phone.matches) {
+                phoneColumns = n
+                remember('phoneColumns', n)
+              } else {
+                columnPreference = n
+                remember('columns', n)
+              }
+              columns()
+              queueBatch()
             }
           }
         }
-        window.addEventListener('resize', () => columns(columnPreference))
+        window.addEventListener('resize', columns)
+        const menuButton = $('menuOpen')
+        const menuOpen = () => menuButton.getAttribute('aria-expanded') === 'true'
+        const closeMenu = () => menuButton.setAttribute('aria-expanded', 'false')
+        menuButton.onclick = () => menuButton.setAttribute('aria-expanded', String(!menuOpen()))
+        $('mobileMenu').addEventListener('click', closeMenu)
+        function dismissMenu(event) {
+          if (menuOpen() && !event.target.closest('#mobileMenu, #menuOpen')) closeMenu()
+        }
+        document.addEventListener('pointerdown', dismissMenu)
+        document.addEventListener('focusin', dismissMenu)
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && menuOpen()) {
+            closeMenu()
+            menuButton.focus()
+          }
+        })
+        window.addEventListener('hashchange', closeMenu)
+        $('mobileSaved').hidden = !all.length
+        $('mobileSaved').onclick = () => $('saved').click()
+
+        // Only apply the draft when confirmed. The desktop filters remain the source of truth.
+        const sheet = $('filterSheet')
+        const filterIds = ['journal', 'year', 'kind']
+        $('filterOpen').onclick = () => {
+          for (const id of filterIds) {
+            const source = $(id), pick = $('pick-' + id)
+            pick.replaceChildren(...Array.from(source.options, option => option.cloneNode(true)))
+            pick.value = source.value
+            pick.parentElement.hidden = source.hidden
+          }
+          sheet.showModal()
+        }
+        $('filterClose').onclick = () => sheet.close()
+        sheet.onclick = (event) => {
+          if (event.target !== sheet) return
+          const r = sheet.getBoundingClientRect()
+          if (event.clientY < r.top || event.clientX < r.left || event.clientX > r.right) sheet.close()
+        }
+        $('filterForm').onsubmit = (event) => {
+          event.preventDefault()
+          for (const id of filterIds) $(id).value = $('pick-' + id).value
+          sheet.close()
+          render()
+        }
+        function activeFilters() {
+          const list = $('activeFilters')
+          list.replaceChildren()
+          if (phone.matches) {
+            for (const id of filterIds) {
+              const select = $(id)
+              if (select.hidden || !select.value) continue
+              const name = select.selectedOptions[0].textContent
+              const button = el('button')
+              button.append(el('span', name))
+              button.setAttribute('aria-label', tr('移除筛选条件 ', 'Remove filter ') + name)
+              button.onclick = () => {
+                select.value = ''
+                render()
+                $('filterOpen').focus({preventScroll: true})
+              }
+              list.append(button)
+            }
+          }
+          list.hidden = !list.childElementCount
+        }
+        phone.addEventListener('change', () => {
+          closeMenu()
+          if (sheet.open) sheet.close()
+          columns()
+          activeFilters()
+          updateTopics()
+        })
         function choices(id, name, values, label) {
           const select = $(id),
             old = select.value
@@ -1710,11 +2091,11 @@
             const selected = key ? topicSet.has(key) : !topicSet.size
             const extra = key && topicKeys.indexOf(key) >= primaryTopics && !selected
             if (extra) collapsible = true
-            button.hidden = !expanded && !!extra
+            button.hidden = !phone.matches && !expanded && !!extra
             button.setAttribute('aria-pressed', String(selected))
           }
           const toggle = $('moreTopics')
-          toggle.hidden = !collapsible
+          toggle.hidden = phone.matches || !collapsible
           toggle.setAttribute('aria-expanded', String(expanded))
           toggle.textContent = expanded ? tr('收起', 'Show less') : tr('更多主题', 'More topics')
         }
@@ -1826,7 +2207,10 @@
           $('close').setAttribute('aria-label', tr('关闭', 'Close'))
           $('strip').setAttribute('aria-label', tr('本篇配图', 'Figures from this paper'))
           $('storage').textContent = storageNotice()
-          columns(columnPreference)
+          menuButton.setAttribute('aria-label', tr('菜单', 'Menu'))
+          $('mobileSaved').setAttribute('aria-label', tr('已收藏', 'Favorites'))
+          $('filterClose').setAttribute('aria-label', tr('关闭', 'Close'))
+          columns()
           $('orderBy').setAttribute('aria-label', tr('排序','Sort'))
           $('closeCitation').setAttribute('aria-label',tr('关闭','Close'))
           const jifYear = GALLERY.metrics?.year || ''
@@ -2251,6 +2635,8 @@
           $('notice').textContent = ''
           $('localPapers').setAttribute('aria-pressed', String(localOnly))
           $('orderBy').hidden = !bibliography.length
+          activeFilters()
+          $('mobileSaved').setAttribute('aria-pressed', String(onlySaved))
           $('saved').setAttribute('aria-pressed', String(onlySaved))
           $('saved').textContent = (onlySaved ? '★ ' : '☆ ') + tr('已收藏', 'Favorites')
           $('grid').replaceChildren()
@@ -2366,6 +2752,7 @@
           openImage.title = tr('新窗口查看大图', 'View full image in a new tab')
           openImage.append(large)
           $('view').replaceChildren(openImage)
+          refreshMobileViewer()
           const openPaper = readingLink(f, f.paper)
           $('original').replaceChildren(
             openPaper,
@@ -2434,6 +2821,181 @@
           current = null
           if (onlySaved) render()
         })
+        // Keep the normal detail scrollable. Only the expanded image owns both axes.
+        const refreshMobileViewer = (() => {
+          const view = $('view'), tools = el('div')
+          tools.id = 'viewerTools'
+          view.after(tools)
+          const makeButton = (id, text, handler, cls) => {
+            const b = el('button', text, cls)
+            b.type = 'button'
+            b.id = id
+            b.onclick = handler
+            tools.append(b)
+            return b
+          }
+          const focused = () => detail.classList.contains('focus-image')
+          const fit = () => place(1)
+          const toggle = makeButton('toggleViewer', '', () => setFocus(!focused()))
+          const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg')
+          icon.setAttribute('viewBox', '0 0 24 24')
+          icon.setAttribute('aria-hidden', 'true')
+          const path = document.createElementNS(icon.namespaceURI, 'path')
+          path.setAttribute('stroke', 'currentColor')
+          path.setAttribute('stroke-width', '2')
+          path.setAttribute('fill', 'none')
+          icon.append(path)
+          const caption = el('span')
+          toggle.append(icon, caption)
+          const minus = makeButton('zoomOut', '−', () => zoomAt(scale / 1.5), 'zoom-step')
+          const reset = makeButton('zoomReset', '100%', fit)
+          const plus = makeButton('zoomIn', '+', () => zoomAt(scale * 1.5), 'zoom-step')
+          const pointers = new Map()
+          let scale = 1, x = 0, y = 0, start, multi, moved, lastTap
+
+          function place(z, dx = 0, dy = 0) {
+            const img = view.querySelector('img')
+            if (!img) return
+            const w = view.clientWidth, h = view.clientHeight
+            const ratio = img.naturalWidth ? Math.min(w / img.naturalWidth, h / img.naturalHeight) : 1
+            const bound = (v, max) => Math.sign(v) * Math.min(Math.abs(v), Math.max(0, max / 2))
+            scale = Math.max(1, Math.min(6, z))
+            x = bound(dx, img.naturalWidth * ratio * scale - w)
+            y = bound(dy, img.naturalHeight * ratio * scale - h)
+            img.style.transform = scale === 1 ? '' : 'translate(' + x + 'px,' + y + 'px) scale(' + scale + ')'
+            reset.textContent = Math.round(scale * 100) + '%'
+            reset.disabled = minus.disabled = scale === 1
+            plus.disabled = scale === 6
+          }
+          function zoomAt(z, cx = 0, cy = 0) {
+            const ratio = Math.max(1, Math.min(6, z)) / scale
+            place(z, cx + (x - cx) * ratio, cy + (y - cy) * ratio)
+          }
+          function setFocus(on) {
+            const returning = !on && focused()
+            detail.classList.toggle('focus-image', on)
+            detail.scrollTop = 0
+            caption.textContent = on ? tr('返回详情', 'Details') : tr('全屏看图', 'Full screen')
+            path.setAttribute('d', on ? 'M10 5l-7 7 7 7M3 12h18' : 'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6')
+            plus.hidden = minus.hidden = reset.hidden = !on
+            const a = view.firstElementChild
+            if (a) {
+              a.title = on ? tr('双击缩放', 'Double tap to zoom') : caption.textContent
+              a.setAttribute('aria-label', a.firstElementChild.alt + ' · ' + a.title)
+            }
+            fit()
+            // While zooming the thumbnail strip has no layout. Reveal the new selection on return.
+            if (returning && detail.open && !$('strip').hidden) {
+              const strip = $('strip'), active = strip.querySelector('[aria-current="true"]')
+              if (active) strip.scrollLeft += active.getBoundingClientRect().left -
+                strip.getBoundingClientRect().left - (strip.clientWidth - active.offsetWidth) / 2
+            }
+          }
+          function refresh() {
+            const a = view.firstElementChild
+            if (!a) return
+            pointers.clear()
+            lastTap = null
+            if (phone.matches) {
+              a.removeAttribute('href')
+              a.setAttribute('role', 'button')
+              a.tabIndex = 0
+              minus.setAttribute('aria-label', tr('缩小', 'Zoom out'))
+              plus.setAttribute('aria-label', tr('放大', 'Zoom in'))
+              reset.setAttribute('aria-label', tr('恢复原始大小', 'Reset zoom'))
+              setFocus(focused())
+            } else if (!a.hasAttribute('href')) {
+              setFocus(false)
+              a.href = a.firstElementChild.getAttribute('src')
+              a.title = tr('新窗口查看大图', 'View full image in a new tab')
+              for (const attr of ['tabindex', 'role', 'aria-label']) a.removeAttribute(attr)
+            }
+          }
+          function point() {
+            const [a, b = a] = pointers.values()
+            const rect = view.getBoundingClientRect()
+            return {
+              cx: (a.clientX + b.clientX) / 2 - rect.left - rect.width / 2,
+              cy: (a.clientY + b.clientY) / 2 - rect.top - rect.height / 2,
+              distance: Math.max(1, Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY))
+            }
+          }
+          view.addEventListener('pointerdown', e => {
+            if (!phone.matches || e.button !== 0) return
+            view.setPointerCapture(e.pointerId)
+            pointers.set(e.pointerId, e)
+            if (pointers.size === 1) multi = moved = false
+            else {
+              multi = true
+              lastTap = null
+              if (!focused()) setFocus(true)
+            }
+            start = { ...point(), scale, x, y }
+          })
+          view.addEventListener('pointermove', e => {
+            if (!pointers.has(e.pointerId)) return
+            pointers.set(e.pointerId, e)
+            const p = point()
+            if (Math.hypot(p.cx - start.cx, p.cy - start.cy) > 8) moved = true
+            if (!focused()) return
+            const z = Math.max(1, Math.min(6, start.scale * p.distance / start.distance))
+            place(z, p.cx + (start.x - start.cx) * z / start.scale,
+                     p.cy + (start.y - start.cy) * z / start.scale)
+          })
+          function release(e) {
+            if (!pointers.has(e.pointerId)) return
+            pointers.set(e.pointerId, e)
+            const p = point()
+            pointers.delete(e.pointerId)
+            if (pointers.size) {
+              start = { ...point(), scale, x, y }
+              return
+            }
+            const dx = p.cx - start.cx, dy = p.cy - start.cy
+            if (e.type !== 'pointerup' || multi) return
+            if (moved || Math.hypot(dx, dy) > 8) {
+              lastTap = null
+              if (scale === 1 && Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) step(dx < 0 ? 1 : -1)
+              return
+            }
+            if (!focused()) setFocus(true)
+            if (lastTap && e.timeStamp - lastTap.timeStamp < 340 &&
+                Math.hypot(e.clientX - lastTap.clientX, e.clientY - lastTap.clientY) < 38) {
+              zoomAt(scale > 1 ? 1 : 2.5, p.cx, p.cy)
+              lastTap = null
+            } else lastTap = e
+          }
+          for (const event of ['pointerup', 'pointercancel', 'lostpointercapture'])
+            view.addEventListener(event, release)
+          function activate() {
+            if (focused()) zoomAt(scale > 1 ? 1 : 2.5)
+            else setFocus(true)
+          }
+          view.addEventListener('keydown', e => {
+            if (!phone.matches || !['Enter', ' '].includes(e.key)) return
+            e.preventDefault()
+            activate()
+          })
+          view.addEventListener('click', e => {
+            // Screen readers can activate a button without a preceding pointer event.
+            if (phone.matches && !e.detail && !e.pointerType) activate()
+          })
+          detail.addEventListener('cancel', e => {
+            if (focused()) {
+              e.preventDefault()
+              setFocus(false)
+            }
+          })
+          detail.addEventListener('close', () => {
+            if (!detail.open) {
+              pointers.clear()
+              detail.classList.remove('focus-image')
+            }
+          })
+          phone.addEventListener('change', () => { if (detail.open) refresh() })
+          window.addEventListener('resize', () => { if (focused() && !pointers.size) fit() })
+          return refresh
+        })()
         $('copy').onclick = async () => {
           const f = current,
             local = location.protocol === 'file:'
@@ -2472,7 +3034,7 @@
           if (leaving) {
             document.title = 'EnvFigure · ' + tr('环境科学论文图库', 'Environmental Science Figure Gallery')
             if (!location.hash) window.scrollTo(0, beforeSupport)
-            $('supportLink').focus({preventScroll: true})
+            $(phone.matches ? 'menuOpen' : 'supportLink').focus({preventScroll: true})
             queueBatch()
           }
           // Keep an explicit jump to the footer stable as more rows would otherwise move it.
